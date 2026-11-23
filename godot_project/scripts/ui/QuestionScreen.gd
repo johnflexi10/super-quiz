@@ -49,6 +49,7 @@ var _host_card: PlayerNameplateCard = null
 var _comp_cards: Array[PlayerNameplateCard] = []
 var _option_text_labels: Array[Label] = []
 var _cards_built_for_desks: bool = false
+var _is_all_in_round: bool = false
 
 func _ready() -> void:
 	_style_top_and_question_panels()
@@ -276,6 +277,8 @@ func display_question(q: Dictionary) -> void:
 
 	var q_num := int(q.get("question_index", 0)) + 1
 	var q_total := int(q.get("total_questions", 10))
+	var is_all_in := bool(q.get("is_all_in", GameState.is_all_in_round(q_num - 1, q_total, GameState.current_mode)))
+	_is_all_in_round = is_all_in
 	var cat_raw := String(q.get("category", "Geral"))
 	_style_top_and_question_panels(cat_raw)
 	var cat_icon := "★"
@@ -286,7 +289,14 @@ func display_question(q: Dictionary) -> void:
 	var mode_tag := " • 🔥 SOBREVIVÊNCIA" if GameState.current_mode == "survival" else (" • ⚡ BLITZ" if GameState.current_mode == "blitz" else (" • ⚔️ DUO 1v1" if GameState.current_mode == "duo" else ""))
 	category_lbl.text = "%s %s%s" % [cat_icon, cat_raw.to_upper(), mode_tag]
 	UIThemeHelper.style_label_title(category_lbl, 13, cat_col)
-	progress_lbl.text = "Pergunta %d/%d" % [q_num, q_total] if q_total > 0 else "Pergunta %d" % q_num
+	if is_all_in:
+		progress_lbl.text = "🔥 VALENDO TUDO OU ZERAR! (%d/%d)" % [q_num, q_total] if q_total > 0 else "🔥 VALENDO TUDO OU ZERAR! (#%d)" % q_num
+		UIThemeHelper.style_label_title(progress_lbl, 14, Color(1.0, 0.84, 0.16))
+		feedback_lbl.text = "🔥 RODADA VALENDO TUDO OU ZERAR! Acertou: DOBRA seus pontos • Errou: ZERA tudo!"
+		feedback_lbl.visible = true
+	else:
+		progress_lbl.text = "Pergunta %d/%d" % [q_num, q_total] if q_total > 0 else "Pergunta %d" % q_num
+		UIThemeHelper.style_label_title(progress_lbl, 13, Color(0.76, 0.92, 1.0))
 	round_progress_bar.max_value = float(maxi(q_total, 1))
 	round_progress_bar.value = float(q_num)
 	question_lbl.text = String(q.get("prompt", "Pergunta?"))
@@ -327,6 +337,8 @@ func _speak_question_intro(q: Dictionary, q_num: int, total_q: int) -> void:
 		var bubble_txt := String(intro[0])
 		var anim := String(intro[1])
 		var tts_txt := "Pergunta %d, %s: %s" % [q_num, cat_txt, prompt_txt]
+		if _is_all_in_round:
+			tts_txt = "Valendo tudo ou zerar! " + tts_txt
 		AudioManager.speak_host(bubble_txt, tts_txt, anim, 5.2)
 
 func update_timer(time_left: float, max_time: float, answered_count: int, total_players: int) -> void:
@@ -409,7 +421,13 @@ func update_players_bar(players: Array) -> void:
 			stage.set_pedestal_ring_state(i, "answered" if answered else "default")
 
 	_prev_answered_uids = next_answered
-	score_lbl.text = "Pontos: %d • Seq: %dx" % [my_score, my_streak]
+	var next_mult := GameState.combo_multiplier_for_streak(my_streak + 1)
+	if _is_all_in_round:
+		score_lbl.text = "Pontos: %d • 🔥 TUDO OU ZERAR!" % my_score
+	elif my_streak >= 1:
+		score_lbl.text = "Pontos: %d • 🔥%d (Próx %dx)" % [my_score, my_streak, next_mult]
+	else:
+		score_lbl.text = "Pontos: %d • 100 pts" % my_score
 	streak_lbl.visible = false
 	lives_lbl.visible = (GameState.current_mode == "survival")
 	lives_lbl.text = "Vidas: %d ♥" % my_lives

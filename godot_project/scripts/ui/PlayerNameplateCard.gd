@@ -183,11 +183,19 @@ func _apply_reveal_result(data: Dictionary, is_me: bool, with_pts_suffix: bool) 
 	var gained := int(data.get("points_gained", 0))
 	var ok := bool(data.get("correct", false))
 	var skipped := bool(data.get("skipped", false))
-	var prev_score := maxi(0, total_score - (gained if ok else 0))
+	var combo_mult := int(data.get("combo_mult", 1))
+	var zeroed := bool(data.get("zeroed", false))
+	var is_all_in := bool(data.get("is_all_in", false))
+	var prev_score := maxi(0, total_score - gained)
 
 	_result_panel.visible = true
 	if ok:
-		_result_lbl.text = "✓ +%d" % gained
+		if is_all_in:
+			_result_lbl.text = "🔥 +%d" % gained
+		elif combo_mult >= 2:
+			_result_lbl.text = "✓ +%d (%dx)" % [gained, combo_mult]
+		else:
+			_result_lbl.text = "✓ +%d" % gained
 		_result_panel.add_theme_stylebox_override("panel", _make_plate_style(Color(0.08, 0.56, 0.28, 0.96), Color(0.45, 0.96, 0.62), 1, 8, 6, 2, false))
 		var base_bg := Color(0.03, 0.18, 0.36, 0.94) if is_me else Color(0.02, 0.12, 0.28, 0.92)
 		var base_border := UIThemeHelper.COL_GOLD_BORDER if is_me else Color(0.36, 0.92, 0.56, 0.95)
@@ -197,15 +205,20 @@ func _apply_reveal_result(data: Dictionary, is_me: bool, with_pts_suffix: bool) 
 		_result_panel.add_theme_stylebox_override("panel", _make_plate_style(Color(0.38, 0.14, 0.68, 0.96), Color(0.76, 0.48, 1.0), 1, 8, 6, 2, false))
 		var base_bg := Color(0.04, 0.14, 0.46, 0.93) if is_me else Color(0.02, 0.07, 0.28, 0.92)
 		add_theme_stylebox_override("panel", _make_plate_style(base_bg, Color(0.74, 0.44, 0.98, 0.92), 2, 11 if not with_pts_suffix else 13, 7 if not with_pts_suffix else 10, 4 if not with_pts_suffix else 6, with_pts_suffix))
+	elif zeroed:
+		_result_lbl.text = "💥 ZEROU!"
+		_result_panel.add_theme_stylebox_override("panel", _make_plate_style(Color(0.62, 0.12, 0.22, 0.96), Color(1.0, 0.48, 0.54), 1, 8, 6, 2, false))
+		var base_bg := Color(0.04, 0.14, 0.46, 0.93) if is_me else Color(0.02, 0.07, 0.28, 0.92)
+		add_theme_stylebox_override("panel", _make_plate_style(base_bg, Color(0.95, 0.36, 0.44, 0.90), 2, 11 if not with_pts_suffix else 13, 7 if not with_pts_suffix else 10, 4 if not with_pts_suffix else 6, with_pts_suffix))
 	else:
-		_result_lbl.text = "✗ +0"
+		_result_lbl.text = "✗ 0"
 		_result_panel.add_theme_stylebox_override("panel", _make_plate_style(Color(0.62, 0.12, 0.22, 0.96), Color(1.0, 0.48, 0.54), 1, 8, 6, 2, false))
 		var base_bg := Color(0.04, 0.14, 0.46, 0.93) if is_me else Color(0.02, 0.07, 0.28, 0.92)
 		add_theme_stylebox_override("panel", _make_plate_style(base_bg, Color(0.95, 0.36, 0.44, 0.90), 2, 11 if not with_pts_suffix else 13, 7 if not with_pts_suffix else 10, 4 if not with_pts_suffix else 6, with_pts_suffix))
 
 	_score_lbl.add_theme_color_override("font_color", Color(1.0, 0.90, 0.38) if is_me else Color(0.86, 0.94, 1.0))
 	var fmt := "%d pts" if with_pts_suffix else "%d"
-	if is_inside_tree() and gained > 0:
+	if is_inside_tree() and prev_score != total_score:
 		_score_lbl.text = fmt % prev_score
 		var tw := create_tween()
 		tw.tween_method(func(val: float):

@@ -161,63 +161,91 @@ static func lifeline_skip() -> Array:
 	]
 	return _pick("lskip", pool) as Array
 
-static func reveal_line(correct: bool, skipped: bool, c_text: String, streak: int, lives: int, mode: String, explanation: String = "") -> Array:
-	# [texto, animação]
-	var detail := explanation.strip_edges() if not explanation.strip_edges().is_empty() else c_text.strip_edges()
+static func reveal_line(correct: bool, skipped: bool, c_text: String, streak: int, lives: int, mode: String, combo_mult: int = 1, is_all_in: bool = false, zeroed: bool = false) -> Array:
+	# [texto, animação] — frases de efeito curtas e rápidas (sem ler explicação longa)
+	var _unused_c := c_text
+	if is_all_in and correct:
+		var allin_win := [
+			["VALENDO TUDO! Acertou e dobrou a banca!", "Celebrate"],
+			["TUDO OU NADA! Cravou e dobrou o placar!", "Excited"],
+			["MANDOU DEMAIS no Valendo Tudo!", "Celebrate"],
+		]
+		return _pick("rev_allin_win", allin_win) as Array
+
+	if is_all_in and zeroed:
+		var allin_zero := [
+			["VALENDO TUDO! E zerou a pontuação!", "Defeat"],
+			["TUDO OU NADA! Ai, zerou o placar!", "Sad"],
+			["Que drama! Errou no Valendo Tudo e zerou!", "Surprise"],
+		]
+		return _pick("rev_allin_zero", allin_zero) as Array
+
 	if correct:
-		if streak >= 3:
-			var hot_pool := [
-				["FOGO NO PALCO! %dx seguidas! %s" % [streak, detail], "Excited"],
-				["IMPARÁVEL! %d em sequência! %s" % [streak, detail], "Celebrate"],
-				["SEQUÊNCIA DE %dx! %s" % [streak, detail], "Excited"],
-				["NINGUÉM SEGURA! %dx seguidas! %s" % [streak, detail], "Celebrate"],
+		if combo_mult >= 10:
+			var c10_pool := [
+				["COMBO DEZ VEZES! Lenda no palco!", "Excited"],
+				["DEZ VEZES! Ninguém segura esse gênio!", "Celebrate"],
+				["COMBO MÁXIMO! Espetacular!", "Excited"],
 			]
-			return _pick("rev_hot", hot_pool) as Array
+			return _pick("rev_c10", c10_pool) as Array
+		if combo_mult >= 5:
+			var c5_pool := [
+				["COMBO CINCO VEZES! Pegando fogo!", "Excited"],
+				["CINCO VEZES! Tá imparável!", "Celebrate"],
+				["COMBO 5X! Sequência absurda!", "Excited"],
+			]
+			return _pick("rev_c5", c5_pool) as Array
+		if combo_mult >= 2:
+			var c2_pool := [
+				["COMBO DOIS VEZES! Boa sequência!", "Celebrate"],
+				["DOBROU! Combo dois vezes no placar!", "Excited"],
+				["COMBO 2X! Pegando o ritmo!", "Celebrate"],
+			]
+			return _pick("rev_c2", c2_pool) as Array
 		var win_pool := [
-			["NA MOSCA! %s" % detail, "Celebrate"],
-			["Show de bola! %s" % detail, "Present"],
-			["ACERTOU EM CHEIO! %s" % detail, "Excited"],
-			["Boa demais! %s" % detail, "Celebrate"],
-			["Acertou bonito! %s" % detail, "Present"],
-			["CRAVOU! %s" % detail, "Excited"],
-			["Mandou muito bem! %s" % detail, "Present"],
+			["Acertou!", "Celebrate"],
+			["Na mosca!", "Celebrate"],
+			["Acertou em cheio!", "Excited"],
+			["Mandou bem demais!", "Present"],
+			["Boa demais!", "Celebrate"],
+			["Cravou!", "Excited"],
+			["Show de bola!", "Present"],
 		]
 		return _pick("rev_win", win_pool) as Array
 
 	if skipped:
 		var skip_pool := [
-			["Pulou essa! %s" % detail, "Surprise"],
-			["Fugiu da raia! %s" % detail, "Confused"],
-			["Passou a vez! %s" % detail, "Present"],
-			["Migué estratégico! %s" % detail, "Surprise"],
+			["Pulou essa!", "Surprise"],
+			["Passou a vez!", "Present"],
+			["Fugiu da raia!", "Confused"],
+			["Migué estratégico!", "Surprise"],
 		]
 		return _pick("rev_skip", skip_pool) as Array
 
 	if mode == "survival" and lives <= 0:
 		var elim_pool := [
-			["FIM DA LINHA! %s" % detail, "Defeat"],
-			["ZEROU AS VIDAS! %s" % detail, "Sad"],
-			["ELIMINADO! %s" % detail, "Sad"],
+			["Fim da linha! Eliminado!", "Defeat"],
+			["Zerou as vidas! Caiu lutando!", "Sad"],
 		]
 		return _pick("rev_elim", elim_pool) as Array
 
 	if mode == "survival" and lives == 1:
 		var danger_pool := [
-			["ÚLTIMA VIDA! %s" % detail, "Surprise"],
-			["POR UM FIO! %s" % detail, "Surprise"],
-			["PERIGO TOTAL! %s" % detail, "Confused"],
+			["Cuidado! Última vida!", "Surprise"],
+			["Por um fio! Só resta uma vida!", "Confused"],
 		]
 		return _pick("rev_danger", danger_pool) as Array
 
 	var miss_pool := [
-		["Caiu na pegadinha! %s" % detail, "Surprise"],
-		["Deu tela azul! %s" % detail, "Confused"],
-		["Essa escorregou! %s" % detail, "Sad"],
-		["Quase, mas não foi! %s" % detail, "Surprise"],
-		["Passou a rasteira! %s" % detail, "Confused"],
-		["Errou por pouco! %s" % detail, "Present"],
-		["Na trave! %s" % detail, "Sad"],
-		["Pegadinha venceu! %s" % detail, "Confused"],
+		["Você errou!", "Sad"],
+		["Foi quase lá!", "Surprise"],
+		["Passou raspando!", "Confused"],
+		["Na trave!", "Sad"],
+		["Caiu na pegadinha!", "Surprise"],
+		["Essa passou raspando!", "Confused"],
+		["Ih, não foi dessa vez!", "Sad"],
+		["Quase, hein?!", "Present"],
+		["Escorregou nessa!", "Confused"],
 	]
 	return _pick("rev_miss", miss_pool) as Array
 

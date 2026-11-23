@@ -673,6 +673,66 @@ function updateRoomDirectory(nk, state) {
     });
 }
 
+var BASE_ANSWER_POINTS = 100;
+
+function comboMultiplierForStreak(streak) {
+    if (streak >= 10) return 10;
+    if (streak >= 5) return 5;
+    if (streak >= 2) return 2;
+    return 1;
+}
+
+function isAllInRound(qIdx, totalQ, mode) {
+    if (mode === "survival") {
+        return ((qIdx + 1) % 5) === 0;
+    }
+    return totalQ >= 3 && qIdx === totalQ - 1;
+}
+
+function computeRoundScore(oldScore, oldStreak, isCorrect, isSkipped, isAllIn) {
+    if (isCorrect) {
+        var newStreak = oldStreak + 1;
+        var mult = comboMultiplierForStreak(newStreak);
+        var normalGain = BASE_ANSWER_POINTS * mult;
+        var newScore = oldScore + normalGain;
+        if (isAllIn) {
+            newScore = oldScore > 0 ? (oldScore * 2 + normalGain) : (normalGain * 2);
+        }
+        return {
+            new_score: newScore,
+            points_gained: newScore - oldScore,
+            new_streak: newStreak,
+            combo_mult: mult,
+            zeroed: false
+        };
+    }
+    if (isSkipped) {
+        return {
+            new_score: oldScore,
+            points_gained: 0,
+            new_streak: 0,
+            combo_mult: 1,
+            zeroed: false
+        };
+    }
+    if (isAllIn) {
+        return {
+            new_score: 0,
+            points_gained: -oldScore,
+            new_streak: 0,
+            combo_mult: 1,
+            zeroed: true
+        };
+    }
+    return {
+        new_score: oldScore,
+        points_gained: 0,
+        new_streak: 0,
+        combo_mult: 1,
+        zeroed: false
+    };
+}
+
 function startNextQuestion(dispatcher, state, tick) {
     var q = state.questions[state.currentQuestionIdx];
     state.phase = "question";
@@ -704,6 +764,7 @@ function startNextQuestion(dispatcher, state, tick) {
         }
     }
 
+    var isAllIn = isAllInRound(state.currentQuestionIdx, state.questions.length, state.mode);
     // Send personalized question payload (without correct_index!)
     for (var j = 0; j < state.playerOrder.length; j++) {
         var pl = state.players[state.playerOrder[j]];
@@ -715,7 +776,8 @@ function startNextQuestion(dispatcher, state, tick) {
             prompt: q.prompt,
             options: q.options,
             time_limit: effectiveTimeSec,
-            lifelines_remaining: pl.lifelines
+            lifelines_remaining: pl.lifelines,
+            is_all_in: isAllIn
         };
         dispatcher.broadcastMessage(OP_QUESTION_PUSH, JSON.stringify(payload), [pl.presence]);
     }
@@ -723,11 +785,10 @@ function startNextQuestion(dispatcher, state, tick) {
 
 function finalizeQuestion(dispatcher, state, tick) {
     state.phase = "reveal";
+    state.phaseEndTick = tick + 35; // 3.5s fast reveal
     var q = state.questions[state.currentQuestionIdx];
-    var expLen = (q && q.explanation) ? String(q.explanation).length : 0;
-    var revealTicks = Math.max(52, Math.min(100, Math.round(34 + expLen * 0.65)));
-    state.phaseEndTick = tick + revealTicks;
     var correctIdx = q.correct_index;
+    var isAllIn = isAllInRound(state.currentQuestionIdx, state.questions.length, state.mode);
     var results = [];
 
     for (var i = 0; i < state.playerOrder.length; i++) {
@@ -735,22 +796,24 @@ function finalizeQuestion(dispatcher, state, tick) {
         var wasAlive = (p.lives > 0);
         var isCorrect = wasAlive && !p.skipped && (p.answered && p.choiceIndex === correctIdx);
         var gained = 0;
+        var comboMult = 1;
+        var zeroed = false;
 
-        if (isCorrect) {
-            var remainingTicks = Math.max(0, state.questionEndTick - p.answerTick);
-            var ratio = state.timeLimitTicks > 0 ? (remainingTicks / state.timeLimitTicks) : 0;
-            gained = 100 + Math.round(50 * ratio);
-            p.score += gained;
-            p.correct += 1;
-            p.streak += 1;
-        } else if (wasAlive && !p.skipped) {
-            p.wrong += 1;
-            p.streak = 0;
-            if (state.mode === "survival") {
-                p.lives = Math.max(0, p.lives - 1);
+        if (wasAlive) {
+            var res = computeRoundScore(p.score, p.streak, isCorrect, p.skipped, isAllIn);
+            p.score = res.new_score;
+            p.streak = res.new_streak;
+            gained = res.points_gained;
+            comboMult = res.combo_mult;
+            zeroed = res.zeroed;
+            if (isCorrect) {
+                p.correct += 1;
+            } else if (!p.skipped) {
+                p.wrong += 1;
+                if (state.mode === "survival") {
+                    p.lives = Math.max(0, p.lives - 1);
+                }
             }
-        } else if (wasAlive && p.skipped) {
-            p.streak = 0;
         }
 
         results.push({
@@ -760,6 +823,10 @@ function finalizeQuestion(dispatcher, state, tick) {
             skipped: p.skipped,
             points_gained: gained,
             total_score: p.score,
+            streak: p.streak,
+            combo_mult: comboMult,
+            zeroed: zeroed,
+            is_all_in: isAllIn,
             lives: p.lives
         });
     }
@@ -769,6 +836,7 @@ function finalizeQuestion(dispatcher, state, tick) {
         correct_index: correctIdx,
         correct_text: q.options[correctIdx],
         explanation: q.explanation,
+        is_all_in: isAllIn,
         player_results: results
     }));
 }
@@ -1302,7 +1370,7 @@ var matchLoop = function (ctx, logger, nk, dispatcher, tick, state, messages) {
         }
     } else if (state.phase === "reveal" && tick >= state.phaseEndTick) {
         state.phase = "scoreboard";
-        state.phaseEndTick = tick + 34; // 3.4s scoreboard
+        state.phaseEndTick = tick + 26; // 2.6s fast scoreboard
         dispatcher.broadcastMessage(OP_ROUND_SCOREBOARD, JSON.stringify({
             question_index: state.currentQuestionIdx,
             total_questions: state.mode === "survival" ? 0 : state.questions.length,

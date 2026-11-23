@@ -106,10 +106,14 @@ func show_reveal(data: Dictionary) -> void:
 		var rs := int(r_item.get("total_score", int(score_by_uid.get(ru, 0)) + int(r_item.get("points_gained", 0))))
 		top_score = maxi(top_score, rs)
 
+	var is_all_in := bool(data.get("is_all_in", false))
 	var my_correct := false
 	var my_skipped := false
 	var my_streak := 0
 	var my_lives := 3
+	var my_gained := 0
+	var my_combo_mult := 1
+	var my_zeroed := false
 	for idx in range(results.size()):
 		var r: Dictionary = results[idx]
 		var uid := String(r.get("user_id", ""))
@@ -122,6 +126,9 @@ func show_reveal(data: Dictionary) -> void:
 			my_skipped = skipped
 			my_streak = int(r.get("streak", 0))
 			my_lives = int(r.get("lives", 3))
+			my_gained = gained
+			my_combo_mult = int(r.get("combo_mult", GameState.combo_multiplier_for_streak(my_streak) if ok else 1))
+			my_zeroed = bool(r.get("zeroed", false))
 
 		var card_data := r.duplicate()
 		if card_data.has("total_score"):
@@ -129,6 +136,7 @@ func show_reveal(data: Dictionary) -> void:
 		elif not card_data.has("score"):
 			card_data["score"] = int(score_by_uid.get(uid, 0)) + gained
 		card_data["is_leader"] = (top_score > 0 and int(card_data["score"]) == top_score)
+		card_data["is_all_in"] = bool(r.get("is_all_in", is_all_in))
 
 		var card := PlayerNameplateCard.new()
 		nameplates_overlay.add_child(card)
@@ -146,14 +154,23 @@ func show_reveal(data: Dictionary) -> void:
 		var gained := int(r.get("points_gained", 0))
 		_comp_cards[idx].play_feedback_motion(ok, 0.05 + float(idx) * 0.045, gained if ok else 0)
 
-	if my_correct:
-		header_lbl.text = "✓ RESPOSTA CORRETA!"
+	if is_all_in and my_correct:
+		header_lbl.text = "🔥 VALENDO TUDO! +%d PTS (PLACAR DOBRADO!)" % my_gained
+		_apply_banner_theme(Color(0.03, 0.16, 0.30, 0.94), UIThemeHelper.COL_GOLD_BORDER, Color(0.08, 0.56, 0.28, 0.96), Color(0.45, 0.96, 0.62))
+	elif is_all_in and my_zeroed:
+		header_lbl.text = "💥 VALENDO TUDO! ERROU E ZEROU O PLACAR!"
+		_apply_banner_theme(Color(0.14, 0.05, 0.22, 0.94), UIThemeHelper.COL_GOLD_BORDER, Color(0.62, 0.12, 0.22, 0.96), Color(1.0, 0.48, 0.54))
+	elif my_correct and my_combo_mult >= 2:
+		header_lbl.text = "✓ ACERTOU! 🔥 COMBO %dx (+%d PTS)" % [my_combo_mult, my_gained]
+		_apply_banner_theme(Color(0.03, 0.16, 0.30, 0.94), UIThemeHelper.COL_GOLD_BORDER, Color(0.08, 0.56, 0.28, 0.96), Color(0.45, 0.96, 0.62))
+	elif my_correct:
+		header_lbl.text = "✓ RESPOSTA CORRETA! (+%d PTS)" % my_gained
 		_apply_banner_theme(Color(0.03, 0.16, 0.30, 0.94), UIThemeHelper.COL_GOLD_BORDER, Color(0.08, 0.56, 0.28, 0.96), Color(0.45, 0.96, 0.62))
 	elif my_skipped:
-		header_lbl.text = "⏭ PERGUNTA PULADA • A CERTA ERA:"
+		header_lbl.text = "⏭ PERGUNTA PULADA (+0 PTS) • A CERTA ERA:"
 		_apply_banner_theme(Color(0.07, 0.08, 0.30, 0.94), UIThemeHelper.COL_PURPLE_BORDER, Color(0.38, 0.14, 0.68, 0.96), Color(0.78, 0.52, 1.0))
 	else:
-		header_lbl.text = "✗ NÃO FOI DESSA VEZ • A RESPOSTA CERTA É:"
+		header_lbl.text = "✗ NÃO FOI DESSA VEZ (+0 PTS) • A CERTA É:"
 		_apply_banner_theme(Color(0.14, 0.05, 0.22, 0.94), UIThemeHelper.COL_GOLD_BORDER, Color(0.62, 0.12, 0.22, 0.96), Color(1.0, 0.48, 0.54))
 
 	UIThemeHelper.animate_pop_in(banner_panel, 0.0, 0.24)
@@ -168,10 +185,10 @@ func show_reveal(data: Dictionary) -> void:
 		if my_correct:
 			stage.trigger_confetti(true)
 
-	var rev_pick := HostLines.reveal_line(my_correct, my_skipped, c_text, my_streak, my_lives, GameState.current_mode, explanation_lbl.text)
+	var rev_pick := HostLines.reveal_line(my_correct, my_skipped, c_text, my_streak, my_lives, GameState.current_mode, my_combo_mult, is_all_in, my_zeroed)
 	var host_line := String(rev_pick[0])
 	var host_anim := String(rev_pick[1])
-	AudioManager.speak_host(host_line, host_line, host_anim, 5.2, true)
+	AudioManager.speak_host(host_line, host_line, host_anim, 3.0, true)
 
 func _layout_nameplates() -> void:
 	if nameplates_overlay == null or not is_inside_tree():

@@ -178,6 +178,61 @@ func set_profile_data(new_profile: Dictionary) -> void:
 func get_equipped() -> Dictionary:
 	return profile.get("equipped", {})
 
+const BASE_ANSWER_POINTS: int = 100
+
+func combo_multiplier_for_streak(streak: int) -> int:
+	if streak >= 10:
+		return 10
+	if streak >= 5:
+		return 5
+	if streak >= 2:
+		return 2
+	return 1
+
+func is_all_in_round(q_idx: int, total_q: int, mode: String) -> bool:
+	if mode == "survival":
+		return ((q_idx + 1) % 5) == 0
+	return total_q >= 3 and q_idx == total_q - 1
+
+func compute_round_score(old_score: int, old_streak: int, is_correct: bool, is_skipped: bool, is_all_in: bool) -> Dictionary:
+	if is_correct:
+		var new_streak := old_streak + 1
+		var mult := combo_multiplier_for_streak(new_streak)
+		var normal_gain := BASE_ANSWER_POINTS * mult
+		var new_score := old_score + normal_gain
+		if is_all_in:
+			new_score = (old_score * 2 + normal_gain) if old_score > 0 else (normal_gain * 2)
+		return {
+			"new_score": new_score,
+			"points_gained": new_score - old_score,
+			"new_streak": new_streak,
+			"combo_mult": mult,
+			"zeroed": false,
+		}
+	if is_skipped:
+		return {
+			"new_score": old_score,
+			"points_gained": 0,
+			"new_streak": 0,
+			"combo_mult": 1,
+			"zeroed": false,
+		}
+	if is_all_in:
+		return {
+			"new_score": 0,
+			"points_gained": -old_score,
+			"new_streak": 0,
+			"combo_mult": 1,
+			"zeroed": true,
+		}
+	return {
+		"new_score": old_score,
+		"points_gained": 0,
+		"new_streak": 0,
+		"combo_mult": 1,
+		"zeroed": false,
+	}
+
 func is_host() -> bool:
 	return is_training_mode or (not user_id.is_empty() and user_id == host_user_id)
 

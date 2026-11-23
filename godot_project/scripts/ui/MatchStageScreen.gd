@@ -332,6 +332,7 @@ func _push_next_training_question() -> void:
 		"options": q.get("options", []),
 		"time_limit": _train_max_time,
 		"lifelines_remaining": _train_lifelines.duplicate(),
+		"is_all_in": GameState.is_all_in_round(_train_idx, _train_questions.size(), GameState.current_mode),
 	}
 	GameState.current_question = payload
 	_on_question_received(payload)
@@ -427,16 +428,15 @@ func _finish_training_question() -> void:
 	var correct_idx := int(q.get("correct_index", 0))
 	var opts: Array = q.get("options", [])
 	var is_correct := (not _train_skipped) and (_train_choice == correct_idx)
-	var gained := 0
+	var is_all_in := GameState.is_all_in_round(_train_idx, _train_questions.size(), GameState.current_mode)
+	var p_res := GameState.compute_round_score(_train_score, _train_streak, is_correct, _train_skipped, is_all_in)
+	var gained := int(p_res["points_gained"])
+	_train_score = int(p_res["new_score"])
+	_train_streak = int(p_res["new_streak"])
 	if is_correct:
-		var speed_bonus := roundi(50.0 * clampf(_train_time_left / maxf(_train_max_time, 1.0), 0.0, 1.0))
-		gained = 100 + speed_bonus
-		_train_score += gained
 		_train_correct += 1
-		_train_streak += 1
 	elif not _train_skipped:
 		_train_wrong += 1
-		_train_streak = 0
 		if GameState.current_mode == "survival":
 			_train_lives = maxi(_train_lives - 1, 0)
 
@@ -444,6 +444,9 @@ func _finish_training_question() -> void:
 	p_entry["correct"] = is_correct
 	p_entry["points_gained"] = gained
 	p_entry["skipped"] = _train_skipped
+	p_entry["combo_mult"] = int(p_res["combo_mult"])
+	p_entry["zeroed"] = bool(p_res["zeroed"])
+	p_entry["is_all_in"] = is_all_in
 
 	var results_list: Array = [p_entry]
 	for b in _train_bots:
@@ -458,26 +461,32 @@ func _finish_training_question() -> void:
 			"answered": true,
 			"connected": true,
 			"equipped": b["equipped"],
+			"streak": int(b["streak"]),
+			"combo_mult": 1,
+			"zeroed": false,
+			"is_all_in": is_all_in,
 		}
 		if int(b["lives"]) > 0:
 			var b_choice := int(b["planned_choice"])
 			var b_elapsed := float(b["target_elapsed"])
 			b["total_ms"] = int(b["total_ms"]) + int(b_elapsed * 1000.0)
 			b["resp_count"] = int(b["resp_count"]) + 1
-			if b_choice == correct_idx:
-				var rem_ratio := clampf((_train_max_time - b_elapsed) / maxf(_train_max_time, 1.0), 0.0, 1.0)
-				var b_gain := 100 + roundi(50.0 * rem_ratio)
-				b["score"] = int(b["score"]) + b_gain
+			var b_correct := (b_choice == correct_idx)
+			var b_res := GameState.compute_round_score(int(b["score"]), int(b["streak"]), b_correct, false, is_all_in)
+			b["score"] = int(b_res["new_score"])
+			b["streak"] = int(b_res["new_streak"])
+			if b_correct:
 				b["correct"] = int(b["correct"]) + 1
-				b["streak"] = int(b["streak"]) + 1
 				b_entry["correct"] = true
-				b_entry["points_gained"] = b_gain
 			else:
 				b["wrong"] = int(b["wrong"]) + 1
-				b["streak"] = 0
 				if GameState.current_mode == "survival":
 					b["lives"] = maxi(int(b["lives"]) - 1, 0)
+			b_entry["points_gained"] = int(b_res["points_gained"])
 			b_entry["score"] = int(b["score"])
+			b_entry["streak"] = int(b["streak"])
+			b_entry["combo_mult"] = int(b_res["combo_mult"])
+			b_entry["zeroed"] = bool(b_res["zeroed"])
 			b_entry["lives"] = int(b["lives"])
 		results_list.append(b_entry)
 
@@ -488,12 +497,13 @@ func _finish_training_question() -> void:
 		"correct_index": correct_idx,
 		"correct_text": String(opts[correct_idx]) if correct_idx < opts.size() else "",
 		"explanation": String(q.get("explanation", "")),
+		"is_all_in": is_all_in,
 		"player_results": results_list,
 	}
 	GameState.last_reveal = reveal_data
 	_on_reveal_received(reveal_data)
 
-	await _wait_min_and_speech(3.2, 13.0)
+	await _wait_min_and_speech(2.4, 3.0)
 	if not is_inside_tree():
 		return
 
@@ -506,7 +516,7 @@ func _finish_training_question() -> void:
 	GameState.last_scoreboard = sb_data
 	_on_scoreboard_received(sb_data)
 
-	await _wait_min_and_speech(2.2, 5.5)
+	await _wait_min_and_speech(2.0, 2.5)
 	if not is_inside_tree():
 		return
 	_train_idx += 1

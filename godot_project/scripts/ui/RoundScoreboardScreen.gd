@@ -40,7 +40,8 @@ func show_scoreboard(data: Dictionary) -> void:
 		l_name.add_theme_font_size_override("font_size", 17)
 		var l_stats := Label.new()
 		var streak_val := int(s.get("streak", 0))
-		var streak_str := "  🔥%dx" % streak_val if streak_val >= 2 else "  Seq:%d" % streak_val
+		var c_mult := GameState.combo_multiplier_for_streak(streak_val)
+		var streak_str := "  🔥%dx" % c_mult if c_mult >= 2 else "  Seq:%d" % streak_val
 		var lives_str := "  ♥%d" % int(s.get("lives", 3)) if GameState.current_mode == "survival" else ""
 		l_stats.text = "✓%d  ✗%d%s%s" % [
 			int(s.get("correct", 0)),

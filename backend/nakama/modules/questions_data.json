@@ -1,0 +1,4802 @@
+[
+  {
+    "id": "q_001",
+    "prompt": "Qual é a cor do céu em um dia limpo sem nuvens?",
+    "options": [
+      "Transparente quadriculado com listras de zebra",
+      "Verde-limão fosforescente logo depois do almoço",
+      "Cinza-chumbo escuro de segunda-feira chuvosa",
+      "Azul claro brilhante espalhado pelo horizonte"
+    ],
+    "correct_index": 3,
+    "explanation": "Em um dia limpo de sol, a atmosfera espalha a luz azul pelo céu.",
+    "category": "Conhecimentos básicos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_002",
+    "prompt": "Quantos dias formam uma semana inteira no calendário?",
+    "options": [
+      "Cinco dias úteis mais dois domingos repetidos",
+      "Oito dias corridos quando tem feriado na quinta",
+      "Dezessete meios-dias contados de trás pra frente",
+      "Sete dias seguidos, de domingo até sábado"
+    ],
+    "correct_index": 3,
+    "explanation": "Uma semana completa tem sempre 7 dias.",
+    "category": "Conhecimentos básicos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_003",
+    "prompt": "O que uma vaca adulta bebe quando está com sede no pasto?",
+    "options": [
+      "Leite integral bem gelado direto da caixinha",
+      "Água fresca, exatamente como os outros animais",
+      "Café preto sem açúcar antes de começar a pastar",
+      "Suco natural de capim batido com hortelã"
+    ],
+    "correct_index": 1,
+    "explanation": "Vacas produzem leite para o bezerro, mas bebem água!",
+    "category": "Conhecimentos básicos",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_004",
+    "prompt": "Qual é a estação do ano conhecida pelo calor intenso e férias de praia?",
+    "options": [
+      "O verão ensolarado dos dias mais quentes",
+      "O inverno rigoroso das manhãs de julho",
+      "A primavera nevada que congela as piscinas",
+      "O outono gelado onde todo mundo usa casaco"
+    ],
+    "correct_index": 0,
+    "explanation": "O verão é a estação mais quente do ano.",
+    "category": "Conhecimentos básicos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_005",
+    "prompt": "Qual astro ilumina e aquece a Terra durante o dia?",
+    "options": [
+      "O planeta Marte quando acende o farol alto",
+      "A lâmpada gigante do poste da esquina principal",
+      "O Sol, a estrela central do nosso sistema solar",
+      "A Lua cheia ligada na tomada de alta voltagem"
+    ],
+    "correct_index": 2,
+    "explanation": "O Sol é a estrela que ilumina e aquece o nosso planeta durante o dia.",
+    "category": "Conhecimentos básicos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_006",
+    "prompt": "De que cor é a neve que cai das nuvens no inverno?",
+    "options": [
+      "Branca como pequenos cristais de gelo puro",
+      "Marrom-chocolate com cobertura de granulado",
+      "Roxa cintilante por causa do frio da madrugada",
+      "Amarela fluorescente quando ninguém está olhando"
+    ],
+    "correct_index": 0,
+    "explanation": "A neve limpa reflete toda a luz visível e por isso é branca.",
+    "category": "Conhecimentos básicos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_007",
+    "prompt": "Quantas letras existem na palavra 'SOL'?",
+    "options": [
+      "Quatro letras se você falar bem devagarzinho",
+      "Cinco letras contando os raios de luz ao redor",
+      "Exatamente três letras: um S, um O e um L",
+      "Duas vogais redondas e três consoantes mudas"
+    ],
+    "correct_index": 2,
+    "explanation": "A palavra S-O-L possui exatamente 3 letras.",
+    "category": "Conhecimentos básicos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_008",
+    "prompt": "Qual palavra representa o oposto direto de 'quente'?",
+    "options": [
+      "Ensolarado durante uma meia-noite de verão",
+      "Morno apressado saindo da panela de pressão",
+      "Frio, como a água gelada saindo da geladeira",
+      "Apimentado com cubos de gelo por cima"
+    ],
+    "correct_index": 2,
+    "explanation": "O antônimo direto de quente é frio.",
+    "category": "Conhecimentos básicos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_009",
+    "prompt": "O que costumamos vestir nos pés antes de calçar o tênis?",
+    "options": [
+      "Duas toucas de banho amarradas no calcanhar",
+      "Um par de luvas de lã com cinco dedos",
+      "Dois cachecóis enrolados na ponta do dedão",
+      "Um par de meias macias para proteger os pés"
+    ],
+    "correct_index": 3,
+    "explanation": "Colocamos meias nos pés antes de calçar o tênis.",
+    "category": "Conhecimentos básicos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_010",
+    "prompt": "Qual mês do calendário vem imediatamente depois de janeiro?",
+    "options": [
+      "Julho adiantado para trazer as férias do meio do ano",
+      "Dezembro voltando para buscar o Ano-Novo",
+      "Março pulando a fila para acabar o verão",
+      "Fevereiro, o segundo mês do nosso calendário"
+    ],
+    "correct_index": 3,
+    "explanation": "Fevereiro é o segundo mês do ano, logo após janeiro.",
+    "category": "Conhecimentos básicos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_011",
+    "prompt": "Quando colocamos água líquida na forminha do congelador, ela vira o quê?",
+    "options": [
+      "Vidro temperado que não derrete no copo",
+      "Gelo sólido depois de ficar bem congelada",
+      "Vapor quentinho guardado em cubos quadrados",
+      "Algodão-doce transparente sem nenhum açúcar"
+    ],
+    "correct_index": 1,
+    "explanation": "Quando a água esfria abaixo de 0 °C, ela congela e vira gelo.",
+    "category": "Conhecimentos básicos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_012",
+    "prompt": "Qual objeto escolar usamos para recortar uma folha de papel?",
+    "options": [
+      "Uma tesoura com duas lâminas que abrem e fecham",
+      "Uma borracha macia de apagar lápis preto",
+      "Uma colher de sopa com cabo de plástico",
+      "Um martelo de borracha usado em oficinas"
+    ],
+    "correct_index": 0,
+    "explanation": "A tesoura é a ferramenta feita para cortar papel.",
+    "category": "Conhecimentos básicos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_013",
+    "prompt": "Em qual ponto cardeal o Sol nasce todas as manhãs?",
+    "options": [
+      "No oeste, onde ele aproveita para dormir cedo",
+      "Exatamente no meio do telhado da casa vizinha",
+      "No sul, logo depois de tomar o café da manhã",
+      "No leste, surgindo no horizonte ao amanhecer"
+    ],
+    "correct_index": 3,
+    "explanation": "O Sol nasce sempre no lado leste e se põe no oeste.",
+    "category": "Conhecimentos básicos",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_014",
+    "prompt": "Qual é a primeira letra do nosso alfabeto?",
+    "options": [
+      "A letra Z virada de ponta-cabeça no caderno",
+      "A letra A, que abre a fila das vinte e seis letras",
+      "A letra O, porque é redonda como uma roda",
+      "A letra B, porque começa a palavra 'básico'"
+    ],
+    "correct_index": 1,
+    "explanation": "O alfabeto português começa pela vogal A.",
+    "category": "Conhecimentos básicos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_015",
+    "prompt": "Quantos meses formam um ano completo no calendário?",
+    "options": [
+      "Doze meses, começando em janeiro e indo até dezembro",
+      "Sete meses que duram cinquenta dias cada um",
+      "Dez meses longos e duas semanas de sobra",
+      "Vinte e quatro meses curtos de quinze dias cada"
+    ],
+    "correct_index": 0,
+    "explanation": "Um ano completo do calendário possui 12 meses.",
+    "category": "Conhecimentos básicos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_016",
+    "prompt": "Qual cor aparece quando misturamos tinta branca com tinta preta?",
+    "options": [
+      "Verde-abacate brilhante com pintinhas douradas",
+      "Amarelo-mostarda que brilha no quarto escuro",
+      "Azul-marinho transparente igual água de piscina",
+      "Cinza, combinando o claro do branco com o escuro"
+    ],
+    "correct_index": 3,
+    "explanation": "A mistura de preto com branco produz tons de cinza.",
+    "category": "Conhecimentos básicos",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_017",
+    "prompt": "Como os peixes conseguem respirar debaixo d'água?",
+    "options": [
+      "Usando pequenos cilindros invisíveis de mergulho",
+      "Por um canudinho natural que sobe até a superfície",
+      "Prendendo o fôlego por três semanas seguidas",
+      "Pelas brânquias, retirando o oxigênio dissolvido na água"
+    ],
+    "correct_index": 3,
+    "explanation": "Os peixes respiram através das brânquias (também chamadas de guelras).",
+    "category": "Conhecimentos básicos",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_018",
+    "prompt": "Quantas horas tem um dia inteiro, contando dia e noite?",
+    "options": [
+      "Vinte e quatro horas para a Terra girar completa",
+      "Doze horas pela manhã e mais dez horas à noite",
+      "Cem horas quando a segunda-feira demora a passar",
+      "Sessenta horas rápidas que passam voando"
+    ],
+    "correct_index": 0,
+    "explanation": "Um dia completo tem exatamente 24 horas.",
+    "category": "Conhecimentos básicos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_019",
+    "prompt": "Qual é o nome do satélite natural que gira ao redor da Terra?",
+    "options": [
+      "Um satélite de televisão com duas antenas",
+      "Uma estrela cadente estacionada na esquina do céu",
+      "O planeta Vênus dando carona para as nuvens",
+      "A Lua, que brilha no céu refletindo a luz do Sol"
+    ],
+    "correct_index": 3,
+    "explanation": "A Lua é o único satélite natural permanente do planeta Terra.",
+    "category": "Conhecimentos básicos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_020",
+    "prompt": "Qual veículo tem duas rodas, guidão e se move quando pedalamos?",
+    "options": [
+      "Uma cadeira de escritório descendo a ladeira",
+      "Um patinete elétrico movido a turbina de avião",
+      "Uma bicicleta equilibrada sobre dois pneus",
+      "Um carro esportivo com duas rodas guardadas"
+    ],
+    "correct_index": 2,
+    "explanation": "A bicicleta possui duas rodas, guidão e pedais.",
+    "category": "Conhecimentos básicos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_021",
+    "prompt": "O que o motorista deve fazer quando o semáforo fica vermelho?",
+    "options": [
+      "Engatar a marcha a ré e voltar para a garagem",
+      "Parar o veículo antes da faixa de pedestres",
+      "Acelerar rápido antes que a luz fique mais vermelha",
+      "Buzinar três vezes para cumprimentar o guarda"
+    ],
+    "correct_index": 1,
+    "explanation": "O sinal vermelho indica parada obrigatória no trânsito.",
+    "category": "Conhecimentos básicos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_022",
+    "prompt": "Qual é o idioma oficial falado pelas pessoas no Brasil?",
+    "options": [
+      "O idioma brasileiro com sotaque espanholado",
+      "A língua portuguesa, falada em todo o território nacional",
+      "O espanhol falado bem devagar sem enrolar a língua",
+      "O latim tropical ensinado nas praias de domingo"
+    ],
+    "correct_index": 1,
+    "explanation": "O idioma oficial do Brasil é a língua portuguesa.",
+    "category": "Conhecimentos básicos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_023",
+    "prompt": "Como chamamos a água que cai das nuvens em forma de gotas?",
+    "options": [
+      "Refresco natural de céu em dias nublados",
+      "Orvalho voador que despenca do arco-íris",
+      "Chuva, que molha a terra, as plantas e as ruas",
+      "Sopa fria de nuvem temperada pelo vento"
+    ],
+    "correct_index": 2,
+    "explanation": "As gotas de água que precipitam das nuvens formam a chuva.",
+    "category": "Conhecimentos básicos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_024",
+    "prompt": "Qual é a cor natural das folhas e da grama bem cuidada?",
+    "options": [
+      "Verde, graças ao pigmento natural chamado clorofila",
+      "Preta com bolinhas brancas em dias de vento",
+      "Laranja-fogo durante todos os meses do ano",
+      "Roxa-azulada quando o sol bate de lado"
+    ],
+    "correct_index": 0,
+    "explanation": "A clorofila dá a cor verde característica às folhas e à grama.",
+    "category": "Conhecimentos básicos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_025",
+    "prompt": "Quantas vogais existem no grupo clássico A, E, I, O, U?",
+    "options": [
+      "Sete vogais contando o ponto de interrogação",
+      "Vinte e uma letras que nunca abrem a boca",
+      "Cinco vogais que usamos para formar as sílabas",
+      "Três vogais inteiras e duas metades emprestadas"
+    ],
+    "correct_index": 2,
+    "explanation": "As vogais A, E, I, O, U são exatamente 5 letras.",
+    "category": "Conhecimentos básicos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_026",
+    "prompt": "Qual objeto usamos na parede ou no pulso para ver as horas?",
+    "options": [
+      "Uma balança que pesa quanto tempo já passou",
+      "Uma bússola que aponta para a hora do almoço",
+      "Um relógio que marca horas, minutos e segundos",
+      "Um termômetro que mede a febre da parede"
+    ],
+    "correct_index": 2,
+    "explanation": "O relógio é o instrumento usado para indicar as horas.",
+    "category": "Conhecimentos básicos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_027",
+    "prompt": "O que acontece em um quarto sem janelas quando apagamos a única luz?",
+    "options": [
+      "O teto reflete a luz guardada do dia anterior",
+      "As paredes começam a brilhar em tom azul-claro",
+      "O quarto fica totalmente escuro sem fonte de luz",
+      "As sombras saem dançando em cores fluorescentes"
+    ],
+    "correct_index": 2,
+    "explanation": "Sem nenhuma fonte luminosa acesa, o ambiente fica escuro.",
+    "category": "Conhecimentos básicos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_028",
+    "prompt": "Qual é o nome do planeta em que todos nós moramos?",
+    "options": [
+      "O planeta Terra, o terceiro a partir do Sol",
+      "O planeta Marte depois que pintaram de azul",
+      "O planeta Júpiter durante os dias da semana",
+      "O planeta Saturno, bem no meio dos anéis"
+    ],
+    "correct_index": 0,
+    "explanation": "Nós habitamos o planeta Terra.",
+    "category": "Conhecimentos básicos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_029",
+    "prompt": "Qual estação do ano chega logo depois que o inverno termina?",
+    "options": [
+      "A primavera, estação em que muitas flores desabrocham",
+      "O verão pulando direto sem passar pelas flores",
+      "O outono voltando de marcha a ré no calendário",
+      "Um segundo inverno menor para gastar os casacos"
+    ],
+    "correct_index": 0,
+    "explanation": "Depois do inverno vem sempre a primavera.",
+    "category": "Conhecimentos básicos",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_030",
+    "prompt": "Quantos segundos são necessários para completar 1 minuto?",
+    "options": [
+      "Sessenta segundos dando uma volta completa no ponteiro",
+      "Trinta segundos na ida e vinte segundos na volta",
+      "Cem segundos contados bem depressa no relógio",
+      "Vinte e quatro segundos iguais às horas do dia"
+    ],
+    "correct_index": 0,
+    "explanation": "Um minuto é dividido em exatamente 60 segundos.",
+    "category": "Conhecimentos básicos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_031",
+    "prompt": "De qual material transparente são feitas as vidraças das janelas?",
+    "options": [
+      "De gelo seco que nunca derrete no calor",
+      "De papel-alumínio esticado até ficar invisível",
+      "De madeira transparente lixada até sumir",
+      "De vidro, que deixa a luz passar e barra o vento"
+    ],
+    "correct_index": 3,
+    "explanation": "As vidraças das janelas são feitas de vidro transparente.",
+    "category": "Conhecimentos básicos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_032",
+    "prompt": "Qual período de 24 horas é o oposto do dia claro?",
+    "options": [
+      "O horário de almoço quando fechamos a cortina",
+      "O final de semana chuvoso dentro de casa",
+      "O meio-dia quando passamos debaixo da sombra",
+      "A noite, quando o Sol se põe e o céu escurece"
+    ],
+    "correct_index": 3,
+    "explanation": "O oposto do dia iluminado pelo Sol é a noite.",
+    "category": "Conhecimentos básicos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_033",
+    "prompt": "Qual é o animal doméstico famoso por fazer 'miau'?",
+    "options": [
+      "O bicho peludo que late toda vez que toca a campainha",
+      "Aquele que tem quatro patas, bigodes e é chamado de gato",
+      "O peixinho laranja que faz bolhas redondas no aquário",
+      "O pássaro colorido que repete o nome do vizinho na varanda"
+    ],
+    "correct_index": 1,
+    "explanation": "Quem mia e tem bigodes compridos é o gato!",
+    "category": "Animais",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_034",
+    "prompt": "Qual animal é conhecido como o melhor amigo do homem e late?",
+    "options": [
+      "O gato persa quando fica bravo com o novelo",
+      "O coelho branco que bate as orelhas no jardim",
+      "O jabuti que corre atrás da bola no quintal",
+      "O cachorro, que late e abana o rabo de alegria"
+    ],
+    "correct_index": 3,
+    "explanation": "O cachorro é o famoso companheiro que late e abana o rabo.",
+    "category": "Animais",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_035",
+    "prompt": "Qual é a grande ave africana que corre muito rápido, mas não voa?",
+    "options": [
+      "O pelicano que escondeu as penas dentro do bico",
+      "O beija-flor gigante que mora no meio do deserto",
+      "O avestruz, que tem pernas longas e bota ovos enormes",
+      "A águia-real quando decide caminhar para poupar as asas"
+    ],
+    "correct_index": 2,
+    "explanation": "O avestruz é a maior ave viva: corre muito, mas não voa.",
+    "category": "Animais",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_036",
+    "prompt": "Qual inseto listrado visita as flores e fabrica o mel?",
+    "options": [
+      "A formiga doceira que trabalha dentro do açucareiro",
+      "O vagalume que usa a lanterna para cozinhar xarope",
+      "A abelha, que coleta o néctar e produz mel na colmeia",
+      "A joaninha pintada que carrega potinhos nas costas"
+    ],
+    "correct_index": 2,
+    "explanation": "As abelhas transformam o néctar das flores em mel na colmeia.",
+    "category": "Animais",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_037",
+    "prompt": "Qual animal da savana tem o pescoço mais comprido do mundo?",
+    "options": [
+      "O camelo que esticou a corcova para cima da cabeça",
+      "O hipopótamo depois de fazer dez anos de alongamento",
+      "A zebra quando sobe na ponta dos cascos para olhar longe",
+      "A girafa, que alcança as folhas no alto das árvores"
+    ],
+    "correct_index": 3,
+    "explanation": "A girafa tem o pescoço mais longo entre todos os animais terrestres.",
+    "category": "Animais",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_038",
+    "prompt": "Qual bichinho de jardim anda devagar e leva sua concha nas costas?",
+    "options": [
+      "A minhoca quando veste um capacete de folha seca",
+      "O grilo que carrega uma mochila de grama nas patas",
+      "A lagarta que alugou uma pedrinha redonda para morar",
+      "O caracol, que se esconde dentro da própria concha espiral"
+    ],
+    "correct_index": 3,
+    "explanation": "O caracol carrega sua concha calcária em espiral nas costas.",
+    "category": "Animais",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_039",
+    "prompt": "Qual mamífero que vive no oceano é o maior animal do planeta?",
+    "options": [
+      "O tubarão-branco depois de repetir o almoço três vezes",
+      "A baleia-azul, que pode passar de vinte e cinco metros",
+      "O polvo gigante quando estica todos os oito braços",
+      "O golfinho-rei que nada escoltado por cardumes inteiros"
+    ],
+    "correct_index": 1,
+    "explanation": "A baleia-azul é o maior animal do planeta Terra.",
+    "category": "Animais",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_040",
+    "prompt": "Qual animal africano parece um cavalo, mas tem o corpo todo listrado?",
+    "options": [
+      "A hiena quando veste camisa de time alvinegro",
+      "A zebra, famosa pelas listras pretas e brancas pelo corpo",
+      "O antílope que corre tão rápido que vira código de barras",
+      "O cavalo branco que encostou na grade recém-pintada"
+    ],
+    "correct_index": 1,
+    "explanation": "A zebra é o equino africano coberto por listras pretas e brancas.",
+    "category": "Animais",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_041",
+    "prompt": "Qual pequeno animal de oito patas tece teias para pegar insetos?",
+    "options": [
+      "O besouro tecelão que costura folhas com linha de algodão",
+      "A centopeia que usa metade das patas para fazer tricô",
+      "O escorpião que pendura redes de descanso nos galhos",
+      "A aranha, que produz fios de seda muito resistentes"
+    ],
+    "correct_index": 3,
+    "explanation": "As aranhas são aracnídeos de oito patas que constroem teias de seda.",
+    "category": "Animais",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_042",
+    "prompt": "Qual é o grande mamífero cinzento que possui uma tromba comprida?",
+    "options": [
+      "O elefante, o maior mamífero terrestre com grandes orelhas",
+      "O tamanduá-bandeira quando usa um cachecol grosso",
+      "O hipopótamo que respira por um snorkel natural",
+      "O rinoceronte quando troca o chifre por uma mangueira"
+    ],
+    "correct_index": 0,
+    "explanation": "O elefante tem tromba flexível, presas de marfim e grandes orelhas.",
+    "category": "Animais",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_043",
+    "prompt": "Qual animal adora comer bananas e pula de galho em galho?",
+    "options": [
+      "O coelho da floresta que aprendeu a escalar coqueiros",
+      "O tucano de quatro patas que descasca frutas com a cauda",
+      "O macaco, muito ágil nas copas das árvores tropicais",
+      "A capivara acrobata que mora no topo dos pinheiros"
+    ],
+    "correct_index": 2,
+    "explanation": "Os macacos são primatas ágeis que vivem nas árvores e adoram frutas.",
+    "category": "Animais",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_044",
+    "prompt": "Qual ave brasileira de penas verdes é famosa por imitar a voz humana?",
+    "options": [
+      "O pombo-correio que entrega recados falando no microfone",
+      "O papagaio, capaz de aprender e repetir várias palavras",
+      "A coruja buraqueira que conta piadas durante a madrugada",
+      "O canário amarelo que lê jornal em voz alta de manhã"
+    ],
+    "correct_index": 1,
+    "explanation": "O papagaio é famoso pela capacidade de vocalizar e imitar palavras.",
+    "category": "Animais",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_045",
+    "prompt": "Qual animal vive dentro dos rios e mares, tem escamas e nadadeiras?",
+    "options": [
+      "A lontra que colou moedinhas prateadas pelo corpo todo",
+      "O pato mergulhador que tirou as penas para nadar melhor",
+      "O sapo-boi quando veste roupa brilhante de lantejoulas",
+      "O peixe, que nada com nadadeiras e respira debaixo d'água"
+    ],
+    "correct_index": 3,
+    "explanation": "Os peixes são vertebrados aquáticos dotados de nadadeiras e, em geral, escamas.",
+    "category": "Animais",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_046",
+    "prompt": "Como é chamado o filhotinho amarelo que nasce do ovo da galinha?",
+    "options": [
+      "O pintinho, que faz 'piu-piu' e segue a mãe pelo quintal",
+      "O passarinho doméstico que já nasce cantando de galo",
+      "O patinho da lagoa que errou de ninho ao nascer",
+      "O franguinho de bolso que sai do ovo usando gravata"
+    ],
+    "correct_index": 0,
+    "explanation": "O filhote recém-nascido da galinha é o pintinho.",
+    "category": "Animais",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_047",
+    "prompt": "Qual anfíbio verde pula na beira da lagoa e caça moscas com a língua?",
+    "options": [
+      "O jacaré filhote que encolheu depois de tomar banho frio",
+      "O grilo gigante que engoliu uma pedra da cachoeira",
+      "O lagarto saltador que usa mola nas patas traseiras",
+      "O sapo, que coaxa à noite e dá grandes saltos na beira d'água"
+    ],
+    "correct_index": 3,
+    "explanation": "O sapo é o anfíbio saltador famoso pelo som na lagoa e pela língua rápida.",
+    "category": "Animais",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_048",
+    "prompt": "Qual animal símbolo da Austrália anda pulando e leva o filhote na bolsa?",
+    "options": [
+      "O avestruz australiano que usa avental para carregar os ovos",
+      "O coala corredor que guarda folhas de eucalipto no bolso",
+      "O canguru, um marsupial que salta com suas fortes patas traseiras",
+      "O coelho gigante que atravessa o deserto de mochila"
+    ],
+    "correct_index": 2,
+    "explanation": "O canguru fêmea possui o marsúpio (bolsa) para carregar seu filhote.",
+    "category": "Animais",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_049",
+    "prompt": "Qual réptil tem um casco duro nas costas onde pode esconder a cabeça?",
+    "options": [
+      "O tatu-bola quando resolve nadar de costas na praia",
+      "O caranguejo gigante que trocou as pinças por quatro patas",
+      "A tartaruga (ou jabuti), protegida por sua carapaça resistente",
+      "O jacaré que vestiu um escudo de madeira para dormir"
+    ],
+    "correct_index": 2,
+    "explanation": "Tartarugas e jabutis possuem um casco ósseo protetor.",
+    "category": "Animais",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_050",
+    "prompt": "Qual é o único mamífero que voa de verdade e costuma sair à noite?",
+    "options": [
+      "A coruja noturna que escondeu as penas debaixo de um casaco",
+      "O gato preto que salta do muro quando aparece a Lua cheia",
+      "O esquilo-voador que bate o rabo como hélice de helicóptero",
+      "O morcego, que voa com asas de pele e dorme de cabeça para baixo"
+    ],
+    "correct_index": 3,
+    "explanation": "O morcego é o único mamífero capaz de voo verdadeiro.",
+    "category": "Animais",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_051",
+    "prompt": "Qual grande felino de juba volumosa é chamado de 'rei da selva'?",
+    "options": [
+      "O tigre-de-bengala quando deixa o cabelo crescer no inverno",
+      "A onça-pintada usando uma coroa de folhas douradas",
+      "O leopardo que ganhou a eleição entre os animais da floresta",
+      "O leão, famoso pelo rugido forte e pela juba ao redor da cabeça"
+    ],
+    "correct_index": 3,
+    "explanation": "O leão macho possui juba imponente e é conhecido como o rei da selva.",
+    "category": "Animais",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_052",
+    "prompt": "No que uma lagarta se transforma depois de sair do seu casulo?",
+    "options": [
+      "Em uma abelha sem ferrão que só come folhas verdes",
+      "Em uma borboleta colorida que voa de flor em flor",
+      "Em uma minhoca com asas transparentes de plástico",
+      "Em uma libélula que pisca no escuro como vagalume"
+    ],
+    "correct_index": 1,
+    "explanation": "Pela metamorfose, a lagarta se transforma em borboleta (ou mariposa).",
+    "category": "Animais",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_053",
+    "prompt": "Qual bichinho peludo de estimação adora brincar com novelos de lã?",
+    "options": [
+      "O porquinho-da-índia que tece tapetes na gaiola",
+      "O gato doméstico, sempre curioso com fios que se mexem",
+      "O cãozinho pastor que tosquia as ovelhas da sala",
+      "O coelho angorá que enrola a própria lã para dormir"
+    ],
+    "correct_index": 1,
+    "explanation": "Gatos têm instinto caçador e adoram brincar com fios e bolinhas.",
+    "category": "Animais",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_054",
+    "prompt": "Qual réptil tem o corpo comprido, não tem patas e rasteja pelo chão?",
+    "options": [
+      "O camaleão quando se estica inteiro para imitar um galho",
+      "A cobra (serpente), que desliza sinuosamente pelo solo",
+      "A enguia terrestre que passeia pelos jardins em dias secos",
+      "O lagarto que tirou as quatro patas para passar por baixo da porta"
+    ],
+    "correct_index": 1,
+    "explanation": "As cobras (serpentes) são répteis sem patas que rastejam.",
+    "category": "Animais",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_055",
+    "prompt": "Qual animal da fazenda tem o corpo coberto de lã macia?",
+    "options": [
+      "O coelho gigante que faz 'mééé' no meio do pasto",
+      "A cabra montanhesa quando veste um casaco de algodão",
+      "O bezerro branco que tomou banho com amaciante",
+      "A ovelha, cuja lã é tosquiada para fabricar roupas de frio"
+    ],
+    "correct_index": 3,
+    "explanation": "A ovelha fornece a lã natural usada em agasalhos e tecidos.",
+    "category": "Animais",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_056",
+    "prompt": "Qual animal marinho inteligente possui cabeça arredondada e oito tentáculos?",
+    "options": [
+      "O caranguejo-aranha quando esconde a carapaça na areia",
+      "A água-viva que amarrou oito cordas para nadar contra a maré",
+      "O polvo, um molusco marinho com oito braços cheios de ventosas",
+      "A estrela-do-mar que ganhou três pontas extras no aniversário"
+    ],
+    "correct_index": 2,
+    "explanation": "O polvo é famoso por sua inteligência e por seus oito tentáculos com ventosas.",
+    "category": "Animais",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_057",
+    "prompt": "Qual ave que parece vestir um smoking preto e branco vive no gelo do sul?",
+    "options": [
+      "O pato-real quando viaja de férias para os icebergs",
+      "O albatroz que encolheu as asas para escorregar na neve",
+      "A gaivota elegante que vai para festas no Polo Norte",
+      "O pinguim, uma ave que não voa no ar, mas nada com perfeição"
+    ],
+    "correct_index": 3,
+    "explanation": "Os pinguins têm plumagem preta e branca e são exímios nadadores.",
+    "category": "Animais",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_058",
+    "prompt": "Qual grande mamífero herbívoro é famoso por ter um ou dois chifres bem sobre o focinho?",
+    "options": [
+      "O búfalo africano que colou os dois chifres na ponta do nariz",
+      "O hipopótamo guerreiro que usa um cone na testa para nadar",
+      "O rinoceronte, animal pesado de pele grossa e chifre frontal",
+      "O javali gigante das savanas que pesa duas toneladas"
+    ],
+    "correct_index": 2,
+    "explanation": "O rinoceronte se destaca pela pele espessa e pelo chifre sobre o focinho.",
+    "category": "Animais",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_059",
+    "prompt": "Qual roedor semiaquático de cauda achatada constrói represas com galhos nos rios?",
+    "options": [
+      "O esquilo nadador que guarda nozes debaixo da cachoeira",
+      "O rato-d'água que empilha pedras para atravessar a correnteza",
+      "A lontra carpinteira que serra troncos com as unhas",
+      "O castor, famoso pelos dentes fortes que cortam madeira"
+    ],
+    "correct_index": 3,
+    "explanation": "Os castores roem árvores e constroem represas e tocas nos rios.",
+    "category": "Animais",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_060",
+    "prompt": "Qual mamífero brasileiro vive nas árvores e se move tão devagar que leva o nome de um pecado capital?",
+    "options": [
+      "O bicho-preguiça, que passa horas pendurado nos galhos com suas garras",
+      "O tamanduá-mirim quando tira uma soneca depois do almoço",
+      "O coala brasileiro que dorme abraçado nas bananeiras",
+      "O macaco-preguiçoso que só acorda nos finais de semana"
+    ],
+    "correct_index": 0,
+    "explanation": "O bicho-preguiça tem metabolismo lento e vive na copa das árvores.",
+    "category": "Animais",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_061",
+    "prompt": "Qual animal do fundo do mar tem cinco pontas e o nome de um astro do céu?",
+    "options": [
+      "O ouriço-sol que escondeu os espinhos para ficar achatado",
+      "A estrela-do-mar, que vive nas pedras e na areia do oceano",
+      "O cavalo-marinho quando deita de braços abertos no coral",
+      "O peixe-lua quando abre cinco barbatanas para brilhar"
+    ],
+    "correct_index": 1,
+    "explanation": "A estrela-do-mar é um equinodermo com formato típico de estrela de cinco braços.",
+    "category": "Animais",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_062",
+    "prompt": "Qual ave da fazenda canta bem alto logo que o Sol começa a nascer?",
+    "options": [
+      "O galo, cujo canto anuncia o amanhecer no galinheiro",
+      "O peru da roça quando toma café forte de madrugada",
+      "O ganso sinfônico que toca trompete na porteira do sítio",
+      "O pavão madrugador que abre a cauda para substituir o despertador"
+    ],
+    "correct_index": 0,
+    "explanation": "O galo é famoso pelo canto 'cocoricó' logo ao amanhecer.",
+    "category": "Animais",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_063",
+    "prompt": "Qual pequeno roedor bochechudo adora correr sem sair do lugar numa rodinha?",
+    "options": [
+      "O hamster, que guarda comida nas bochechas e corre na rodinha",
+      "O coelho anão que treina ciclismo dentro da sala",
+      "O camundongo de corda que precisa girar para recarregar a pilha",
+      "O esquilo doméstico que perdeu o mapa das árvores"
+    ],
+    "correct_index": 0,
+    "explanation": "O hamster tem bolsas nas bochechas e adora correr na roda de exercícios.",
+    "category": "Animais",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_064",
+    "prompt": "Qual é o maior felino selvagem do mundo, famoso pelo pelo laranja com listras pretas?",
+    "options": [
+      "A pantera cor-de-rosa quando toma sol demais na floresta",
+      "O tigre, um predador imponente de pelagem alaranjada com listras escuras",
+      "O guepardo que esticou as pintas redondas até virarem faixas",
+      "O leão asiático depois de passar por baixo de uma cerca pintada"
+    ],
+    "correct_index": 1,
+    "explanation": "O tigre é o maior dos grandes felinos e possui pelagem laranja listrada de preto.",
+    "category": "Animais",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_065",
+    "prompt": "De qual fruta azedinha é feito o suco chamado limonada?",
+    "options": [
+      "Do abacaxi pequeno que encolheu dentro da fruteira",
+      "Do limão espremido com água bem gelada e açúcar a gosto",
+      "Da laranja-lima quando colhida antes de amadurecer no pé",
+      "Do maracujá verde batido sem as sementinhas pretas"
+    ],
+    "correct_index": 1,
+    "explanation": "A limonada tradicional é preparada com suco de limão, água e açúcar.",
+    "category": "Comida",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_066",
+    "prompt": "Qual é o ingrediente principal usado para fazer batata frita?",
+    "options": [
+      "A banana-da-terra cortada em palitinhos quadrados",
+      "A mandioca disfarçada com uniforme de lanchonete",
+      "O chuchu salgado que ganhou crocância na frigideira",
+      "A batata descascada, cortada em tiras e frita bem crocante"
+    ],
+    "correct_index": 3,
+    "explanation": "Como o próprio nome diz, a batata frita é feita de batata!",
+    "category": "Comida",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_067",
+    "prompt": "A partir de qual líquido branco é fabricado o queijo?",
+    "options": [
+      "Da água de coco engrossada com farinha de tapioca",
+      "Do creme de arroz batido na batedeira por três dias",
+      "Da clara de ovo cozida em banho-maria com sal",
+      "Do leite, que passa por coagulação e maturação"
+    ],
+    "correct_index": 3,
+    "explanation": "O queijo é um derivado lácteo produzido a partir do leite.",
+    "category": "Comida",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_068",
+    "prompt": "Qual prato redondo de origem italiana leva massa, molho de tomate e queijo derretido?",
+    "options": [
+      "A pizza, assada no forno e dividida em fatias triangulares",
+      "A lasanha que resolveu abrir os braços em formato de roda",
+      "O pão sírio recheado por fora porque não cabia por dentro",
+      "A torta holandesa salgada que esqueceu o creme doce"
+    ],
+    "correct_index": 0,
+    "explanation": "A pizza é o prato redondo clássico com molho de tomate e queijo.",
+    "category": "Comida",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_069",
+    "prompt": "Qual grão estoura na panela quente fazendo 'pop-pop' no dia de cinema?",
+    "options": [
+      "A ervilha seca depois de pular no óleo bem quente",
+      "O amendoim torrado que tira a casca no susto",
+      "O grão de arroz branco quando fica muito animado no fogo",
+      "O milho de pipoca, que se abre em flocos brancos e crocantes"
+    ],
+    "correct_index": 3,
+    "explanation": "A pipoca é feita aquecendo grãos de um tipo especial de milho.",
+    "category": "Comida",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_070",
+    "prompt": "Qual fruta amarela e comprida vem em pencas e descascamos com as mãos?",
+    "options": [
+      "A banana, uma das frutas mais práticas e populares do Brasil",
+      "A manga amarela que fez regime para caber no lanche",
+      "A espiga de milho doce que perdeu todos os caroços",
+      "O mamão papaia quando cresce apertado no galho"
+    ],
+    "correct_index": 0,
+    "explanation": "A banana nasce em cachos/pencas e tem casca amarela fácil de tirar.",
+    "category": "Comida",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_071",
+    "prompt": "Qual docinho típico de festa de aniversário brasileira é enrolado no chocolate granulado?",
+    "options": [
+      "O quindim de cacau que trocou o coco por chocolate",
+      "O olho-de-sogra que fechou os olhos no meio da festa",
+      "O brigadeiro, feito com leite condensado, chocolate e manteiga",
+      "A trufa mineira que caiu na caixa de formigas doces"
+    ],
+    "correct_index": 2,
+    "explanation": "O brigadeiro é o doce clássico das festas brasileiras.",
+    "category": "Comida",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_072",
+    "prompt": "De qual fruto tropical vêm as sementes usadas para fabricar o chocolate?",
+    "options": [
+      "Da castanha-do-pará depois de derreter em banho-maria",
+      "Do cacau, cujas amêndoas são fermentadas, torradas e moídas",
+      "Da alfarroba encantada que nasce pronta em barras",
+      "Do cafeeiro gigante que dá grãos doces no outono"
+    ],
+    "correct_index": 1,
+    "explanation": "O chocolate é produzido a partir das amêndoas do fruto do cacaueiro.",
+    "category": "Comida",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_073",
+    "prompt": "Qual raiz cor de laranja é a comida favorita do Pernalonga e dos coelhos nos desenhos?",
+    "options": [
+      "A beterraba quando esquece de passar tinta roxa",
+      "A cenoura, crocante e rica em betacaroteno",
+      "O pimentão comprido que cresceu debaixo da terra",
+      "A batata-doce que tomou sol demais na horta"
+    ],
+    "correct_index": 1,
+    "explanation": "A cenoura é a raiz alaranjada famosa nos desenhos de coelhos.",
+    "category": "Comida",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_074",
+    "prompt": "Além do polvilho e dos ovos, qual ingrediente dá nome ao famoso 'pão de queijo'?",
+    "options": [
+      "A manteiga de garrafa que finge ser queijo ralado",
+      "O requeijão de corte que só entra no nome por homenagem",
+      "O fermento mineiro que tem cheiro de fazenda antiga",
+      "O queijo, que deixa a massa saborosa e douradinha por fora"
+    ],
+    "correct_index": 3,
+    "explanation": "O pão de queijo leva bastante queijo curado ralado na massa.",
+    "category": "Comida",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_075",
+    "prompt": "Qual frutinha vermelha tem um cabinho de folhas verdes e pontinhos por fora?",
+    "options": [
+      "A framboesa que alisou o cabelo antes de ir pra feira",
+      "O morango, muito usado em bolos, tortas e vitaminas",
+      "O tomatinho-cereja que caiu na calda de açúcar",
+      "A cereja de bolo quando fica com sardas no verão"
+    ],
+    "correct_index": 1,
+    "explanation": "O morango é vermelho, tem folhas verdes no topo e pontinhos externos.",
+    "category": "Comida",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_076",
+    "prompt": "Qual bebida escura e cheirosa é passada no coador logo cedo no café da manhã?",
+    "options": [
+      "O refrigerante de cola fervido na leiteira da avó",
+      "O chá preto de feijão torrado na frigideira",
+      "O café, preparado com água quente e pó de grãos torrados",
+      "O caldo de cana escuro que dormiu fora da geladeira"
+    ],
+    "correct_index": 2,
+    "explanation": "O café coado quentinho é tradição nas manhãs brasileiras.",
+    "category": "Comida",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_077",
+    "prompt": "Qual sobremesa bem gelada é servida em bolas dentro de uma casquinha crocante?",
+    "options": [
+      "O mousse de geladeira cortado com colher de pedreiro",
+      "O sorvete, que derrete rápido se a gente demorar a tomar",
+      "O chantilly congelado que não cabe dentro do copo",
+      "O iogurte morno servido em copinho de biscoito salgado"
+    ],
+    "correct_index": 1,
+    "explanation": "O sorvete na casquinha é a sobremesa gelada clássica.",
+    "category": "Comida",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_078",
+    "prompt": "Qual pó branco tirado da água do mar usamos na cozinha para salgar a comida?",
+    "options": [
+      "O sal de cozinha, essencial para temperar pratos salgados",
+      "A farinha de mandioca peneirada três vezes na praia",
+      "O fermento químico que perdeu a vontade de crescer",
+      "O açúcar refinado quando está de mau humor na receita"
+    ],
+    "correct_index": 0,
+    "explanation": "O sal (cloreto de sódio) é o tempero que salga os alimentos.",
+    "category": "Comida",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_079",
+    "prompt": "Qual fruta grande e pesada tem casca verde, polpa bem vermelha e sementes pretas?",
+    "options": [
+      "A melancia, super refrescante e composta por mais de 90% de água",
+      "A jaca lisa que cresceu na beira da piscina",
+      "A abóbora-cabotiá quando resolve usar batom vermelho",
+      "O mamão formosa que trocou o laranja pelo vermelho-vivo"
+    ],
+    "correct_index": 0,
+    "explanation": "A melancia tem casca verde firme e interior vermelho suculento.",
+    "category": "Comida",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_080",
+    "prompt": "Qual alimento oval a galinha bota e nós podemos preparar frito, cozido ou mexido?",
+    "options": [
+      "O pãozinho de leite que endureceu a casca ao sol",
+      "A batatinha branca que nasce dentro do ninho de palha",
+      "A mussarela de búfala que rolou para baixo do poleiro",
+      "O ovo, composto por casca, clara e uma gema amarela no centro"
+    ],
+    "correct_index": 3,
+    "explanation": "O ovo de galinha tem clara e gema e é super versátil na cozinha.",
+    "category": "Comida",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_081",
+    "prompt": "No prato feito tradicional do Brasil, o arroz branco faz dupla inseparável com o quê?",
+    "options": [
+      "Com a pipoca doce servida de concha por cima",
+      "Com o feijão cozido com caldo temperado no capricho",
+      "Com o amendoim cozido em calda de hortelã",
+      "Com a granola crocante temperada com alho e cebola"
+    ],
+    "correct_index": 1,
+    "explanation": "Arroz com feijão é a combinação mais tradicional da culinária brasileira.",
+    "category": "Comida",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_082",
+    "prompt": "Qual é a fruta em cachos usada há milhares de anos para fabricar o vinho?",
+    "options": [
+      "A uva, cujo suco fermentado dá origem aos vinhos tintos e brancos",
+      "A jabuticaba gigante cultivada em parreiras europeias",
+      "A ameixa roxa espremida com água com gás no barril",
+      "A amora silvestre colhida apenas em noites de lua cheia"
+    ],
+    "correct_index": 0,
+    "explanation": "O vinho é obtido pela fermentação das uvas.",
+    "category": "Comida",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_083",
+    "prompt": "Qual ingrediente cristalino extraído da cana usamos para adoçar bolos e sucos?",
+    "options": [
+      "O polvilho doce que recebeu esse nome só por simpatia",
+      "O sal grosso lavado em água morna até perder o salgado",
+      "O açúcar, que traz o gosto doce para receitas e bebidas",
+      "A farinha de rosca ralada de sonhos de padaria"
+    ],
+    "correct_index": 2,
+    "explanation": "O açúcar da cana-de-açúcar é o adoçante culinário tradicional.",
+    "category": "Comida",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_084",
+    "prompt": "Qual fruto vermelho é o ingrediente principal do molho ketchup?",
+    "options": [
+      "A beterraba vermelha batida no liquidificador com pimenta",
+      "A maçã do amor derretida sem o palito de madeira",
+      "O tomate, que é cozido e temperado até virar o famoso molho",
+      "O morango maduro cozido com uma pitada de sal e vinagre"
+    ],
+    "correct_index": 2,
+    "explanation": "O ketchup é um molho feito à base de tomate.",
+    "category": "Comida",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_085",
+    "prompt": "Como se chama o prato típico japonês feito com arroz temperado, alga e peixe?",
+    "options": [
+      "O rocambole marinho servido com palitinhos de tricô",
+      "A pamonha oriental enrolada em folha de bananeira escura",
+      "O bolinho de chuva que aprendeu artes marciais no mar",
+      "O sushi, preparado em pequenos bolinhos ou rolinhos"
+    ],
+    "correct_index": 3,
+    "explanation": "O sushi é a especialidade japonesa de arroz avinagrado com peixe e alga.",
+    "category": "Comida",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_086",
+    "prompt": "Qual fruta redonda tem o mesmo nome da sua própria cor e dá um ótimo suco?",
+    "options": [
+      "A laranja, fruta cítrica famosa pela vitamina C e pelo suco",
+      "O pêssego que pintou a casca para combinar com o pôr do sol",
+      "A maçã dourada colhida no meio da tarde de verão",
+      "A fruta-amarela que todo mundo chama de abacaxi"
+    ],
+    "correct_index": 0,
+    "explanation": "A laranja dá nome tanto à fruta cítrica quanto à cor laranja.",
+    "category": "Comida",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_087",
+    "prompt": "Qual massa comprida em fios enrolamos no garfo na macarronada de domingo?",
+    "options": [
+      "O macarrão espaguete, cozido na água e coberto de molho",
+      "A batata palha gigante que não coube no pacote",
+      "O queijo mussarela esticado em fios de dois metros",
+      "O palmito desfiado em tiras fininhas de trigo"
+    ],
+    "correct_index": 0,
+    "explanation": "O espaguete é o macarrão longo clássico que enrolamos no garfo.",
+    "category": "Comida",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_088",
+    "prompt": "Qual é o ingrediente principal que vai dentro do pão no cachorro-quente?",
+    "options": [
+      "Uma salsicha cozida ou grelhada acompanhada de molhos",
+      "Uma banana assada coberta com batata palha e ketchup",
+      "Um bife à milanesa enrolado como um canudo",
+      "Um espetinho de queijo coalho com palito e tudo"
+    ],
+    "correct_index": 0,
+    "explanation": "O cachorro-quente tradicional é feito com pão e salsicha.",
+    "category": "Comida",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_089",
+    "prompt": "Qual fruta tropical tem uma 'coroa' de folhas espetadas no topo e casca escamosa?",
+    "options": [
+      "O maracujá imperial plantado no jardim do palácio",
+      "O melão-rei que ganhou uma coroa na feira livre",
+      "A pinha gigante que usa chapéu verde de soldado",
+      "O abacaxi, ácido e docinho, famoso pela coroa no topo"
+    ],
+    "correct_index": 3,
+    "explanation": "O abacaxi tem casca grossa quadriculada e uma coroa de folhas.",
+    "category": "Comida",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_090",
+    "prompt": "Qual bebida natural e refrescante já vem pronta dentro do coco verde na praia?",
+    "options": [
+      "O suco de abacaxi com hortelã guardado na casca",
+      "O caldo de cana filtrado pela areia do coqueiro",
+      "O leite condensado ralo que ainda não foi ao fogo",
+      "A água de coco, docinha e ótima para hidratar no calor"
+    ],
+    "correct_index": 3,
+    "explanation": "Dentro do coco verde encontramos a refrescante água de coco.",
+    "category": "Comida",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_091",
+    "prompt": "Qual doce esfarelento em formato de rolha é feito de amendoim moído e açúcar?",
+    "options": [
+      "A cocada marrom que esqueceu de colocar coco ralado",
+      "A rapadura macia embrulhada como bombom de padaria",
+      "O pé-de-moleque que passou pelo liquidificador sem querer",
+      "A paçoca, presença obrigatória em qualquer festa junina"
+    ],
+    "correct_index": 3,
+    "explanation": "A paçoca é feita de amendoim torrado e moído com açúcar e uma pitada de sal.",
+    "category": "Comida",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_092",
+    "prompt": "Qual alimento branco em pó fazemos moendo os grãos de trigo para assar pães e bolos?",
+    "options": [
+      "O leite em pó desnatado que não dissolve na xícara",
+      "A farinha de trigo, base da maioria das massas de padaria",
+      "A areia branca comestível vendida em pacotes de um quilo",
+      "O queijo parmesão ralado tão fino que perdeu o cheiro"
+    ],
+    "correct_index": 1,
+    "explanation": "A farinha de trigo vem da moagem dos grãos de trigo.",
+    "category": "Comida",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_093",
+    "prompt": "Qual fruta de casca verde e caroço grande redondo no meio é a base do guacamole?",
+    "options": [
+      "A pera gigante que engoliu uma bola de sinuca",
+      "O chuchu maduro recheado com uma castanha redonda",
+      "O abacate, de polpa verde e cremosa muito nutritiva",
+      "A goiaba verde que juntou todas as sementes numa só"
+    ],
+    "correct_index": 2,
+    "explanation": "O abacate tem polpa cremosa, um único caroço grande e é a base do guacamole.",
+    "category": "Comida",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_094",
+    "prompt": "O que colocamos dentro da torradeira elétrica para sair quentinho e crocante?",
+    "options": [
+      "Uma fatia de pão de forma, que se transforma em torrada",
+      "Uma fatia de queijo minas que não derrete na grade",
+      "Uma bolacha recheada aberta ao meio sem o creme",
+      "Uma panqueca dobrada em quatro partes iguais"
+    ],
+    "correct_index": 0,
+    "explanation": "Colocamos fatias de pão na torradeira para fazer torradas.",
+    "category": "Comida",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_095",
+    "prompt": "Qual fruta vermelha ou verde ficou famosa na história da Branca de Neve?",
+    "options": [
+      "A pera envenenada que a bruxa comprou na promoção",
+      "A ameixa gigante colhida na floresta dos sete anões",
+      "A maçã, fruta crocante muito comum em pomares e contos",
+      "O caqui brilhante que deixa todo mundo com sono"
+    ],
+    "correct_index": 2,
+    "explanation": "No conto clássico da Branca de Neve, a fruta famosa é a maçã.",
+    "category": "Comida",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_096",
+    "prompt": "Qual alimento dourado e viscoso produzido pelas abelhas vai bem com frutas e panquecas?",
+    "options": [
+      "O mel, um adoçante natural cheio de sabor",
+      "A manteiga derretida que nunca endurece na colher",
+      "O guaraná em calda concentrado dentro do favo",
+      "O azeite de oliva quando as azeitonas comem açúcar"
+    ],
+    "correct_index": 0,
+    "explanation": "O mel produzido pelas abelhas é dourado, doce e natural.",
+    "category": "Comida",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_097",
+    "prompt": "Qual é a capital federal do Brasil?",
+    "options": [
+      "Salvador, que voltou a ser capital no último verão",
+      "O Rio de Janeiro durante os dias de desfile de Carnaval",
+      "Brasília, cidade planejada no Distrito Federal",
+      "São Paulo, por ter a maior quantidade de prédios e carros"
+    ],
+    "correct_index": 2,
+    "explanation": "Brasília é a capital federal do Brasil desde sua inauguração em 1960.",
+    "category": "Geografia",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_098",
+    "prompt": "Em qual continente ou subcontinente fica localizado o Brasil?",
+    "options": [
+      "Na América do Norte, fazendo fronteira com o Canadá",
+      "Na Europa Ocidental, logo abaixo de Portugal",
+      "Na África Tropical, separado apenas por uma ponte",
+      "Na América do Sul, ocupando quase metade do seu território"
+    ],
+    "correct_index": 3,
+    "explanation": "O Brasil está situado na América do Sul.",
+    "category": "Geografia",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_099",
+    "prompt": "Qual é o oceano que banha todas as praias do litoral brasileiro?",
+    "options": [
+      "O Oceano Índico, que chega ao Brasil nos meses de verão",
+      "O Oceano Atlântico, que vai do Amapá até o Rio Grande do Sul",
+      "O Mar Mediterrâneo, logo depois da ilha de Fernando de Noronha",
+      "O Oceano Pacífico, famoso pelas ondas calmas no Nordeste"
+    ],
+    "correct_index": 1,
+    "explanation": "Toda a costa brasileira é banhada pelo Oceano Atlântico.",
+    "category": "Geografia",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_100",
+    "prompt": "Em qual país europeu fica a famosa Torre Eiffel?",
+    "options": [
+      "Na França, localizada no coração da cidade de Paris",
+      "Na Espanha, construída no meio da praça de Madri",
+      "Na Itália, bem ao lado da Torre Inclinada de Pisa",
+      "Na Inglaterra, servindo de antena para o Big Ben"
+    ],
+    "correct_index": 0,
+    "explanation": "A Torre Eiffel fica em Paris, capital da França.",
+    "category": "Geografia",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_101",
+    "prompt": "Em qual cidade brasileira fica a estátua do Cristo Redentor, no alto do Corcovado?",
+    "options": [
+      "Em Vitória, olhando para os navios que chegam ao porto",
+      "Em Florianópolis, bem na cabeceira da ponte principal",
+      "No Rio de Janeiro, com vista para a Baía de Guanabara",
+      "Em Belo Horizonte, no topo da Serra do Curral"
+    ],
+    "correct_index": 2,
+    "explanation": "O Cristo Redentor fica no Morro do Corcovado, na cidade do Rio de Janeiro.",
+    "category": "Geografia",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_102",
+    "prompt": "Tóquio é a capital de qual país asiático?",
+    "options": [
+      "Da Coreia do Sul, famosa pelos grupos de música pop",
+      "Da China, logo depois que atravessamos a Grande Muralha",
+      "Do Japão, o arquipélago conhecido como Terra do Sol Nascente",
+      "De Singapura, a cidade-estado cheia de jardins suspensos"
+    ],
+    "correct_index": 2,
+    "explanation": "Tóquio é a capital do Japão.",
+    "category": "Geografia",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_103",
+    "prompt": "Qual é o nome do maior deserto quente do mundo, localizado no norte da África?",
+    "options": [
+      "O Deserto da Antártida depois que ligam o aquecedor",
+      "O Deserto dos Lençóis Maranhenses quando seca as lagoas",
+      "O Deserto do Saara, famoso pelas imensas dunas de areia",
+      "O Deserto de Gobi, que mudou da Ásia para o Egito"
+    ],
+    "correct_index": 2,
+    "explanation": "O Saara é o maior deserto quente do planeta e cobre grande parte do norte da África.",
+    "category": "Geografia",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_104",
+    "prompt": "Em qual região gelada da Terra vivem os pinguins na natureza?",
+    "options": [
+      "No Polo Norte, dividindo o iglu com os ursos-polares",
+      "No Alasca, onde trabalham recebendo os navios quebra-gelo",
+      "No Hemisfério Sul, especialmente na Antártida e ilhas vizinhas",
+      "No alto do Monte Everest, esquiando até o pé da montanha"
+    ],
+    "correct_index": 2,
+    "explanation": "Pinguins vivem naturalmente apenas no Hemisfério Sul (sobretudo na Antártida).",
+    "category": "Geografia",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_105",
+    "prompt": "Qual é o maior rio em volume de água do mundo, que corta o norte do Brasil?",
+    "options": [
+      "O Rio Paraná depois de passar pelas Cataratas do Iguaçu",
+      "O Rio Nilo, que dá uma curva pela floresta antes do Egito",
+      "O Rio Amazonas, que nasce nos Andes e deságua no Atlântico",
+      "O Rio São Francisco quando chove três semanas sem parar"
+    ],
+    "correct_index": 2,
+    "explanation": "O Rio Amazonas é o maior rio do planeta em volume de água e extensão.",
+    "category": "Geografia",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_106",
+    "prompt": "Qual país da Europa tem o formato muito parecido com uma bota no mapa-múndi?",
+    "options": [
+      "A Itália, cuja península avança pelo Mar Mediterrâneo",
+      "A Noruega, que tem o desenho de uma galocha de neve",
+      "A Grécia, que lembra uma sandália cheia de ilhas soltas",
+      "Portugal, que parece um sapato social virado para o mar"
+    ],
+    "correct_index": 0,
+    "explanation": "O mapa da Itália é mundialmente famoso por lembrar uma bota de cano alto.",
+    "category": "Geografia",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_107",
+    "prompt": "Em qual país ficam as famosas Pirâmides de Gizé e a Esfinge?",
+    "options": [
+      "No Peru, no alto das montanhas de Machu Picchu",
+      "No Egito, no nordeste do continente africano",
+      "Na Índia, bem às margens do sagrado Rio Ganges",
+      "Na Arábia Saudita, no centro do deserto vermelho"
+    ],
+    "correct_index": 1,
+    "explanation": "As grandes Pirâmides de Gizé e a Esfinge ficam no Egito.",
+    "category": "Geografia",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_108",
+    "prompt": "Como se chama a maior floresta tropical do planeta, cuja maior parte fica no Brasil?",
+    "options": [
+      "O Pantanal Matogrossense, quando as árvores crescem no seco",
+      "A Floresta Amazônica, lar de milhões de espécies na América do Sul",
+      "A Floresta Negra, famosa pelas árvores altas e pelos bolos",
+      "A Mata Atlântica, que cobre todos os países da América"
+    ],
+    "correct_index": 1,
+    "explanation": "A Floresta Amazônica é a maior floresta tropical do mundo.",
+    "category": "Geografia",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_109",
+    "prompt": "Qual é a capital da Argentina, país vizinho ao sul do Brasil?",
+    "options": [
+      "Mendonza, a capital mundial do chimarrão e da neve",
+      "Buenos Aires, famosa pelo tango e situada às margens do Rio da Prata",
+      "Montevidéu, que fica exatamente na mesma margem do rio",
+      "Santiago, localizada logo atrás da Cordilheira dos Andes"
+    ],
+    "correct_index": 1,
+    "explanation": "Buenos Aires é a capital da Argentina.",
+    "category": "Geografia",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_110",
+    "prompt": "Em qual continente ficam países como China, Índia, Japão e Coreia do Sul?",
+    "options": [
+      "Na Europa Oriental, logo depois dos Montes Alpes",
+      "Na África Setentrional, banhados pelo Mar Vermelho",
+      "Na Ásia, o maior e mais populoso continente da Terra",
+      "Na Oceania, espalhados ao redor do deserto australiano"
+    ],
+    "correct_index": 2,
+    "explanation": "China, Índia, Japão e Coreia do Sul ficam no continente asiático.",
+    "category": "Geografia",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_111",
+    "prompt": "Qual país da América do Norte traz uma folha vermelha no centro da sua bandeira?",
+    "options": [
+      "A Groenlândia, famosa pelas florestas tropicais no gelo",
+      "O México, quando a águia da bandeira sai de férias",
+      "Os Estados Unidos quando trocam as estrelas no outono",
+      "O Canadá, cuja bandeira branca e vermelha exibe a folha de bordo"
+    ],
+    "correct_index": 3,
+    "explanation": "A bandeira do Canadá possui duas faixas vermelhas e uma folha de bordo ao centro.",
+    "category": "Geografia",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_112",
+    "prompt": "Salvador é a capital de qual estado do Nordeste brasileiro?",
+    "options": [
+      "De Alagoas, cercada pelas lagoas de águas cristalinas",
+      "Da Bahia, famosa pelo Pelourinho, acarajé e belas praias",
+      "Do Ceará, onde ficam as dunas de Jericoacoara",
+      "De Pernambuco, terra do frevo e dos bonecos gigantes"
+    ],
+    "correct_index": 1,
+    "explanation": "Salvador é a capital do estado da Bahia (e foi a primeira capital do Brasil).",
+    "category": "Geografia",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_113",
+    "prompt": "Como se chama o oceano gelado que fica no topo do globo, ao redor do Polo Norte?",
+    "options": [
+      "O Oceano Atlântico Superior onde moram os pinguins",
+      "O Oceano Antártico do Norte, mudado de lugar no inverno",
+      "O Oceano Glacial Ártico, coberto por grandes blocos de gelo",
+      "O Mar do Caribe Congelado durante a época de furacões"
+    ],
+    "correct_index": 2,
+    "explanation": "O Oceano Glacial Ártico circunda o Polo Norte.",
+    "category": "Geografia",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_114",
+    "prompt": "Qual é a capital de Portugal, país europeu de onde veio a língua portuguesa?",
+    "options": [
+      "Lisboa, banhada pelo Rio Tejo perto do Oceano Atlântico",
+      "Porto, que emprestou seu nome para o país e para a capital",
+      "Coimbra, onde todos os reis assinavam os mapas antigos",
+      "Madri, que divide a fronteira no meio da península"
+    ],
+    "correct_index": 0,
+    "explanation": "Lisboa é a capital e a maior cidade de Portugal.",
+    "category": "Geografia",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_115",
+    "prompt": "Qual é o maior país da América do Sul em extensão territorial?",
+    "options": [
+      "O Chile, por ser o país mais comprido ao longo da costa",
+      "A Argentina, porque vai desde a selva até perto da Antártida",
+      "O Brasil, que é o quinto maior país do mundo inteiro",
+      "A Colômbia, que encosta em dois oceanos ao mesmo tempo"
+    ],
+    "correct_index": 2,
+    "explanation": "O Brasil é o maior país da América do Sul e o quinto maior do planeta.",
+    "category": "Geografia",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_116",
+    "prompt": "Em qual cidade dos Estados Unidos fica a famosa Estátua da Liberdade?",
+    "options": [
+      "Em Los Angeles, no alto do letreiro de Hollywood",
+      "Em Miami, dando boas-vindas aos navios de cruzeiro",
+      "Em Nova York, na entrada do porto, segurando uma tocha",
+      "Em Washington, bem em frente aos jardins da Casa Branca"
+    ],
+    "correct_index": 2,
+    "explanation": "A Estátua da Liberdade fica na Ilha da Liberdade, em Nova York.",
+    "category": "Geografia",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_117",
+    "prompt": "Qual é o estado localizado mais ao sul do mapa do Brasil?",
+    "options": [
+      "Santa Catarina, onde neva nas serras durante o inverno",
+      "O Rio Grande do Sul, cuja capital é Porto Alegre",
+      "O Paraná, onde ficam as famosas Cataratas do Iguaçu",
+      "O Mato Grosso do Sul, por ter a palavra 'Sul' no nome"
+    ],
+    "correct_index": 1,
+    "explanation": "O Rio Grande do Sul é o estado mais ao sul do território brasileiro.",
+    "category": "Geografia",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_118",
+    "prompt": "Qual construção histórica gigantesca percorre milhares de quilômetros pelas montanhas da China?",
+    "options": [
+      "O Viaduto Imperial de Pequim que liga a China ao Japão",
+      "O Canal de Xangai feito com blocos de mármore branco",
+      "A Grande Muralha da China, erguida para proteger o antigo império",
+      "A Escadaria Dragão Dourado que sobe até as nuvens"
+    ],
+    "correct_index": 2,
+    "explanation": "A Grande Muralha da China se estende por milhares de quilômetros no país.",
+    "category": "Geografia",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_119",
+    "prompt": "Qual grande país da Oceania é famoso pela Ópera de Sydney, cangurus e coalas?",
+    "options": [
+      "A África do Sul, que mudou de continente no século passado",
+      "A Indonésia, formada por uma única ilha redonda gigante",
+      "A Áustria, que fica na Oceania quando olhamos o mapa de lado",
+      "A Austrália, que ocupa todo um continente no Hemisfério Sul"
+    ],
+    "correct_index": 3,
+    "explanation": "A Austrália fica na Oceania e é famosa por Sydney e sua fauna única.",
+    "category": "Geografia",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_120",
+    "prompt": "Qual cidade europeia é conhecida como 'Cidade Luz' e é a capital da França?",
+    "options": [
+      "Paris, famosa pelo Rio Sena, Museu do Louvre e Torre Eiffel",
+      "Londres, por causa dos faróis acesos no meio da neblina",
+      "Roma, onde o Coliseu fica aceso com tochas até hoje",
+      "Berlim, que inventou as lâmpadas fluorescentes de rua"
+    ],
+    "correct_index": 0,
+    "explanation": "Paris é a capital da França e mundialmente chamada de Cidade Luz.",
+    "category": "Geografia",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_121",
+    "prompt": "Quais são as quatro cores presentes na bandeira nacional do Brasil?",
+    "options": [
+      "Verde, amarelo, azul e vermelho nas estrelas do centro",
+      "Verde, amarelo, azul e branco (na faixa e nas estrelas)",
+      "Verde, amarelo, preto e branco em listras horizontais",
+      "Apenas verde, amarelo e azul, sem nenhuma parte branca"
+    ],
+    "correct_index": 1,
+    "explanation": "A bandeira do Brasil tem retângulo verde, losango amarelo, círculo azul e faixa/estrelas brancas.",
+    "category": "Geografia",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_122",
+    "prompt": "Belo Horizonte é a capital de qual estado brasileiro famoso pelo pão de queijo?",
+    "options": [
+      "Do interior de São Paulo, logo depois da Serra da Mantiqueira",
+      "De Minas Gerais, estado da Região Sudeste cheio de serras e história",
+      "Do Espírito Santo, bem na beira das praias capixabas",
+      "De Goiás, coração do cerrado e da música sertaneja"
+    ],
+    "correct_index": 1,
+    "explanation": "Belo Horizonte é a capital do estado de Minas Gerais.",
+    "category": "Geografia",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_123",
+    "prompt": "Qual é a capital da Inglaterra, famosa pelo relógio Big Ben e pelo Rio Tâmisa?",
+    "options": [
+      "Dublin, onde os ônibus de dois andares são pintados de verde",
+      "Edimburgo, onde fica o Palácio de Buckingham na praia",
+      "Liverpool, capital oficial do parlamento britânico",
+      "Londres, uma das metrópoles mais históricas da Europa"
+    ],
+    "correct_index": 3,
+    "explanation": "Londres é a capital da Inglaterra e do Reino Unido.",
+    "category": "Geografia",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_124",
+    "prompt": "Como se chama a grande cadeia de montanhas que percorre o oeste da América do Sul?",
+    "options": [
+      "Os Alpes Patagônicos que separam o Brasil do Atlântico",
+      "A Cordilheira dos Andes, a mais extensa cadeia montanhosa continental",
+      "O Himalaia Sul-Americano onde fica o Monte Everest",
+      "A Serra do Mar Gigante que vai da Bahia até o Chile"
+    ],
+    "correct_index": 1,
+    "explanation": "A Cordilheira dos Andes acompanha toda a costa ocidental da América do Sul.",
+    "category": "Geografia",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_125",
+    "prompt": "Em qual continente ficam países como Egito, Nigéria, África do Sul e Marrocos?",
+    "options": [
+      "Na Oceania Tropical, ao sul das ilhas da Polinésia",
+      "Na Ásia Menor, logo depois de atravessar o Mar Cáspio",
+      "Na América Central, entre o Caribe e o Oceano Pacífico",
+      "Na África, continente berço da humanidade com 54 países"
+    ],
+    "correct_index": 3,
+    "explanation": "Egito, Nigéria, África do Sul e Marrocos são países do continente africano.",
+    "category": "Geografia",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_126",
+    "prompt": "O que cobre a maior parte da superfície do planeta Terra (cerca de 71%)?",
+    "options": [
+      "Florestas fechadas e campos de grama verde",
+      "Cidades asfaltadas com prédios e rodovias",
+      "Areia de desertos quentes e montanhas de rocha",
+      "Água, principalmente nos grandes oceanos e mares"
+    ],
+    "correct_index": 3,
+    "explanation": "Cerca de 71% da superfície da Terra é coberta por água.",
+    "category": "Geografia",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_127",
+    "prompt": "Em qual cidade fica a famosa Avenida Paulista, importante centro financeiro e cultural?",
+    "options": [
+      "Em Curitiba, ao lado do Jardim Botânico de vidro",
+      "Em São Paulo, capital do estado de mesmo nome",
+      "Em Campinas, a cem quilômetros da capital paulista",
+      "No Rio de Janeiro, bem ao lado da Praia de Copacabana"
+    ],
+    "correct_index": 1,
+    "explanation": "A Avenida Paulista é um dos símbolos mais famosos da cidade de São Paulo.",
+    "category": "Geografia",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_128",
+    "prompt": "Qual é o único país da América do Sul que NÃO fala espanhol e tem o português como língua oficial?",
+    "options": [
+      "A Guiana, onde todo mundo fala português de Portugal",
+      "O Uruguai, que fala português nas cidades da fronteira",
+      "O Paraguai, que divide o português com o idioma guarani",
+      "O Brasil, o único país lusófono do continente americano"
+    ],
+    "correct_index": 3,
+    "explanation": "Na América do Sul, o Brasil é o único país cujo idioma oficial é o português.",
+    "category": "Geografia",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_129",
+    "prompt": "Quanto dá a soma de 2 + 2?",
+    "options": [
+      "Dá 22 se os dois números sentarem bem juntinhos no sofá",
+      "Dá 5 quando a conta inclui a taxa de serviço do garçom",
+      "Dá exatamente 4 na matemática de qualquer lugar do mundo",
+      "Dá 3 se um dos números chegar atrasado na sala de aula"
+    ],
+    "correct_index": 2,
+    "explanation": "2 + 2 é sempre igual a 4!",
+    "category": "Matemática",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_130",
+    "prompt": "Quantos lados iguais tem a figura geométrica chamada quadrado?",
+    "options": [
+      "Cinco lados quando olhamos a folha de caderno inclinada",
+      "Seis lados contando a frente e o verso do desenho",
+      "Quatro lados de mesmo tamanho e quatro ângulos retos",
+      "Três lados retos e uma curva escondida na esquina"
+    ],
+    "correct_index": 2,
+    "explanation": "Todo quadrado possui 4 lados iguais e 4 ângulos de 90 graus.",
+    "category": "Matemática",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_131",
+    "prompt": "Se você tem 10 reais e gasta 3 reais, com quantos reais você fica?",
+    "options": [
+      "Com 13 reais, porque o caixa devolveu o troco somado",
+      "Com 8 reais se você fechar a mão bem rápido",
+      "Com 7 reais de troco na sua carteira",
+      "Com 6 reais porque uma moeda rolou para baixo do balcão"
+    ],
+    "correct_index": 2,
+    "explanation": "10 menos 3 é igual a 7.",
+    "category": "Matemática",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_132",
+    "prompt": "Contando de um em um, qual número inteiro vem logo depois do 9?",
+    "options": [
+      "O número 90, que apenas ganhou uma rodinha na direita",
+      "O número 11, porque o zero saiu para tomar água",
+      "O número 9 e meio para não dar um salto brusco",
+      "O número 10, que inaugura a casa das dezenas"
+    ],
+    "correct_index": 3,
+    "explanation": "Depois do 9 vem o número 10.",
+    "category": "Matemática",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_133",
+    "prompt": "Quantos lados e quantas pontas (vértices) tem um triângulo?",
+    "options": [
+      "Quatro lados, mas um deles fica invisível de frente",
+      "Três lados e três vértices, como indica o prefixo 'tri'",
+      "Cinco pontas iguais às de uma estrela cadente",
+      "Dois lados compridos fechados por meia lua"
+    ],
+    "correct_index": 1,
+    "explanation": "Um triângulo é um polígono de 3 lados e 3 vértices.",
+    "category": "Matemática",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_134",
+    "prompt": "Qual é o resultado da multiplicação de 5 vezes 0?",
+    "options": [
+      "Dá 1, como prêmio de consolação para a tabuada",
+      "Dá 5, porque o zero não tem força para mudar o cinco",
+      "Dá 50, juntando o cinco na frente e o zero atrás",
+      "Dá 0, pois qualquer número multiplicado por zero é zero"
+    ],
+    "correct_index": 3,
+    "explanation": "Qualquer número multiplicado por 0 resulta sempre em 0.",
+    "category": "Matemática",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_135",
+    "prompt": "Qual é a metade exata do número 20?",
+    "options": [
+      "O número 2 de um lado e o número 0 do outro",
+      "O número 10, já que 10 mais 10 soma 20",
+      "O número 12, quando cortamos a conta na diagonal",
+      "O número 5, se dividirmos em quatro pedaços sem querer"
+    ],
+    "correct_index": 1,
+    "explanation": "A metade de 20 é 20 / 2 = 10.",
+    "category": "Matemática",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_136",
+    "prompt": "Quanto é 100 mais 100?",
+    "options": [
+      "Dá 1.000 porque dois zeros viram três na soma",
+      "Dá 200, ou seja, duas centenas completas",
+      "Dá 150 quando o segundo cem está com desconto",
+      "Dá 100.100 se colarmos um número atrás do outro"
+    ],
+    "correct_index": 1,
+    "explanation": "100 + 100 = 200.",
+    "category": "Matemática",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_137",
+    "prompt": "Quantos minutos existem em meia hora de relógio?",
+    "options": [
+      "Quarenta e cinco minutos iguais a um tempo de futebol",
+      "Vinte e cinco minutos nos dias em que temos pressa",
+      "Trinta minutos, que é a metade exata de sessenta minutos",
+      "Cinquenta minutos, porque meia centena vale cinquenta"
+    ],
+    "correct_index": 2,
+    "explanation": "Como 1 hora tem 60 minutos, meia hora tem 30 minutos.",
+    "category": "Matemática",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_138",
+    "prompt": "Entre os números 19 e 91, qual deles vale mais?",
+    "options": [
+      "O número 91, que possui nove dezenas e uma unidade",
+      "Os dois valem a mesma coisa, só trocaram de lugar",
+      "O número 19, porque o 1 vem antes do 9 na fila",
+      "Depende se estamos contando de cabeça para baixo"
+    ],
+    "correct_index": 0,
+    "explanation": "91 (noventa e um) é muito maior que 19 (dezenove).",
+    "category": "Matemática",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_139",
+    "prompt": "Na tabuada do 3, quanto é 3 vezes 3?",
+    "options": [
+      "Dá 12, somando três quatro vezes por garantia",
+      "Dá 9, pois são três grupos de três unidades",
+      "Dá 33, colocando um três ao lado do outro",
+      "Dá 6, porque três mais três sempre deu seis"
+    ],
+    "correct_index": 1,
+    "explanation": "3 x 3 = 9 (cuidado para não somar 3 + 3 = 6 no susto!).",
+    "category": "Matemática",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_140",
+    "prompt": "Se uma cesta tem 5 maçãs e você come 2 delas, quantas sobram na cesta?",
+    "options": [
+      "Sobram 7 maçãs somando as que você já comeu",
+      "Sobram 3 maçãs inteiras dentro da cesta",
+      "Sobra apenas 1 maçã porque as outras ficaram com medo",
+      "Continuam 5, porque duas estão guardadas na sua barriga"
+    ],
+    "correct_index": 1,
+    "explanation": "5 maçãs menos 2 comidas deixam 3 maçãs na cesta.",
+    "category": "Matemática",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_141",
+    "prompt": "Qual figura geométrica plana é perfeitamente redonda e não tem nenhuma quina?",
+    "options": [
+      "O quadrado depois de ser lixado nas quatro pontas",
+      "O trapézio que estufou as bochechas de ar",
+      "O círculo, onde toda a borda tem a mesma distância do centro",
+      "O losango quando gira bem devagar em cima da mesa"
+    ],
+    "correct_index": 2,
+    "explanation": "O círculo é a figura geométrica plana redonda, sem lados retos nem vértices.",
+    "category": "Matemática",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_142",
+    "prompt": "Se dividirmos 12 brigadeiros igualmente entre 2 pessoas, quantos cada uma ganha?",
+    "options": [
+      "Cada uma ganha 8 brigadeiros se partir dois ao meio",
+      "Uma pessoa ganha 1 e a outra ganha 2 brigadeiros",
+      "Cada uma recebe 10 brigadeiros na conta otimista",
+      "Cada pessoa recebe 6 brigadeiros (meia dúzia)"
+    ],
+    "correct_index": 3,
+    "explanation": "12 dividido por 2 é igual a 6 para cada um.",
+    "category": "Matemática",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_143",
+    "prompt": "Quando alguém pede 'uma dúzia de ovos' na feira, quantos ovos vêm na caixa?",
+    "options": [
+      "Vêm 12 ovos, que é o valor exato de uma dúzia",
+      "Vêm 6 ovos grandes que valem por dois cada um",
+      "Vêm 15 ovos para compensar se algum quebrar no caminho",
+      "Vêm 10 ovos, um para cada dedo das nossas mãos"
+    ],
+    "correct_index": 0,
+    "explanation": "Uma dúzia equivale sempre a 12 unidades (e meia dúzia vale 6).",
+    "category": "Matemática",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_144",
+    "prompt": "Quanto dá a conta 1 + 1 + 1?",
+    "options": [
+      "Dá 3, somando uma unidade três vezes",
+      "Dá 111 se enfileirarmos os três palitinhos juntos",
+      "Dá 2 e meio quando o último número é pequenininho",
+      "Dá 4 porque toda soma com três números ganha bônus"
+    ],
+    "correct_index": 0,
+    "explanation": "1 + 1 + 1 = 3.",
+    "category": "Matemática",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_145",
+    "prompt": "Qual é o dobro do número 7?",
+    "options": [
+      "É 14, resultado de multiplicar 7 por 2",
+      "É 21, que aparece logo ali perto na tabuada",
+      "É 9, porque dobrar significa somar dois ao número",
+      "É 77, bastando repetir o número sete duas vezes"
+    ],
+    "correct_index": 0,
+    "explanation": "O dobro de um número é ele multiplicado por 2: 7 x 2 = 14.",
+    "category": "Matemática",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_146",
+    "prompt": "Se juntarmos duas notas de 50 reais, qual valor total teremos?",
+    "options": [
+      "Teremos 100 reais no total",
+      "Teremos 52 reais porque são duas notas de cinquenta",
+      "Teremos 5.050 reais para gastar no shopping",
+      "Teremos 75 reais depois que as notas se misturam"
+    ],
+    "correct_index": 0,
+    "explanation": "50 + 50 = 100 reais.",
+    "category": "Matemática",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_147",
+    "prompt": "Qual número inteiro vem imediatamente antes do número 100?",
+    "options": [
+      "O número 89, que pulou dez casas de uma vez",
+      "O número 90, fechando a fila das dezenas redondas",
+      "O número 101 olhando pelo retrovisor",
+      "O número 99, o maior número de dois algarismos"
+    ],
+    "correct_index": 3,
+    "explanation": "O antecessor imediato de 100 é o 99.",
+    "category": "Matemática",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_148",
+    "prompt": "Quanto é 8 menos 8?",
+    "options": [
+      "Dá 16, porque dois oitos juntos dobram de tamanho",
+      "Dá 0, pois tiramos tudo o que havia",
+      "Dá 80, deixando um zero de lembrança no final",
+      "Dá 1, para a resposta não ficar completamente vazia"
+    ],
+    "correct_index": 1,
+    "explanation": "Qualquer número menos ele mesmo é igual a 0.",
+    "category": "Matemática",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_149",
+    "prompt": "Uma pizza chegou com 8 fatias e ninguém comeu nenhuma ainda. Quantas fatias estão na caixa?",
+    "options": [
+      "Zero fatias, porque pizza quente evapora na tampa",
+      "Quatro fatias, porque as outras quatro são só borda",
+      "As mesmas 8 fatias inteirinhas esperando na caixa",
+      "Dezesseis fatias se você olhar com bastante fome"
+    ],
+    "correct_index": 2,
+    "explanation": "8 - 0 = 8 fatias na caixa!",
+    "category": "Matemática",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_150",
+    "prompt": "Quanto é 4 multiplicado por 2?",
+    "options": [
+      "Dá 42, a resposta famosa para tudo no universo",
+      "Dá 8, que é o dobro de quatro",
+      "Dá 16, multiplicando quatro por ele mesmo",
+      "Dá 6, somando quatro com dois na pressa"
+    ],
+    "correct_index": 1,
+    "explanation": "4 x 2 = 8.",
+    "category": "Matemática",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_151",
+    "prompt": "Quantas dezenas completas formam o número 30?",
+    "options": [
+      "Três dezenas, já que cada dezena vale 10 unidades",
+      "Uma dezena grande de trinta centímetros",
+      "Trinta dezenas espalhadas pelo quadro-negro",
+      "Dez dezenas divididas em três gavetas"
+    ],
+    "correct_index": 0,
+    "explanation": "Como 1 dezena = 10 unidades, o número 30 possui 3 dezenas.",
+    "category": "Matemática",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_152",
+    "prompt": "Qual é o resultado de 15 + 5?",
+    "options": [
+      "Dá 10, se fizermos conta de menos sem perceber",
+      "Dá 155 quando esquecemos o sinal de mais no meio",
+      "Dá 20, completando duas dezenas exatas",
+      "Dá 25, somando cinco duas vezes por empolgação"
+    ],
+    "correct_index": 2,
+    "explanation": "15 + 5 = 20.",
+    "category": "Matemática",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_153",
+    "prompt": "Qual destes quatro números é um número PAR?",
+    "options": [
+      "O número 13, porque tem dois algarismos bonitos",
+      "O número 15, que é metade de trinta na régua",
+      "O número 27, porque termina com um número alto",
+      "O número 8, que pode ser dividido por 2 sem sobrar resto"
+    ],
+    "correct_index": 3,
+    "explanation": "Números pares terminam em 0, 2, 4, 6 ou 8; portanto, 8 é par.",
+    "category": "Matemática",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_154",
+    "prompt": "Quantos centímetros existem em 1 metro inteiro de fita métrica?",
+    "options": [
+      "Existem 1.000 centímetros em qualquer régua escolar",
+      "Existem 10 centímetros bem largos de alfaiate",
+      "Existem 100 centímetros em 1 metro completo",
+      "Existem 60 centímetros, igual aos minutos da hora"
+    ],
+    "correct_index": 2,
+    "explanation": "1 metro é composto por exatamente 100 centímetros.",
+    "category": "Matemática",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_155",
+    "prompt": "Quanto é 9 + 1?",
+    "options": [
+      "Dá 8, quando o 1 entra pela porta dos fundos",
+      "Dá 10, completando os dez dedos das duas mãos",
+      "Dá 91 se você apenas encostar o 1 ao lado do 9",
+      "Dá 19, colocando o 1 na frente para liderar a fila"
+    ],
+    "correct_index": 1,
+    "explanation": "9 + 1 = 10.",
+    "category": "Matemática",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_156",
+    "prompt": "Qual é o triplo do número 4?",
+    "options": [
+      "É 7, porque somamos quatro mais três no papel",
+      "É 444, repetindo o número quatro três vezes seguidas",
+      "É 8, que na verdade é apenas o dobro de quatro",
+      "É 12, pois o triplo significa multiplicar por 3"
+    ],
+    "correct_index": 3,
+    "explanation": "O triplo de 4 é 3 x 4 = 12.",
+    "category": "Matemática",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_157",
+    "prompt": "Se o relógio marca 14 horas (2 da tarde), quantas horas faltam para as 16 horas (4 da tarde)?",
+    "options": [
+      "Falta apenas meia hora se você correr bastante",
+      "Faltam exatamente 2 horas no relógio",
+      "Faltam 30 horas dando a volta completa no calendário",
+      "Faltam 4 horas porque a tarde passa mais devagar"
+    ],
+    "correct_index": 1,
+    "explanation": "De 14h até 16h a diferença é de 16 - 14 = 2 horas.",
+    "category": "Matemática",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_158",
+    "prompt": "Quanto dá a soma de 25 + 25?",
+    "options": [
+      "Dá 40, se esquecermos de somar os dois cincos",
+      "Dá 2.525 na calculadora de brinquedo",
+      "Dá 50, que é a metade exata de cem",
+      "Dá 60, arredondando para completar uma hora"
+    ],
+    "correct_index": 2,
+    "explanation": "25 + 25 = 50.",
+    "category": "Matemática",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_159",
+    "prompt": "Quantos lados tem um polígono chamado hexágono?",
+    "options": [
+      "Oito lados iguais às placas vermelhas de 'PARE'",
+      "Seis lados, como os alvéolos do favo das abelhas",
+      "Sete lados, um para cada dia da semana",
+      "Cinco lados iguais aos da casa do pentágono"
+    ],
+    "correct_index": 1,
+    "explanation": "O prefixo 'hexa' significa seis: um hexágono tem 6 lados.",
+    "category": "Matemática",
+    "confusion_level": 3,
+    "time_limit": 15
+  },
+  {
+    "id": "q_160",
+    "prompt": "Quanto é 6 dividido igualmente por 3?",
+    "options": [
+      "Dá 3, porque sobra metade para cada lado",
+      "Dá 18, multiplicando tudo em vez de dividir",
+      "Dá 9, somando os dois números da pergunta",
+      "Dá 2, já que 2 vezes 3 é igual a 6"
+    ],
+    "correct_index": 3,
+    "explanation": "6 dividido por 3 é igual a 2.",
+    "category": "Matemática",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_161",
+    "prompt": "Para que serve um guarda-chuva quando o tempo fecha na rua?",
+    "options": [
+      "Para medir a velocidade do vento nas esquinas",
+      "Para abrir sobre a cabeça e proteger você da chuva",
+      "Para pescar poças d'água sem molhar a calçada",
+      "Para guardar nuvens carregadas dentro da mochila"
+    ],
+    "correct_index": 1,
+    "explanation": "O guarda-chuva abre uma cobertura impermeável para proteger da chuva.",
+    "category": "Objetos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_162",
+    "prompt": "Qual talher côncavo usamos na mesa para tomar sopa ou caldo?",
+    "options": [
+      "Um garfo de quatro pontas com os vãos abertos",
+      "Uma faca de serra usada para fatiar pão francês",
+      "Uma colher, cujo formato arredondado segura o líquido",
+      "Um palito de petisco equilibrado na borda do prato"
+    ],
+    "correct_index": 2,
+    "explanation": "A colher tem formato de concha ideal para alimentos líquidos como sopas.",
+    "category": "Objetos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_163",
+    "prompt": "Sobre qual objeto macio apoiamos a cabeça para dormir na cama?",
+    "options": [
+      "Sobre o travesseiro fofo coberto com fronha limpa",
+      "Sobre uma gaveta de meias puxada pela metade",
+      "Sobre um par de pantufas dobradas no colchão",
+      "Sobre o controle remoto da televisão da sala"
+    ],
+    "correct_index": 0,
+    "explanation": "O travesseiro serve para apoiar confortavelmente a cabeça durante o sono.",
+    "category": "Objetos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_164",
+    "prompt": "Qual eletrodoméstico da cozinha mantém alimentos frios e faz gelo no freezer?",
+    "options": [
+      "A sanduicheira elétrica guardada dentro do armário",
+      "A geladeira (refrigerador), que conserva alimentos no frio",
+      "A máquina de lavar louça cheia de água morna",
+      "O forno de micro-ondas ligado na potência mínima"
+    ],
+    "correct_index": 1,
+    "explanation": "A geladeira refrigera alimentos e seu congelador (freezer) produz gelo.",
+    "category": "Objetos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_165",
+    "prompt": "Qual material escolar usamos para apagar o que escrevemos a lápis?",
+    "options": [
+      "Uma borracha escolar, que remove o grafite do papel",
+      "Um marcador de texto amarelo bem fluorescente",
+      "Um apontador girado no sentido contrário ao do relógio",
+      "Um tubo de cola branca passado por cima da letra"
+    ],
+    "correct_index": 0,
+    "explanation": "A borracha escolar apaga os traços de grafite deixados pelo lápis.",
+    "category": "Objetos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_166",
+    "prompt": "Qual pequeno objeto metálico giramos na fechadura para destrancar a porta?",
+    "options": [
+      "Uma colherinha de café emprestada da cozinha",
+      "Um clipe de papel colorido esticado na ponta",
+      "Uma chave com dentes que encaixam no segredo da fechadura",
+      "Uma moeda de cinquenta centavos bem brilhante"
+    ],
+    "correct_index": 2,
+    "explanation": "A chave destranca o cilindro da fechadura da porta.",
+    "category": "Objetos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_167",
+    "prompt": "Qual objeto cheio de dentes ou cerdas usamos para desembaraçar o cabelo?",
+    "options": [
+      "Um pente ou uma escova própria para pentear os fios",
+      "Um garfo de churrasco de cabo comprido de madeira",
+      "Uma escova de limpeza de sapatos com graxa preta",
+      "Um espanador de penas usado para limpar estantes"
+    ],
+    "correct_index": 0,
+    "explanation": "Pentes e escovas de cabelo alinham e desembaraçam os fios.",
+    "category": "Objetos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_168",
+    "prompt": "Em qual objeto do banheiro ou do quarto olhamos para ver nosso próprio reflexo?",
+    "options": [
+      "Em uma toalha branca bem esticada no cabide",
+      "Em um quadro a óleo pintado na parede da sala",
+      "Em um espelho de vidro com superfície refletora",
+      "Em uma cortina de tecido grosso fechada na janela"
+    ],
+    "correct_index": 2,
+    "explanation": "O espelho reflete a luz de forma regular e mostra nossa imagem.",
+    "category": "Objetos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_169",
+    "prompt": "Qual recipiente cilíndrico seguramos com a mão para beber água ou suco?",
+    "options": [
+      "Um copo de vidro, plástico ou metal próprio para bebidas",
+      "Um prato raso de porcelana cheio até a borda",
+      "Uma tábua de cortar legumes inclinada para a boca",
+      "Uma peneira de cozinha com furinhos bem pequenos"
+    ],
+    "correct_index": 0,
+    "explanation": "Usamos o copo para servir e beber água, sucos e outros líquidos.",
+    "category": "Objetos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_170",
+    "prompt": "Qual pequena peça de metal dobrado prende folhas juntas sem furar o papel?",
+    "options": [
+      "Um clipe de papel, que segura as folhas por pressão",
+      "Um prego de aço batido com martelo na mesa",
+      "Um cadeado de bicicleta passado pela margem",
+      "Um parafuso de rosca fina usado em dobradiças"
+    ],
+    "correct_index": 0,
+    "explanation": "O clipe de papel prende folhas juntas sem perfurá-las.",
+    "category": "Objetos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_171",
+    "prompt": "Qual aparelho com tela grande fica na sala para assistirmos a filmes e programas?",
+    "options": [
+      "O micro-ondas quando a luz interna fica acesa",
+      "O rádio de cabeceira com ponteiro luminoso",
+      "O ar-condicionado digital preso no alto da parede",
+      "A televisão, que exibe imagens e sons de canais e aplicativos"
+    ],
+    "correct_index": 3,
+    "explanation": "A televisão é o aparelho audiovisual clássico da sala de estar.",
+    "category": "Objetos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_172",
+    "prompt": "Qual acessório com duas lentes apoiamos no nariz e nas orelhas para enxergar melhor?",
+    "options": [
+      "Dois espelhos retrovisores de moto colados na testa",
+      "Uma lupa de detetive equilibrada no queixo",
+      "Um par de óculos de grau (ou de sol para proteger da claridade)",
+      "Um telescópio astronômico amarrado com barbante"
+    ],
+    "correct_index": 2,
+    "explanation": "Os óculos possuem armação e duas lentes apoiadas no nariz e nas orelhas.",
+    "category": "Objetos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_173",
+    "prompt": "Qual periférico cheio de botões com letras e números usamos para digitar no computador?",
+    "options": [
+      "O tapete do mouse esticado ao lado do monitor",
+      "O cabo de energia ligado no filtro de linha",
+      "O teclado, onde cada tecla corresponde a uma letra ou comando",
+      "A caixa de som ligada no volume máximo"
+    ],
+    "correct_index": 2,
+    "explanation": "O teclado contém as teclas alfanuméricas usadas para digitar.",
+    "category": "Objetos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_174",
+    "prompt": "Qual utensílio com bico e alça usamos no fogão para ferver água para o café ou chá?",
+    "options": [
+      "Um escorredor de macarrão colocado direto na chama",
+      "Uma saladeira de plástico decorada com flores",
+      "Uma forma de assar pizza cheia de furinhos",
+      "Uma chaleira, que aquece a água e apita ou solta vapor pelo bico"
+    ],
+    "correct_index": 3,
+    "explanation": "A chaleira é projetada para ferver água com segurança e praticidade.",
+    "category": "Objetos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_175",
+    "prompt": "Qual objeto de limpeza com cabo longo e cerdas na ponta usamos para varrer o chão?",
+    "options": [
+      "Um desentupidor de pia de borracha preta",
+      "Uma vassoura, que junta a poeira e os farelos até a pá",
+      "Um cabide de pendurar camisas no armário",
+      "Um rolo de abrir massa de pastel na bancada"
+    ],
+    "correct_index": 1,
+    "explanation": "A vassoura varre a poeira e a sujeira sólida do piso.",
+    "category": "Objetos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_176",
+    "prompt": "Qual bolsa com duas alças carregamos nas costas para levar livros e cadernos?",
+    "options": [
+      "Uma mochila escolar, apoiada nos dois ombros pelas alças",
+      "Uma gaveta de madeira tirada da escrivaninha",
+      "Uma fruteira de plástico amarrada no cinto",
+      "Uma bandeja de garçom equilibrada na nuca"
+    ],
+    "correct_index": 0,
+    "explanation": "A mochila distribui o peso nas costas através de duas alças nos ombros.",
+    "category": "Objetos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_177",
+    "prompt": "Qual talher com lâmina usamos para cortar um bife ou passar manteiga no pão?",
+    "options": [
+      "A concha redonda de servir feijão na panela",
+      "O canudo biodegradável de tomar vitamina",
+      "A faca de mesa ou de cozinha, própria para fatiar e espalhar",
+      "O pegador de salada em formato de pinça"
+    ],
+    "correct_index": 2,
+    "explanation": "A faca é o talher dotado de lâmina para cortar alimentos.",
+    "category": "Objetos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_178",
+    "prompt": "Qual pequeno objeto com lâmina interna giramos no lápis para fazer a ponta voltar?",
+    "options": [
+      "Um compasso de desenhar círculos no caderno",
+      "Um grampeador aberto ao meio na carteira",
+      "Um apontador de lápis, que apara a madeira e afia o grafite",
+      "Um carimbo de borracha com tinta azul"
+    ],
+    "correct_index": 2,
+    "explanation": "O apontador desbasta a madeira do lápis e expõe a ponta de grafite.",
+    "category": "Objetos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_179",
+    "prompt": "Qual cilindro de cera ou parafina com um pavio no meio acendemos quando acaba a luz?",
+    "options": [
+      "Uma pilha alcalina colocada em pé no pires",
+      "Um tubo de batom vermelho aberto na mesa",
+      "Uma vela, cuja chama no pavio ilumina o ambiente escuro",
+      "Um giz de quadro-negro molhado na água"
+    ],
+    "correct_index": 2,
+    "explanation": "A vela queima a cera aos poucos através do pavio aceso para iluminar.",
+    "category": "Objetos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_180",
+    "prompt": "Em qual acessório dobrável de bolso guardamos notas de dinheiro, CNH e cartões?",
+    "options": [
+      "Em uma luva de forno acolchoada para panelas",
+      "Em um porta-retratos de parede com moldura dourada",
+      "Em um estojo de violão com alça tiracolo",
+      "Em uma carteira de bolso, dividida em compartimentos"
+    ],
+    "correct_index": 3,
+    "explanation": "A carteira de bolso organiza cédulas, documentos e cartões.",
+    "category": "Objetos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_181",
+    "prompt": "Qual objeto rosqueado no teto se acende quando apertamos o interruptor da parede?",
+    "options": [
+      "O vaso de samambaia suspenso na varanda",
+      "A lâmpada, que converte energia elétrica em luz para o cômodo",
+      "O relógio cuco pendurado acima da porta",
+      "O chuveiro elétrico instalado na sala de jantar"
+    ],
+    "correct_index": 1,
+    "explanation": "A lâmpada acende para iluminar o ambiente quando acionamos o interruptor.",
+    "category": "Objetos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_182",
+    "prompt": "Qual aparelho com copo alto e hélices no fundo usamos para bater vitaminas e sucos?",
+    "options": [
+      "O liquidificador, que tritura frutas com leite ou água rapidamente",
+      "A torradeira vertical de duas fatias de pão",
+      "O ferro a vapor de passar camisas sociais",
+      "A cafeteira de filtro de papel para café expresso"
+    ],
+    "correct_index": 0,
+    "explanation": "O liquidificador possui lâminas giratórias no fundo do copo para bater líquidos.",
+    "category": "Objetos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_183",
+    "prompt": "Qual instrumento reto marcado em centímetros usamos para medir e traçar linhas retas?",
+    "options": [
+      "Um pincel aquarela de cerdas bem macias",
+      "Uma régua graduada, indispensável no estojo escolar",
+      "Um transferidor redondo de medir voltas inteiras",
+      "Uma esponja de apagar quadro de giz"
+    ],
+    "correct_index": 1,
+    "explanation": "A régua serve para medir comprimentos em centímetros e guiar traços retos.",
+    "category": "Objetos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_184",
+    "prompt": "Qual peça de tecido felpudo e absorvente usamos para enxugar o corpo após o banho?",
+    "options": [
+      "O avental plástico de lavar louça na pia",
+      "A toalha de banho, feita de algodão para absorver a água",
+      "A capa impermeável de cobrir o sofá da sala",
+      "O tapete de borracha antiderrapante do box"
+    ],
+    "correct_index": 1,
+    "explanation": "A toalha de banho enxuga a água da pele depois do chuveiro.",
+    "category": "Objetos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_185",
+    "prompt": "Qual aparelho de bolso com tela sensível ao toque usamos para mensagens, chamadas e jogos?",
+    "options": [
+      "O controle remoto universal do portão da garagem",
+      "O cronômetro de apito do juiz de futebol",
+      "O telefone celular (smartphone), conectado à internet e redes móveis",
+      "A calculadora de bolso que só mostra oito números"
+    ],
+    "correct_index": 2,
+    "explanation": "O smartphone (celular) reúne telefone, internet, câmera e jogos na palma da mão.",
+    "category": "Objetos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_186",
+    "prompt": "Qual objeto tem propriedade magnética e gruda na porta metálica da geladeira?",
+    "options": [
+      "Um botão de plástico de camisa de botão",
+      "Um ímã, que atrai ferro e aço graças ao magnetismo",
+      "Uma rolha de cortiça tirada de uma garrafa",
+      "Um pedaço de borracha escolar passado no vidro"
+    ],
+    "correct_index": 1,
+    "explanation": "O ímã cria um campo magnético que adere a superfícies de ferro e aço.",
+    "category": "Objetos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_187",
+    "prompt": "Qual equipamento de segurança rígido usamos na cabeça para andar de moto ou bicicleta?",
+    "options": [
+      "Uma touca de natação de silicone bem apertada",
+      "Um chapéu de palha de aba larga de pescador",
+      "Um capacete resistente, que protege a cabeça contra impactos",
+      "Uma faixa esportiva de algodão para segurar o suor"
+    ],
+    "correct_index": 2,
+    "explanation": "O capacete absorve impactos e protege o crânio de ciclistas e motociclistas.",
+    "category": "Objetos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_188",
+    "prompt": "Qual aparelho elétrico com base metálica quente deslizamos sobre a roupa para tirar amassados?",
+    "options": [
+      "O secador de unhas de luz fria ultravioleta",
+      "O batedor de claras em neve da cozinha",
+      "O ferro de passar roupa, que alisa o tecido com calor e vapor",
+      "O aspirador de pó portátil de limpar estofados"
+    ],
+    "correct_index": 2,
+    "explanation": "O ferro de passar aquece a base metálica para desamassar as roupas.",
+    "category": "Objetos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_189",
+    "prompt": "Como se chama a bandeja cheia de divisórias que enchemos de água e levamos ao freezer?",
+    "options": [
+      "A forminha de gelo, onde a água congela em vários cubos",
+      "A paleta de tintas guache da aula de artes",
+      "A caixa de ovos de papelão do supermercado",
+      "A saboneteira furada do box do banheiro"
+    ],
+    "correct_index": 0,
+    "explanation": "A forminha de gelo molda a água em cubos dentro do congelador.",
+    "category": "Objetos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_190",
+    "prompt": "Qual móvel com tampo plano e pernas de apoio fica rodeado de cadeiras na sala de jantar?",
+    "options": [
+      "O cabideiro de chão que fica atrás da porta",
+      "A mesa de jantar, onde apoiamos pratos, copos e travessas",
+      "A estante vertical cheia de prateleiras de livros",
+      "O criado-mudo pequeno do lado do travesseiro"
+    ],
+    "correct_index": 1,
+    "explanation": "A mesa é o móvel com tampo horizontal onde fazemos as refeições.",
+    "category": "Objetos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_191",
+    "prompt": "Qual instrumento musical acústico tem corpo de madeira em forma de 8 e seis cordas?",
+    "options": [
+      "A flauta doce soprada pela ponta superior",
+      "O triângulo de ferro tocado com uma vareta no forró",
+      "O pandeiro redondo com platinelas de metal",
+      "O violão, tocado dedilhando ou batendo nas seis cordas"
+    ],
+    "correct_index": 3,
+    "explanation": "O violão é o instrumento de madeira com braço trastado e seis cordas.",
+    "category": "Objetos",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_192",
+    "prompt": "Qual instrumento de navegação possui uma agulha imantada que aponta sempre para o Norte?",
+    "options": [
+      "A bússola, cuja agulha se alinha com o campo magnético da Terra",
+      "A ampulheta de vidro que deixa a areia cair em um minuto",
+      "O prumo de pedreiro que aponta apenas para o chão",
+      "O barômetro que mede a pressão antes da chuva"
+    ],
+    "correct_index": 0,
+    "explanation": "A agulha magnética da bússola indica a direção Norte-Sul.",
+    "category": "Objetos",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_193",
+    "prompt": "Quantos dedos uma pessoa tem normalmente em cada mão?",
+    "options": [
+      "Quatro dedos, porque o dedão fica separado do lado",
+      "Dez dedos em uma mão só, contando frente e verso",
+      "Oito dedos iguais aos tentáculos de um polvo",
+      "Cinco dedos: polegar, indicador, médio, anelar e mínimo"
+    ],
+    "correct_index": 3,
+    "explanation": "Cada mão humana possui 5 dedos (totalizando 10 nas duas mãos).",
+    "category": "Corpo humano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_194",
+    "prompt": "Quais órgãos do rosto usamos para enxergar as cores, formas e letras?",
+    "options": [
+      "As sobrancelhas, que funcionam como antenas de TV",
+      "Os olhos, que captam a luz e enviam as imagens ao cérebro",
+      "As narinas, que identificam as cores pelo perfume",
+      "As duas orelhas posicionadas nas laterais da cabeça"
+    ],
+    "correct_index": 1,
+    "explanation": "Os olhos são os órgãos responsáveis pelo sentido da visão.",
+    "category": "Corpo humano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_195",
+    "prompt": "Qual órgão muscular bate no peito dia e noite para bombear o sangue?",
+    "options": [
+      "A tireoide localizada na base do pescoço",
+      "O baço quando fazemos uma corrida rápida na quadra",
+      "O estômago quando ronca alto antes do almoço",
+      "O coração, que impulsiona o sangue para todo o corpo"
+    ],
+    "correct_index": 3,
+    "explanation": "O coração bate continuamente para manter a circulação sanguínea.",
+    "category": "Corpo humano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_196",
+    "prompt": "Qual parte do corpo é responsável por captar os sons e a música ao nosso redor?",
+    "options": [
+      "A palma da mão aberta virada para o alto-falante",
+      "As pálpebras quando piscam no ritmo da bateria",
+      "Os ouvidos (e as orelhas), órgãos do sentido da audição",
+      "A ponta do queixo quando encosta no travesseiro"
+    ],
+    "correct_index": 2,
+    "explanation": "Os ouvidos captam as vibrações sonoras e permitem a audição.",
+    "category": "Corpo humano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_197",
+    "prompt": "Quais estruturas brancas e duras ficam dentro da boca e servem para mastigar?",
+    "options": [
+      "As papilas da ponta da língua quando comem gelo",
+      "As cordas vocais esticadas atrás da garganta",
+      "Os dentes, presos nas gengivas para cortar e triturar a comida",
+      "As bochechas internas endurecidas pelo frio"
+    ],
+    "correct_index": 2,
+    "explanation": "Os dentes realizam a mastigação mecânica dos alimentos.",
+    "category": "Corpo humano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_198",
+    "prompt": "Qual parte central do rosto usamos para respirar o ar e sentir os cheiros?",
+    "options": [
+      "A testa, logo abaixo da franja do cabelo",
+      "O nariz, órgão responsável pelo olfato e entrada do ar",
+      "A maçã do rosto quando fica corada de alegria",
+      "O queixo, que aponta para a comida no prato"
+    ],
+    "correct_index": 1,
+    "explanation": "O nariz filtra e aquece o ar inspirado e abriga o sentido do olfato.",
+    "category": "Corpo humano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_199",
+    "prompt": "Qual órgão protegido dentro do crânio comanda nossas memórias, ideias e movimentos?",
+    "options": [
+      "O músculo da sobrancelha quando franzimos a testa",
+      "O cérebro, principal órgão do nosso sistema nervoso",
+      "O coração superior guardado atrás da testa",
+      "O pulmão da cabeça que se enche de pensamentos"
+    ],
+    "correct_index": 1,
+    "explanation": "O cérebro fica protegido pelo crânio e coordena todo o corpo.",
+    "category": "Corpo humano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_200",
+    "prompt": "Sobre quantos pés um ser humano caminha normalmente?",
+    "options": [
+      "Sobre três pés quando conta com a sombra no chão",
+      "Sobre um único pé central que pula igual canguru",
+      "Sobre quatro pés, usando luvas nos dois da frente",
+      "Sobre dois pés, o pé direito e o pé esquerdo"
+    ],
+    "correct_index": 3,
+    "explanation": "Os seres humanos são bípedes: caminham sobre 2 pés.",
+    "category": "Corpo humano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_201",
+    "prompt": "Como se chama o líquido vermelho vital que corre dentro das nossas veias e artérias?",
+    "options": [
+      "Suco gástrico colorido produzido após comer morango",
+      "Sangue, que leva oxigênio e nutrientes para as células",
+      "Suor interno que só aparece quando corremos",
+      "Água mineral aquecida a trinta e seis graus"
+    ],
+    "correct_index": 1,
+    "explanation": "O sangue é o tecido líquido vermelho que circula pelos vasos sanguíneos.",
+    "category": "Corpo humano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_202",
+    "prompt": "Qual conjunto de peças rígidas ricas em cálcio sustenta o corpo por dentro?",
+    "options": [
+      "Almofadas de ar comprimido em cada articulação",
+      "Os ossos, que juntos formam o esqueleto humano",
+      "Uma armação de cartilagem mole igual à ponta da orelha",
+      "Uma rede de fios de cabelo trançados sob a pele"
+    ],
+    "correct_index": 1,
+    "explanation": "Os ossos formam o esqueleto que sustenta o corpo e protege os órgãos.",
+    "category": "Corpo humano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_203",
+    "prompt": "Quais são os dois órgãos esponjosos no peito que se enchem de ar quando inspiramos?",
+    "options": [
+      "Os dois lados do fígado quando tomamos ar fresco",
+      "Os dois rins, que filtram o ar antes de falar",
+      "Os pulmões, responsáveis por passar oxigênio para o sangue",
+      "As costelas ocas que guardam vento na corrida"
+    ],
+    "correct_index": 2,
+    "explanation": "Os pulmões recebem o ar inspirado e fazem as trocas gasosas.",
+    "category": "Corpo humano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_204",
+    "prompt": "Qual órgão muscular móvel fica dentro da boca, ajuda a falar e sente os sabores?",
+    "options": [
+      "O céu da boca, que bate palmas para pronunciar as vogais",
+      "A língua, coberta por papilas gustativas que sentem doce e salgado",
+      "O lábio inferior quando assopra a sopa quente",
+      "A gengiva superior quando encosta nos dentes da frente"
+    ],
+    "correct_index": 1,
+    "explanation": "A língua movimenta o alimento, articula a fala e percebe os sabores.",
+    "category": "Corpo humano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_205",
+    "prompt": "Em qual parte do corpo humano fica localizado o calcanhar?",
+    "options": [
+      "Na parte de trás do pé, apoiando nosso peso ao pisar",
+      "Na dobra de trás do braço, logo acima do pulso",
+      "No alto do ombro, onde apoiamos a alça da mochila",
+      "Na lateral do joelho quando cruzamos as pernas"
+    ],
+    "correct_index": 0,
+    "explanation": "O calcanhar é a parte traseira do pé.",
+    "category": "Corpo humano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_206",
+    "prompt": "O que cresce continuamente na ponta dos nossos dedos e cortamos com cortador ou tesourinha?",
+    "options": [
+      "Pequenos ossos externos que trocamos todo mês",
+      "Penas curtinhas transparentes que não fazem cócegas",
+      "Uma camada extra de esmalte natural colorido",
+      "As unhas, feitas de queratina para proteger a ponta dos dedos"
+    ],
+    "correct_index": 3,
+    "explanation": "As unhas são placas de queratina que crescem na ponta dos dedos.",
+    "category": "Corpo humano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_207",
+    "prompt": "Como se chama a articulação no meio da perna que se dobra para sentarmos ou chutarmos?",
+    "options": [
+      "O joelho, que une a coxa à canela e permite dobrar a perna",
+      "A clavícula, que desceu para ajudar na corrida",
+      "O punho inferior, que gira o pé em trezentos graus",
+      "O cotovelo da perna, localizado perto do sapato"
+    ],
+    "correct_index": 0,
+    "explanation": "O joelho é a articulação central dos membros inferiores.",
+    "category": "Corpo humano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_208",
+    "prompt": "Como se chama a articulação no meio do braço que dobramos para levar a mão à boca?",
+    "options": [
+      "O tornozelo superior, que fica no meio da manga",
+      "O cotovelo, que articula o braço com o antebraço",
+      "A rótula da mão, que fica perto dos dedos",
+      "O quadril do braço, logo abaixo do pescoço"
+    ],
+    "correct_index": 1,
+    "explanation": "O cotovelo é a articulação entre o braço e o antebraço.",
+    "category": "Corpo humano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_209",
+    "prompt": "Qual parte móvel de pele abre e fecha rapidinho sobre os olhos quando piscamos?",
+    "options": [
+      "A bochecha, que sobe até a testa a cada segundo",
+      "A sobrancelha, que desce para cobrir o olho no sol",
+      "As pálpebras, que espalham a lágrima e protegem os olhos",
+      "A pupila preta, que fecha igual cortina de teatro"
+    ],
+    "correct_index": 2,
+    "explanation": "As pálpebras piscam para hidratar e proteger o globo ocular.",
+    "category": "Corpo humano",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_210",
+    "prompt": "Quantos olhos uma pessoa tem no rosto?",
+    "options": [
+      "Três olhos, sendo um escondido atrás da orelha",
+      "Quatro olhos sempre que olha para um espelho",
+      "Dois olhos, o olho direito e o olho esquerdo",
+      "Apenas um olho grande bem no centro da testa"
+    ],
+    "correct_index": 2,
+    "explanation": "O rosto humano possui 2 olhos.",
+    "category": "Corpo humano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_211",
+    "prompt": "Em qual parte do corpo nasce o cabelo que penteamos na frente do espelho?",
+    "options": [
+      "Na sola dos pés para fazer cócegas no sapato",
+      "Na palma das mãos quando não usamos luvas",
+      "Na ponta do nariz durante os meses de inverno",
+      "No couro cabeludo, no alto e na parte de trás da cabeça"
+    ],
+    "correct_index": 3,
+    "explanation": "O cabelo cresce nos folículos do couro cabeludo, no topo da cabeça.",
+    "category": "Corpo humano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_212",
+    "prompt": "Para qual órgão em forma de bolsa a comida vai logo depois que engolimos pelo esôfago?",
+    "options": [
+      "Para o estômago, onde os ácidos iniciam a digestão",
+      "Para o coração, que bate mais rápido quando a comida é boa",
+      "Para os pulmões, onde o almoço toma um ar fresco",
+      "Para os rins, que separam o arroz do feijão"
+    ],
+    "correct_index": 0,
+    "explanation": "O alimento desce pelo esôfago direto para o estômago.",
+    "category": "Corpo humano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_213",
+    "prompt": "Qual parte do corpo sustenta a cabeça e permite virar o rosto para os lados?",
+    "options": [
+      "O pulso esquerdo quando apoiamos o queixo na mão",
+      "O pescoço, que une a cabeça ao tronco",
+      "O tornozelo, que equilibra o corpo todo de baixo pra cima",
+      "A cintura, que gira a cabeça por controle remoto"
+    ],
+    "correct_index": 1,
+    "explanation": "O pescoço conecta a cabeça ao tronco e contém as vértebras cervicais.",
+    "category": "Corpo humano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_214",
+    "prompt": "Quais gotinhas salgadas saem dos nossos olhos quando choramos ou cortamos cebola?",
+    "options": [
+      "Colírio natural com gás produzido pelas pestanas",
+      "Gotas de chuva guardadas atrás das sobrancelhas",
+      "Gotas de suor frio que escorrem de dentro da íris",
+      "As lágrimas, produzidas pelas glândulas lacrimais"
+    ],
+    "correct_index": 3,
+    "explanation": "As glândulas lacrimais produzem as lágrimas que limpam e expressam emoções.",
+    "category": "Corpo humano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_215",
+    "prompt": "Qual é o maior órgão do corpo humano, que reveste e protege todo o nosso exterior?",
+    "options": [
+      "O fígado, que estica até cobrir os braços e as pernas",
+      "A língua, quando falamos sem parar o dia inteiro",
+      "O intestino grosso, porque dá várias voltas nos ombros",
+      "A pele, que envolve todo o corpo e sente o tato e a temperatura"
+    ],
+    "correct_index": 3,
+    "explanation": "A pele é o maior órgão do corpo humano em área e peso.",
+    "category": "Corpo humano",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_216",
+    "prompt": "Quantas orelhas temos na cabeça para ajudar a localizar de onde vem o som?",
+    "options": [
+      "Quatro orelhas pequenas espalhadas ao redor do pescoço",
+      "Duas orelhas, uma do lado direito e outra do lado esquerdo",
+      "Três orelhas quando estamos muito curiosos numa conversa",
+      "Apenas uma orelha que muda de lado conforme o vento"
+    ],
+    "correct_index": 1,
+    "explanation": "Temos 2 orelhas, posicionadas simetricamente nas laterais da cabeça.",
+    "category": "Corpo humano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_217",
+    "prompt": "Qual é o nome do dedo mais gordinho da mão, que levantamos para fazer o sinal de 'joinha'?",
+    "options": [
+      "O dedo mindinho, que fica na ponta de fora da mão",
+      "O dedo médio, o mais comprido do centro da mão",
+      "O dedo polegar (ou dedão), essencial para segurar objetos",
+      "O dedo anelar, onde costumam colocar alianças"
+    ],
+    "correct_index": 2,
+    "explanation": "O polegar é o dedo opositor que levantamos no gesto de positivo ('joinha').",
+    "category": "Corpo humano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_218",
+    "prompt": "Qual líquido o corpo elimina pelos poros da pele para refrescar quando sentimos calor?",
+    "options": [
+      "Lágrimas da pele que só saem quando estamos cansados",
+      "Vapor de banho guardado desde a manhã",
+      "O suor (transpiração), que evapora e ajuda a baixar a temperatura",
+      "Água com gás natural produzida pelos músculos"
+    ],
+    "correct_index": 2,
+    "explanation": "O suor é eliminado pelas glândulas sudoríparas para regular a temperatura corporal.",
+    "category": "Corpo humano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_219",
+    "prompt": "Em qual parte do tronco fica a coluna vertebral, formada por uma fila de vértebras?",
+    "options": [
+      "Ao longo do centro das costas, sustentando o tronco",
+      "Enrolada ao redor da cintura como se fosse um cinto",
+      "Bem na frente da barriga, passando pelo umbigo",
+      "Atravessada na horizontal de um ombro até o outro"
+    ],
+    "correct_index": 0,
+    "explanation": "A coluna vertebral percorre o eixo central das nossas costas.",
+    "category": "Corpo humano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_220",
+    "prompt": "Quantas mãos o ser humano possui para segurar objetos, escrever e aplaudir?",
+    "options": [
+      "Uma única mão na ponta dos dois braços juntos",
+      "Duas mãos: a mão direita e a mão esquerda",
+      "Três mãos nos dias em que carregamos muitas sacolas",
+      "Quatro mãos quando contamos os dois cotovelos"
+    ],
+    "correct_index": 1,
+    "explanation": "Temos 2 mãos, uma na extremidade de cada braço.",
+    "category": "Corpo humano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_221",
+    "prompt": "Como se chamam as duas faixas de pelos logo acima dos olhos que se mexem nas expressões faciais?",
+    "options": [
+      "As sobrancelhas, que protegem os olhos do suor e mostram expressão",
+      "As franjas automáticas que piscam junto com o olho",
+      "Os bigodes superiores que nascem perto da testa",
+      "As costeletas horizontais que ligam as duas orelhas"
+    ],
+    "correct_index": 0,
+    "explanation": "As sobrancelhas ficam acima dos olhos e são fundamentais nas expressões do rosto.",
+    "category": "Corpo humano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_222",
+    "prompt": "Qual dos cinco sentidos usamos para saber se uma música está tocando alto ou baixinho?",
+    "options": [
+      "O sentido do paladar, provando o ritmo na ponta da língua",
+      "O sentido da visão, mesmo quando estamos de olhos fechados",
+      "O sentido da audição, captando o som pelos ouvidos",
+      "O sentido do olfato, cheirando as notas musicais no ar"
+    ],
+    "correct_index": 2,
+    "explanation": "A audição é o sentido capaz de perceber os sons e seu volume.",
+    "category": "Corpo humano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_223",
+    "prompt": "Como se chama a região estreita entre o antebraço e a mão, onde colocamos o relógio?",
+    "options": [
+      "O tornozelo da mão, logo abaixo do dedão",
+      "O pulso (ou punho), que permite girar e dobrar a mão",
+      "O calcanhar dos dedos, bem nas costas da palma",
+      "A nuca do braço, onde dobramos a camisa"
+    ],
+    "correct_index": 1,
+    "explanation": "O pulso (punho) conecta o antebraço à mão e é onde usamos relógios e pulseiras.",
+    "category": "Corpo humano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_224",
+    "prompt": "Quais são os dois membros inferiores do corpo humano que usamos para andar, correr e pular?",
+    "options": [
+      "As duas costelas mais baixas quando esticam até o tênis",
+      "As duas pernas, que vão do quadril até os tornozelos e pés",
+      "Os dois ombros, que dão impulso no chão a cada passo",
+      "Os dois braços quando caminhamos plantando bananeira"
+    ],
+    "correct_index": 1,
+    "explanation": "As pernas são os membros inferiores responsáveis pela nossa locomoção.",
+    "category": "Corpo humano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_225",
+    "prompt": "O que fazemos quando o celular toca e queremos conversar com a pessoa que está ligando?",
+    "options": [
+      "Abanamos a mão na frente da câmera com o telefone mudo",
+      "Atendemos a chamada na tela e levamos o telefone ao ouvido",
+      "Desligamos o roteador da sala para a voz chegar mais rápido",
+      "Colocamos o aparelho no modo avião e jogamos para o alto"
+    ],
+    "correct_index": 1,
+    "explanation": "Para conversar ao telefone quando ele toca, basta atender a ligação!",
+    "category": "Cotidiano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_226",
+    "prompt": "Qual é a atitude correta de segurança antes de atravessar uma rua?",
+    "options": [
+      "Olhar para os dois lados e atravessar na faixa de pedestres",
+      "Pular num pé só no meio da avenida fora da faixa",
+      "Fechar os olhos com força para os motoristas pararem sozinhos",
+      "Atravessar correndo de costas para os carros não verem você"
+    ],
+    "correct_index": 0,
+    "explanation": "Olhar para ambos os lados e usar a faixa de pedestres evita acidentes.",
+    "category": "Cotidiano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_227",
+    "prompt": "O que colocamos nas cerdas da escova de dentes para fazer a higiene bucal?",
+    "options": [
+      "Pasta de dente (creme dental) com flúor",
+      "Uma colherada de maionese temperada com hortelã",
+      "Detergente neutro de lavar pratos e panelas",
+      "Condicionador de cabelo com cheiro de morango"
+    ],
+    "correct_index": 0,
+    "explanation": "Usamos pasta de dente (creme dental) na escova para limpar os dentes.",
+    "category": "Cotidiano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_228",
+    "prompt": "Em um prédio, qual botão do elevador apertamos para descer até a saída no nível da rua?",
+    "options": [
+      "O botão de alarme vermelho com desenho de sininho",
+      "O botão do décimo quinto andar apertado de cabeça para baixo",
+      "O botão do terraço panorâmico para descer de paraquedas",
+      "O botão T (ou 0), que indica o andar Térreo"
+    ],
+    "correct_index": 3,
+    "explanation": "O pavimento no nível da rua é o Térreo, marcado por T ou 0 nos elevadores.",
+    "category": "Cotidiano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_229",
+    "prompt": "Se está chovendo na rua e você está de tênis de tecido, o que deve evitar para não molhar as meias?",
+    "options": [
+      "Segurar o guarda-chuva aberto acima da cabeça",
+      "Andar debaixo das marquises secas das lojas",
+      "Pisar bem no meio das poças d'água acumuladas no chão",
+      "Esperar a chuva diminuir antes de atravessar o pátio"
+    ],
+    "correct_index": 2,
+    "explanation": "Pisar em poças d'água encharca o tênis e as meias na hora.",
+    "category": "Cotidiano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_230",
+    "prompt": "O que devemos fazer ao sair de um quarto onde ninguém mais vai ficar para não desperdiçar energia?",
+    "options": [
+      "Tirar a lâmpada quente com a mão e guardar no bolso",
+      "Acender mais duas luminárias para a lâmpada não ficar sozinha",
+      "Apagar a luz no interruptor antes de fechar a porta",
+      "Abrir a porta da geladeira para iluminar o corredor"
+    ],
+    "correct_index": 2,
+    "explanation": "Apagar a luz ao sair de um ambiente vazio economiza energia elétrica.",
+    "category": "Cotidiano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_231",
+    "prompt": "Qual é o destino correto de garrafas plásticas vazias, latinhas e papéis limpos?",
+    "options": [
+      "Descartar na lixeira de recicláveis (coleta seletiva)",
+      "Esconder atrás das almofadas do sofá da visita",
+      "Jogar pela janela do ônibus no meio da avenida",
+      "Enterrar no vaso da planta da sala de estar"
+    ],
+    "correct_index": 0,
+    "explanation": "Materiais recicláveis limpos devem ir para a coleta seletiva.",
+    "category": "Cotidiano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_232",
+    "prompt": "Como chamamos a primeira refeição do dia, feita logo depois de acordar?",
+    "options": [
+      "O almoço de domingo servido antes de escovar os dentes",
+      "O café da manhã (desjejum), que repõe nossa energia",
+      "A ceia de Ano-Novo servida às sete da manhã",
+      "O jantar da madrugada atrasado do dia anterior"
+    ],
+    "correct_index": 1,
+    "explanation": "A primeira refeição após acordar é o café da manhã.",
+    "category": "Cotidiano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_233",
+    "prompt": "Qual hábito básico de higiene devemos praticar sempre antes de comer?",
+    "options": [
+      "Assoprar os dedos três vezes olhando para o teto",
+      "Lavar bem as mãos com água corrente e sabão",
+      "Lustrar a sola do sapato com guardanapo de papel",
+      "Pentear as sobrancelhas com escova de roupa"
+    ],
+    "correct_index": 1,
+    "explanation": "Lavar as mãos com água e sabão antes das refeições remove germes e sujeiras.",
+    "category": "Cotidiano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_234",
+    "prompt": "Quando o aviso de bateria fraca (1%) aparece no celular, o que precisamos fazer?",
+    "options": [
+      "Balançar o celular para as barras de bateria subirem",
+      "Colocar o celular no congelador por dez minutos",
+      "Diminuir o tamanho da fonte até a bateria encher",
+      "Conectar o aparelho ao carregador ligado na tomada"
+    ],
+    "correct_index": 3,
+    "explanation": "Quando a bateria está acabando, conectamos o celular ao carregador.",
+    "category": "Cotidiano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_235",
+    "prompt": "Em qual comércio do bairro as pessoas costumam ir cedo buscar pão francês quentinho?",
+    "options": [
+      "Na padaria, onde os pães saem frescos do forno",
+      "Na ótica que conserta armações de óculos",
+      "Na loja de ferragens que vende pregos e parafusos",
+      "Na borracharia da esquina que calibra pneus"
+    ],
+    "correct_index": 0,
+    "explanation": "A padaria é o estabelecimento onde compramos pães frescos.",
+    "category": "Cotidiano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_236",
+    "prompt": "Qual roupa leve e confortável costumamos vestir na hora de deitar para dormir?",
+    "options": [
+      "Um terno completo com gravata apertada e sapato social",
+      "Um pijama macio, próprio para uma noite de descanso",
+      "Uma armadura medieval de ferro com elmo fechado",
+      "Uma capa de chuva grossa com botas de borracha"
+    ],
+    "correct_index": 1,
+    "explanation": "O pijama é a vestimenta confortável usada para dormir.",
+    "category": "Cotidiano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_237",
+    "prompt": "Para que colocamos o despertador programado para tocar às 7h da manhã?",
+    "options": [
+      "Para nos acordar no horário certo de levantar",
+      "Para avisar o vizinho de cima que já passou da meia-noite",
+      "Para fazer o relógio andar duas vezes mais rápido",
+      "Para esquentar o travesseiro com o barulho do alarme"
+    ],
+    "correct_index": 0,
+    "explanation": "O despertador toca no horário programado para nos acordar.",
+    "category": "Cotidiano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_238",
+    "prompt": "Em qual móvel do quarto guardamos nossas camisas, calças e vestidos organizados?",
+    "options": [
+      "Debaixo do colchão para as roupas já saírem passadas",
+      "Em cima do telhado da garagem para pegar vento",
+      "No guarda-roupa (armário), dobrados nas prateleiras ou em cabides",
+      "Dentro da máquina de lavar louça da cozinha"
+    ],
+    "correct_index": 2,
+    "explanation": "O guarda-roupa mantém as peças de vestuário limpas e organizadas.",
+    "category": "Cotidiano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_239",
+    "prompt": "Além de água, qual produto colocamos na máquina de lavar para limpar as roupas sujas?",
+    "options": [
+      "Farinha de trigo misturada com fermento de bolo",
+      "Óleo de motor usado para a máquina girar macio",
+      "Sabão em pó ou sabão líquido próprio para lavar roupas",
+      "Meio litro de calda de chocolate para dar cor"
+    ],
+    "correct_index": 2,
+    "explanation": "O sabão para roupas remove a sujeira e a gordura dos tecidos.",
+    "category": "Cotidiano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_240",
+    "prompt": "O que acontece se você sair caminhando sob uma chuva forte sem guarda-chuva nem capa?",
+    "options": [
+      "As gotas desviam de você por respeito ao seu penteado",
+      "Você fica todo molhado da cabeça aos pés",
+      "Sua roupa seca instantaneamente com a água da nuvem",
+      "Você flutua três centímetros acima da calçada"
+    ],
+    "correct_index": 1,
+    "explanation": "Sem abrigo ou proteção impermeável, quem sai na chuva se molha!",
+    "category": "Cotidiano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_241",
+    "prompt": "Em qual estabelecimento comercial vamos comprar medicamentos com a receita do médico?",
+    "options": [
+      "Na farmácia (ou drogaria), onde trabalham os farmacêuticos",
+      "Na marcenaria que fabrica mesas e cadeiras",
+      "Na floricultura que vende vasos de violeta",
+      "Na peixaria da feira livre de sábado"
+    ],
+    "correct_index": 0,
+    "explanation": "Remédios e produtos de saúde são adquiridos na farmácia.",
+    "category": "Cotidiano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_242",
+    "prompt": "Qual palavra dizemos por boa educação quando alguém nos ajuda ou entrega algo?",
+    "options": [
+      "Dizemos 'Socorro!' mesmo quando está tudo tranquilo",
+      "Dizemos 'Esqueci!' e saímos andando de costas",
+      "Dizemos 'Obrigado' ou 'Obrigada' para agradecer a gentileza",
+      "Dizemos 'Atrasado!' olhando para o relógio de pulso"
+    ],
+    "correct_index": 2,
+    "explanation": "Dizer 'obrigado/obrigada' demonstra gratidão e boa educação.",
+    "category": "Cotidiano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_243",
+    "prompt": "O que fazemos com uma garrafa de água natural se quisermos que ela fique bem geladinha?",
+    "options": [
+      "Guardamos na geladeira (ou colocamos pedras de gelo no copo)",
+      "Sopramos a tampa com um secador de cabelo quente",
+      "Colocamos a garrafa em cima do ferro de passar ligado",
+      "Enrolamos a garrafa num cobertor de lã no sol"
+    ],
+    "correct_index": 0,
+    "explanation": "A geladeira e o gelo retiram calor da bebida e a deixam gelada.",
+    "category": "Cotidiano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_244",
+    "prompt": "Quais são as três cores das luzes de um semáforo de trânsito para veículos?",
+    "options": [
+      "Vermelho (pare), amarelo (atenção) e verde (siga)",
+      "Roxo, laranja e dourado em formato de estrela",
+      "Rosa-choque, azul-piscina e marrom-escuro",
+      "Branco, cinza e preto piscando ao mesmo tempo"
+    ],
+    "correct_index": 0,
+    "explanation": "O semáforo padrão utiliza as cores vermelho, amarelo e verde.",
+    "category": "Cotidiano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_245",
+    "prompt": "O que precisamos abrir na pia do banheiro ou da cozinha para a água começar a sair?",
+    "options": [
+      "A porta do armário de baixo onde fica o sifão",
+      "A tampa do cesto de roupa suja no canto",
+      "A janela basculante para o vento empurrar o cano",
+      "A torneira, girando o registro ou levantando a alavanca"
+    ],
+    "correct_index": 3,
+    "explanation": "A torneira controla a abertura e o fechamento da saída de água na pia.",
+    "category": "Cotidiano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_246",
+    "prompt": "Em qual cômodo da casa ficam o fogão, a pia de lavar louça e a geladeira?",
+    "options": [
+      "No quarto de visitas, ao lado do guarda-roupa",
+      "Na cozinha, o ambiente preparado para fazer as refeições",
+      "Na varanda externa onde penduramos a rede",
+      "No banheiro social, bem em frente ao chuveiro"
+    ],
+    "correct_index": 1,
+    "explanation": "Fogão, geladeira e pia de louça ficam na cozinha.",
+    "category": "Cotidiano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_247",
+    "prompt": "Qual calçado aberto e prático os brasileiros mais usam dentro de casa e na praia?",
+    "options": [
+      "Patins de gelo com lâmina de aço afiada",
+      "Chinelos de borracha (sandálias de dedo)",
+      "Chuteiras de trava alta de campo de grama",
+      "Botas de esqui na neve presas até o joelho"
+    ],
+    "correct_index": 1,
+    "explanation": "O chinelo de borracha é fresco, lavável e super prático para casa e praia.",
+    "category": "Cotidiano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_248",
+    "prompt": "Quando o saco de lixo da cozinha enche, qual é a atitude correta?",
+    "options": [
+      "Fechar bem o saco, levar à lixeira de coleta e pôr um saco limpo",
+      "Pendurar o saco aberto no ventilador de teto",
+      "Despejar tudo dentro da gaveta de panos de prato",
+      "Deixar transbordando no meio da sala até o mês que vem"
+    ],
+    "correct_index": 0,
+    "explanation": "Amarrar o saco cheio e levá-lo para a coleta mantém a higiene da casa.",
+    "category": "Cotidiano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_249",
+    "prompt": "Para não espalhar barro pela casa toda quando chegamos da rua com o tênis sujo, o que fazemos?",
+    "options": [
+      "Lavamos o tênis dentro da panela de fazer arroz",
+      "Limpamos os pés no capacho da porta ou tiramos o calçado na entrada",
+      "Damos três voltas correndo sobre o tapete claro da sala",
+      "Subimos de tênis em cima do sofá para limpar no estofado"
+    ],
+    "correct_index": 1,
+    "explanation": "Usar o capacho ou retirar o calçado na porta evita sujar o piso interno.",
+    "category": "Cotidiano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_250",
+    "prompt": "Quando a temperatura cai bastante no inverno, o que vestimos para sair de casa aquecidos?",
+    "options": [
+      "Uma sunga ou biquíni com um leque na mão",
+      "Um casaco, jaqueta ou blusa de moletom bem quentinha",
+      "Apenas uma camiseta regata molhada de água fria",
+      "Uma bermuda de praia com ventilador portátil"
+    ],
+    "correct_index": 1,
+    "explanation": "Casacos, jaquetas e moletons isolam o corpo do frio externo.",
+    "category": "Cotidiano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_251",
+    "prompt": "Onde olhamos rapidamente no dia a dia quando alguém pergunta 'Que horas são?'",
+    "options": [
+      "Na etiqueta de tamanho presa na gola da camiseta",
+      "No relógio de pulso, de parede ou na tela do celular",
+      "No fundo da xícara de café depois de beber tudo",
+      "No espelho retrovisor para ver que horas passaram"
+    ],
+    "correct_index": 1,
+    "explanation": "Conferimos o horário no relógio ou no visor do celular.",
+    "category": "Cotidiano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_252",
+    "prompt": "Antes de abrir a porta fechada do quarto de outra pessoa, qual é o gesto educado?",
+    "options": [
+      "Olhar pelo buraco da fechadura com uma lanterna acesa",
+      "Desparafusar as dobradiças da porta em silêncio",
+      "Dar um chute na maçaneta para anunciar que chegou",
+      "Bater levemente na porta e aguardar a pessoa autorizar a entrada"
+    ],
+    "correct_index": 3,
+    "explanation": "Bater na porta antes de entrar respeita a privacidade das pessoas.",
+    "category": "Cotidiano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_253",
+    "prompt": "Para qual terminal de passageiros vamos quando compramos uma passagem para viajar de avião?",
+    "options": [
+      "Para o bicicletário do parque com o bilhete aéreo",
+      "Para a parada de ônibus municipal da praça central",
+      "Para o cais do porto esperar o submarino decolar",
+      "Para o aeroporto, onde ficam as pistas de pouso e portões de embarque"
+    ],
+    "correct_index": 3,
+    "explanation": "Embarques e desembarques de voos comerciais acontecem no aeroporto.",
+    "category": "Cotidiano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_254",
+    "prompt": "Quando a lâmpada do quarto queima, qual é o procedimento seguro para voltar a ter luz?",
+    "options": [
+      "Jogar um copo de água salgada no bocal aceso",
+      "Colar fita adesiva transparente ao redor do vidro queimado",
+      "Desligar o interruptor (ou disjuntor) e trocar por uma lâmpada nova",
+      "Assoprar o interruptor até a luz antiga ressuscitar"
+    ],
+    "correct_index": 2,
+    "explanation": "Com a energia desligada, substituímos a lâmpada queimada por uma nova.",
+    "category": "Cotidiano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_255",
+    "prompt": "O que usamos para pagar as compras na fila do caixa do supermercado?",
+    "options": [
+      "Um aperto de mão bem forte e três piadas engraçadas",
+      "Dinheiro, cartão (débito/crédito) ou Pix pelo celular",
+      "Botões de camisa desabotoados na hora de passar as compras",
+      "Folhas secas de árvore colhidas na calçada do mercado"
+    ],
+    "correct_index": 1,
+    "explanation": "Pagamos compras utilizando dinheiro em espécie, cartões ou pagamento digital (Pix).",
+    "category": "Cotidiano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_256",
+    "prompt": "O que devemos fazer com a torneira enquanto estamos escovando os dentes para não desperdiçar água?",
+    "options": [
+      "Tampar o ralo para inundar o banheiro todo de espuma",
+      "Manter a torneira fechada e só abrir na hora de enxaguar",
+      "Deixar aberta no máximo para a água cantar junto com a escova",
+      "Ligar o chuveiro ao mesmo tempo para fazer companhia"
+    ],
+    "correct_index": 1,
+    "explanation": "Fechar a torneira durante a escovação economiza dezenas de litros de água.",
+    "category": "Cotidiano",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_257",
+    "prompt": "O que pesa mais na balança: 1 quilo de chumbo ou 1 quilo de algodão?",
+    "options": [
+      "O chumbo pesa o dobro se a balança estiver no chão",
+      "O algodão pesa mais porque precisa de um saco enorme",
+      "O chumbo pesa muito mais porque é duro e afunda na água",
+      "Os dois têm exatamente o mesmo peso: 1 quilo cada um!"
+    ],
+    "correct_index": 3,
+    "explanation": "1 quilo de qualquer material pesa exatamente 1 quilo!",
+    "category": "Pegadinhas",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_258",
+    "prompt": "Um avião faz um pouso forçado bem na linha da fronteira entre Brasil e Uruguai. Onde enterram os sobreviventes?",
+    "options": [
+      "No país que ganhar no cara ou coroa da alfândega",
+      "Em lugar nenhum, porque os sobreviventes estão VIVOS!",
+      "Metade no lado brasileiro e metade no lado uruguaio",
+      "Na cidade onde o avião abasteceu antes de decolar"
+    ],
+    "correct_index": 1,
+    "explanation": "Quem sobreviveu está vivo — não se enterra sobrevivente!",
+    "category": "Pegadinhas",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_259",
+    "prompt": "A mãe do Lucas tem 5 filhos: o Dada, o Dede, o Didi, o Dodo e... qual é o nome do quinto filho?",
+    "options": [
+      "É o Dedé Segundo, irmão gêmeo do primeiro",
+      "Não dá para saber sem olhar a certidão da família",
+      "É o Lucas, como foi dito nas primeiras palavras da pergunta!",
+      "É o Dudu, para completar as cinco vogais certinhas"
+    ],
+    "correct_index": 2,
+    "explanation": "A pergunta começa dizendo: 'A mãe do Lucas tem 5 filhos'!",
+    "category": "Pegadinhas",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_260",
+    "prompt": "Quantos meses do ano possuem 28 dias no calendário?",
+    "options": [
+      "Nenhum mês quando o ano começa numa segunda-feira",
+      "Apenas seis meses, alternando um sim e um não",
+      "Todos os 12 meses do ano têm o dia 28 (e quase todos vão além!)",
+      "Somente o mês de fevereiro quando o ano não é bissexto"
+    ],
+    "correct_index": 2,
+    "explanation": "Fevereiro tem SÓ 28 (ou 29), mas TODOS os 12 meses chegam ao dia 28!",
+    "category": "Pegadinhas",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_261",
+    "prompt": "Você está numa corrida e ultrapassa o corredor que estava em 2º lugar. Em que posição você fica agora?",
+    "options": [
+      "Em 3º lugar, porque ultrapassar gasta muita energia",
+      "Em 2º lugar, pois você tomou a posição de quem estava em segundo!",
+      "Em 1º lugar isolado, já podendo levantar o troféu",
+      "Empatado com o primeiro colocado na linha de chegada"
+    ],
+    "correct_index": 1,
+    "explanation": "Para ficar em 1º você teria que ultrapassar o 1º; passando o 2º, você assume o 2º lugar!",
+    "category": "Pegadinhas",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_262",
+    "prompt": "Um galo subiu bem na cumeeira de um telhado pontudo e botou um ovo. Para qual lado o ovo rola?",
+    "options": [
+      "Para lado nenhum, porque galo não bota ovo (quem bota é a galinha)!",
+      "Para o lado direito, que sempre é um pouco mais baixo",
+      "Ele quica na telha e cai direto dentro do ninho",
+      "Para o lado esquerdo, empurrado pela brisa da manhã"
+    ],
+    "correct_index": 0,
+    "explanation": "Galos não botam ovos!",
+    "category": "Pegadinhas",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_263",
+    "prompt": "Olhando com atenção para a palavra escrita: o que é que está bem no meio da 'RUA'?",
+    "options": [
+      "Um carro estacionado esperando o sinal abrir",
+      "A letra 'U', que fica exatamente entre o R e o A!",
+      "A faixa tracejada amarela pintada no asfalto",
+      "Um poste de iluminação com duas lâmpadas"
+    ],
+    "correct_index": 1,
+    "explanation": "Na palavra R-U-A, o que está no meio é a letra U!",
+    "category": "Pegadinhas",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_264",
+    "prompt": "Você entra num quarto escuro com apenas 1 palito de fósforo. Lá dentro há uma vela, um lampião e uma lareira. O que você acende primeiro?",
+    "options": [
+      "O lampião a óleo, que ilumina o quarto inteiro de uma vez",
+      "O palito de fósforo, senão não dá para acender mais nada!",
+      "A vela, porque o pavio fica mais fácil de alcançar",
+      "A lareira de lenha para já ir esquentando a sala"
+    ],
+    "correct_index": 1,
+    "explanation": "Você precisa acender o próprio fósforo primeiro antes de encostá-lo em qualquer outra coisa!",
+    "category": "Pegadinhas",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_265",
+    "prompt": "Quantos casais de cada animal Moisés levou dentro da famosa arca durante o dilúvio?",
+    "options": [
+      "Dois casais de cada bicho que sabia nadar",
+      "Nenhum, porque quem construiu a arca foi Noé, e não Moisés!",
+      "Sete animais de cada espécie, todos com colete salva-vidas",
+      "Um casal de cada espécie terrestre e três de cada ave"
+    ],
+    "correct_index": 1,
+    "explanation": "A arca bíblica era a Arca de Noé, não de Moisés!",
+    "category": "Pegadinhas",
+    "confusion_level": 3,
+    "time_limit": 15
+  },
+  {
+    "id": "q_266",
+    "prompt": "O que é, o que é: quanto mais terra você tira dele, maior ele fica?",
+    "options": [
+      "Um caminhão basculante de obra na estrada",
+      "Um castelo de areia na beira da praia",
+      "Um buraco cavado no chão!",
+      "Um vaso de cerâmica cheio de margaridas"
+    ],
+    "correct_index": 2,
+    "explanation": "Quanto mais terra se retira de um buraco, maior o buraco se torna!",
+    "category": "Pegadinhas",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_267",
+    "prompt": "Um pastor cuidava de 15 ovelhas no campo. Todas escaparam pelo portão, menos 7. Quantas ficaram no campo?",
+    "options": [
+      "Ficaram 8 ovelhas, fazendo a conta de 15 menos 7",
+      "Ficaram 22 ovelhas depois que o vizinho fechou a porteira",
+      "Não ficou nenhuma ovelha porque todas foram atrás",
+      "Ficaram exatamente 7 ovelhas, pois todas saíram MENOS 7!"
+    ],
+    "correct_index": 3,
+    "explanation": "A frase já entrega: todas escaparam MENOS 7, então as 7 ficaram lá!",
+    "category": "Pegadinhas",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_268",
+    "prompt": "Qual é a única palavra da língua portuguesa que está sempre escrita 'errado' em qualquer dicionário?",
+    "options": [
+      "A própria palavra 'errado', que se escreve E-R-R-A-D-O!",
+      "A palavra 'paralelepípedo', por ser comprida demais",
+      "A palavra 'exceção', porque ninguém lembra onde vai o cedilha",
+      "Nenhuma, pois os revisores corrigem todas as páginas"
+    ],
+    "correct_index": 0,
+    "explanation": "No dicionário, o verbete 'errado' está literalmente escrito 'errado'!",
+    "category": "Pegadinhas",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_269",
+    "prompt": "Um trem elétrico viaja a 100 km/h para o Norte e o vento sopra forte para o Sul. Para que lado vai a fumaça?",
+    "options": [
+      "Vai metade para o Leste e metade para o Oeste",
+      "Vai para o Sul, empurrada pela soma do trem com o vento",
+      "Para lado nenhum, porque trem elétrico não solta fumaça!",
+      "Sobe reto para as nuvens por causa da velocidade"
+    ],
+    "correct_index": 2,
+    "explanation": "Trem elétrico é movido a eletricidade, não queima carvão nem solta fumaça!",
+    "category": "Pegadinhas",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_270",
+    "prompt": "Sobre a mesa há uma bandeja com 4 brigadeiros. Você pega 3 brigadeiros para você. Com quantos brigadeiros VOCÊ fica?",
+    "options": [
+      "Com 7 brigadeiros somando os da mesa com os da mão",
+      "Com nenhum, porque brigadeiro de pergunta não existe",
+      "Com apenas 1 brigadeiro, que foi o que sobrou na bandeja",
+      "Com os 3 brigadeiros que você acabou de pegar para você!"
+    ],
+    "correct_index": 3,
+    "explanation": "A pergunta é com quantos VOCÊ fica: se você pegou 3, você ficou com 3!",
+    "category": "Pegadinhas",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_271",
+    "prompt": "O que é que sobe imediatamente toda vez que a chuva começa a descer?",
+    "options": [
+      "A poeira seca do asfalto da avenida",
+      "A água que escorre pelo ralo da sarjeta",
+      "O Sol querendo aparecer atrás do temporal",
+      "O guarda-chuva aberto pelas pessoas na calçada!"
+    ],
+    "correct_index": 3,
+    "explanation": "Quando a chuva desce, o guarda-chuva sobe!",
+    "category": "Pegadinhas",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_272",
+    "prompt": "Em um prédio chique, o elevador foi batizado de 'Relâmpago'. Como os moradores chamam o elevador?",
+    "options": [
+      "Ligando pelo interfone para a cabine descer",
+      "Gritando 'Vem, Relâmpago!' pela porta do corredor",
+      "Assobiando três vezes perto do poço do andar térreo",
+      "Apertando o botão de chamada na parede, como em qualquer elevador!"
+    ],
+    "correct_index": 3,
+    "explanation": "Qualquer elevador é chamado apertando o botão!",
+    "category": "Pegadinhas",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_273",
+    "prompt": "O que é que tem vários dentes enfileirados, mas nunca mastiga nem morde ninguém?",
+    "options": [
+      "Um crocodilo tomando sol de boca fechada no rio",
+      "Um pente de pentear cabelo (ou uma cabeça de alho)!",
+      "Um tubarão desenhado na capa do caderno",
+      "Um filhote de cachorro dormindo no tapete"
+    ],
+    "correct_index": 1,
+    "explanation": "Os dentes do pente servem apenas para pentear o cabelo!",
+    "category": "Pegadinhas",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_274",
+    "prompt": "Na cozinha, o que é que tem cabeça, tem dentes e tem barba, mas não é gente nem animal?",
+    "options": [
+      "A cabeça de alho usada para temperar a comida!",
+      "A vassoura piaçava encostada atrás da porta",
+      "O garfo de prata guardado na gaveta do armário",
+      "A panela de pressão quando solta vapor pelo pino"
+    ],
+    "correct_index": 0,
+    "explanation": "O alho é dividido em 'cabeça' e 'dentes' (e tem raízes que parecem barbinha)!",
+    "category": "Pegadinhas",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_275",
+    "prompt": "O que é tão frágil que se quebra no exato instante em que você pronuncia o nome dele em voz alta?",
+    "options": [
+      "Uma taça de cristal fino guardada na cristaleira",
+      "Uma bolha de sabão voando perto da janela",
+      "Uma casca de ovo cozido em cima do prato",
+      "O silêncio — basta falar qualquer coisa que ele é quebrado!"
+    ],
+    "correct_index": 3,
+    "explanation": "Ao falar 'silêncio' em voz alta, você quebra o silêncio!",
+    "category": "Pegadinhas",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_276",
+    "prompt": "O que passa o dia inteiro na frente do Sol, atravessa o quintal e mesmo assim não faz nenhuma sombra?",
+    "options": [
+      "Uma pipa de papel colorido empinada bem alto",
+      "O vento (o ar), que é transparente e invisível!",
+      "Um gato branco caminhando em cima do muro",
+      "Uma árvore seca sem nenhuma folha nos galhos"
+    ],
+    "correct_index": 1,
+    "explanation": "O vento é ar em movimento: passa sob o Sol sem projetar sombra no chão.",
+    "category": "Pegadinhas",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_277",
+    "prompt": "Quantas vezes seguidas é possível subtrair o número 5 do número 25?",
+    "options": [
+      "Infinitas vezes usando a calculadora do celular",
+      "Apenas uma única vez, porque depois a conta já passa a ser de 20!",
+      "Cinco vezes seguidas, até chegar certinho no número zero",
+      "Vinte e cinco vezes se você tiver bastante borracha"
+    ],
+    "correct_index": 1,
+    "explanation": "Você só tira 5 DE 25 uma vez; na segunda vez você já estará tirando 5 de 20!",
+    "category": "Pegadinhas",
+    "confusion_level": 3,
+    "time_limit": 15
+  },
+  {
+    "id": "q_278",
+    "prompt": "O que tem quatro pés no meio da sala de jantar, mas não dá nem um passo?",
+    "options": [
+      "Um cachorro dormindo depois de passear na praça",
+      "Um gato esperando cair um pedaço de queijo",
+      "Duas pessoas conversando em pé no tapete",
+      "Uma mesa (ou cadeira), que tem quatro pés fixos de madeira!"
+    ],
+    "correct_index": 3,
+    "explanation": "As pernas da mesa e da cadeira são chamadas de 'pés', mas não caminham!",
+    "category": "Pegadinhas",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_279",
+    "prompt": "Qual é o mês mais curto de todo o calendário quando você escreve o nome dele no papel?",
+    "options": [
+      "Setembro, quando a gente abrevia na agenda escolar",
+      "Fevereiro, porque todo mundo sabe que só tem 28 dias",
+      "Janeiro, porque passa rápido durante as férias",
+      "Maio, porque o nome 'MAIO' tem apenas 4 letras!"
+    ],
+    "correct_index": 3,
+    "explanation": "Escrito no papel, 'Maio' tem só 4 letras, enquanto 'Fevereiro' tem 9 letras!",
+    "category": "Pegadinhas",
+    "confusion_level": 3,
+    "time_limit": 15
+  },
+  {
+    "id": "q_280",
+    "prompt": "O que é que cai em pé lá de cima do céu e sai correndo deitado pelo chão?",
+    "options": [
+      "Um gato acrobata pulando do galho da mangueira",
+      "Uma folha seca de outono levada pela brisa",
+      "Uma bola de basquete quicando na quadra",
+      "As gotas da chuva, que caem em pé e escorrem deitadas pela rua!"
+    ],
+    "correct_index": 3,
+    "explanation": "A adivinha clássica: a chuva cai em pé e corre deitada enxurrada abaixo!",
+    "category": "Pegadinhas",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_281",
+    "prompt": "Uma fruteira tinha 5 bananas. Você tirou 2 bananas para comer agora. Quantas bananas restaram NA FRUTEIRA?",
+    "options": [
+      "Restaram 2 bananas, que são as que estão na sua mão",
+      "Restaram 3 bananas esperando lá dentro da fruteira!",
+      "Restaram 5 bananas porque a casca ainda conta",
+      "Restaram 7 bananas na soma total da cozinha"
+    ],
+    "correct_index": 1,
+    "explanation": "Agora a pergunta pediu quantas sobraram NA FRUTEIRA: 5 - 2 = 3 bananas!",
+    "category": "Pegadinhas",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_282",
+    "prompt": "O que pertence exclusivamente a você desde que nasceu, mas os seus amigos usam muito mais do que você?",
+    "options": [
+      "O seu travesseiro favorito da cama",
+      "A sua escova de dentes guardada no armário",
+      "O seu próprio nome, que todo mundo fala para chamar você!",
+      "A senha de bloqueio da tela do seu celular"
+    ],
+    "correct_index": 2,
+    "explanation": "As outras pessoas pronunciam o seu nome muito mais vezes no dia a dia do que você mesmo!",
+    "category": "Pegadinhas",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_283",
+    "prompt": "O que tem capa colorida e dezenas de folhas, mas não é árvore nem super-herói?",
+    "options": [
+      "Uma barraca de praia montada debaixo do coqueiro",
+      "Um livro (ou caderno), formado por capa e folhas de papel!",
+      "Uma salada de alface coberta com guardanapo",
+      "Um guarda-chuva florido esquecido no banco"
+    ],
+    "correct_index": 1,
+    "explanation": "Livros e cadernos possuem capa e folhas de papel!",
+    "category": "Pegadinhas",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_284",
+    "prompt": "Até mesmo um relógio de ponteiros parado (sem pilha) mostra a hora exata quantas vezes por dia?",
+    "options": [
+      "Nenhuma vez, porque os ponteiros não saem do lugar",
+      "Apenas uma vez por semana quando coincide com o domingo",
+      "Vinte e quatro vezes, uma a cada hora cheia",
+      "Exatamente duas vezes por dia (uma de manhã/dia e outra à noite)!"
+    ],
+    "correct_index": 3,
+    "explanation": "Como o mostrador analógico tem 12 horas e o dia tem 24h, a hora parada passa duas vezes ao dia!",
+    "category": "Pegadinhas",
+    "confusion_level": 3,
+    "time_limit": 15
+  },
+  {
+    "id": "q_285",
+    "prompt": "Qual destas perguntas nenhuma pessoa acordada consegue responder 'SIM' falando a verdade?",
+    "options": [
+      "Você já viu a cor azul alguma vez na vida?",
+      "Você está dormindo profundamente neste exato momento?",
+      "Você já tomou um copo de água hoje?",
+      "Você consegue ler as palavras desta tela?"
+    ],
+    "correct_index": 1,
+    "explanation": "Se a pessoa responder 'sim', ela está acordada e portanto não está dormindo!",
+    "category": "Pegadinhas",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_286",
+    "prompt": "O que consegue atravessar uma vidraça fechada de ponta a ponta sem deixar nenhum furo nem quebrar o vidro?",
+    "options": [
+      "Uma bola de futebol chutada bem devagarzinho",
+      "A luz do Sol (ou de uma lanterna), que passa pelo vidro transparente!",
+      "Uma gota de chuva que pediu licença na janela",
+      "Um passarinho voando com as asas dobradas"
+    ],
+    "correct_index": 1,
+    "explanation": "A luz atravessa meios transparentes como o vidro sem quebrá-los!",
+    "category": "Pegadinhas",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_287",
+    "prompt": "O único irmão do seu tio não é seu tio. Quem ele é seu?",
+    "options": [
+      "É o seu próprio pai (ou sua mãe, se for irmã do tio)!",
+      "É o seu avô paterno disfarçado na árvore genealógica",
+      "É o seu primo de segundo grau que mora longe",
+      "É o seu sobrinho que nasceu antes de você"
+    ],
+    "correct_index": 0,
+    "explanation": "Se ele é o único irmão do seu tio e não é seu tio, ele só pode ser o seu pai!",
+    "category": "Pegadinhas",
+    "confusion_level": 3,
+    "time_limit": 15
+  },
+  {
+    "id": "q_288",
+    "prompt": "Qual bicho consegue pular mais alto do que um prédio de vinte andares?",
+    "options": [
+      "Qualquer bicho que saiba pular, porque prédios não pulam nada!",
+      "Nenhum animal da Terra, pois vinte andares tem sessenta metros",
+      "Somente o canguru gigante com mola nos sapatos",
+      "Apenas o gafanhoto dourado em dia de ventania"
+    ],
+    "correct_index": 0,
+    "explanation": "Prédios ficam parados no chão (pulo = 0 cm), então qualquer pulinho já é mais alto que o pulo de um prédio!",
+    "category": "Pegadinhas",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_289",
+    "prompt": "Se um pato branco entrar numa sala totalmente escura sem nenhuma luz acesa, de que cor ficam as penas dele?",
+    "options": [
+      "Continuam sendo brancas, apenas não dá para enxergar no escuro!",
+      "Ficam pretas até alguém abrir a cortina da janela",
+      "Ficam transparentes porque a cor dorme à noite",
+      "Ficam verde-fluorescente como ponteiro de relógio"
+    ],
+    "correct_index": 0,
+    "explanation": "Apagar a luz não muda o pigmento das penas do pato: elas continuam brancas!",
+    "category": "Perguntas absurdas",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_290",
+    "prompt": "Por que é impossível você vencer um peixe-dourado numa partida oficial de 'pedra, papel e tesoura'?",
+    "options": [
+      "Porque os peixes leem a mente de quem olha pelo vidro",
+      "Porque a água do aquário enferruja a tesoura na primeira rodada",
+      "Porque o peixe sempre escolhe papel molhado para embrulhar a pedra",
+      "Porque peixes têm nadadeiras e não têm mãos nem dedos para jogar!"
+    ],
+    "correct_index": 3,
+    "explanation": "Peixes possuem nadadeiras, não mãos com dedos para fazer pedra, papel ou tesoura!",
+    "category": "Perguntas absurdas",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_291",
+    "prompt": "Se você jogar uma pedra bem branquinha nas águas do Mar Vermelho, como ela fica?",
+    "options": [
+      "Fica seca por dentro e cor-de-rosa por fora",
+      "Fica flutuando na espuma como se fosse isopor",
+      "Fica tingida de vermelho-rubi para o resto da vida",
+      "Fica molhada, como qualquer pedra jogada na água!"
+    ],
+    "correct_index": 3,
+    "explanation": "Apesar do nome 'Mar Vermelho', a água é normal e a pedra simplesmente fica molhada!",
+    "category": "Perguntas absurdas",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_292",
+    "prompt": "Na vida real (fora das piadas!), quantos elefantes africanos adultos cabem dentro de um Fusca fechado?",
+    "options": [
+      "Cabem cinco se o motorista deixar o porta-luvas aberto",
+      "Cabem quatro elefantes: dois nos bancos da frente e dois atrás",
+      "Cabe um elefante inteiro se ele encolher a tromba",
+      "Nenhum, porque um elefante adulto é muito maior e mais pesado que um Fusca!"
+    ],
+    "correct_index": 3,
+    "explanation": "Na realidade, um elefante africano pesa até 6 toneladas e jamais caberia num Fusca!",
+    "category": "Perguntas absurdas",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_293",
+    "prompt": "Se você guardar três cubos de gelo no bolso da bermuda num dia de sol de 35 °C, o que você terá meia hora depois?",
+    "options": [
+      "Um bolso todo molhado porque o gelo derreteu com o calor!",
+      "Um mini ar-condicionado portátil funcionando até a noite",
+      "Seis cubos menores que se multiplicaram na sombra do bolso",
+      "Três diamantes congelados que nunca mais derretem"
+    ],
+    "correct_index": 0,
+    "explanation": "Acima de 0 °C (e com o calor do corpo), o gelo derrete e vira água líquida no bolso!",
+    "category": "Perguntas absurdas",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_294",
+    "prompt": "O que acontece se você tentar tomar um caldo ralo usando um garfo comum em vez de uma colher?",
+    "options": [
+      "O garfo funciona como canudinho se você soprar o cabo",
+      "Você termina a sopa duas vezes mais rápido que todo mundo",
+      "O caldo endurece de susto e vira purê de batata na hora",
+      "O líquido escorre todo pelo meio dos dentes do garfo!"
+    ],
+    "correct_index": 3,
+    "explanation": "Como o garfo é vazado entre os dentes, o líquido escorre em vez de ficar retido.",
+    "category": "Perguntas absurdas",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_295",
+    "prompt": "Se você parar em frente ao espelho do banheiro, mas mantiver os dois olhos totalmente fechados, o que você enxerga?",
+    "options": [
+      "Você vê apenas a parte de trás da sua própria nuca",
+      "Você não enxerga nada, porque seus olhos estão fechados!",
+      "Você enxerga você mesmo dormindo dentro do espelho",
+      "O espelho tira uma foto automática para mostrar depois"
+    ],
+    "correct_index": 1,
+    "explanation": "Com as pálpebras fechadas a luz não entra nos olhos, então você não vê o reflexo!",
+    "category": "Perguntas absurdas",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_296",
+    "prompt": "Se uma formiga do jardim passar por baixo de uma lente de aumento (lupa), ela fica gigante de verdade?",
+    "options": [
+      "Não, a lupa só amplia a imagem para os nossos olhos, a formiga continua pequenininha!",
+      "Sim, mas só enquanto ela prender a respiração debaixo do vidro",
+      "Sim, ela cresce até o tamanho de um gato e sai latindo",
+      "Ela ganha o peso de um tijolo e afunda na grama"
+    ],
+    "correct_index": 0,
+    "explanation": "A lupa desvia os raios de luz para ampliar a imagem, sem alterar o tamanho físico da formiga!",
+    "category": "Perguntas absurdas",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_297",
+    "prompt": "Se você enterrar uma moeda de 1 real num vaso de terra e regar todo dia, nasce uma árvore de dinheiro?",
+    "options": [
+      "Sim, mas só se você adubar com extrato bancário",
+      "Não, moedas são feitas de metal e não são sementes de planta!",
+      "Nasce apenas um cofrinho de barro cheio de trocados",
+      "Sim, na primavera começam a brotar notas de dez reais nas folhas"
+    ],
+    "correct_index": 1,
+    "explanation": "Moedas são discos metálicos inanimados, não sementes que germinam!",
+    "category": "Perguntas absurdas",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_298",
+    "prompt": "Se um carro popular 1.0 for pintado com as listras de um foguete espacial, ele consegue voar até a Lua?",
+    "options": [
+      "Sim, mas só em noites de Lua cheia sem vento",
+      "Não, pintura externa não transforma motor de carro em foguete espacial!",
+      "Sim, desde que o motorista buzine três vezes na rampa",
+      "Ele chega apenas até a metade do caminho nas nuvens"
+    ],
+    "correct_index": 1,
+    "explanation": "A pintura é apenas estética e não muda a física nem o motor do veículo!",
+    "category": "Perguntas absurdas",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_299",
+    "prompt": "As nuvens brancas e fofinhas que parecem algodão-doce no céu têm gosto de açúcar se passarmos de avião?",
+    "options": [
+      "Sim, por isso os pássaros voam de bico aberto",
+      "Têm gosto de pipoca doce quando o Sol esquenta",
+      "Não, nuvens são formadas apenas por gotículas de água e cristais de gelo!",
+      "Sim, as nuvens de tarde têm sabor de baunilha e morango"
+    ],
+    "correct_index": 2,
+    "explanation": "Apesar da aparência fofa, nuvens são vapor de água condensado na atmosfera.",
+    "category": "Perguntas absurdas",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_300",
+    "prompt": "Se alguém entrar numa sala silenciosa e gritar 'SILÊNCIO!' no megafone, a sala continua silenciosa?",
+    "options": [
+      "Apenas as vogais fazem barulho e as consoantes ficam quietas",
+      "O som sai mudo porque o megafone respeita o significado",
+      "Não, pois o próprio grito no megafone faz um barulhão enorme!",
+      "Sim, porque a palavra 'silêncio' cancela qualquer onda sonora"
+    ],
+    "correct_index": 2,
+    "explanation": "Gritar no megafone produz alto volume sonoro, mesmo que a palavra dita seja 'silêncio'!",
+    "category": "Perguntas absurdas",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_301",
+    "prompt": "Se você colocar três óculos de leitura um por cima do outro no nariz, você passa a enxergar através das paredes?",
+    "options": [
+      "Sim, você ganha visão de raio-X igual aos quadrinhos",
+      "As paredes ficam transparentes como vidro de aquário",
+      "Não, você só vai ver tudo embaçado e fora de foco!",
+      "Você enxerga o que vai passar na televisão amanhã"
+    ],
+    "correct_index": 2,
+    "explanation": "Empilhar lentes de grau apenas distorce o foco da luz e deixa a visão borrada.",
+    "category": "Perguntas absurdas",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_302",
+    "prompt": "Se você tentar encher uma peneira de cozinha com água da torneira para levar até a sala, o que acontece?",
+    "options": [
+      "A água congela no ar por causa do formato redondo",
+      "A peneira vira uma bacia impermeável quando você anda rápido",
+      "A água espera educadamente dentro da peneira até você chegar",
+      "A água vaza toda imediatamente pelos furinhos da tela da peneira!"
+    ],
+    "correct_index": 3,
+    "explanation": "A malha da peneira é toda furada justamente para deixar líquidos passarem!",
+    "category": "Perguntas absurdas",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_303",
+    "prompt": "Durante uma noite em que você dormiu 8 horas seguidas sem acordar nenhuma vez, quantas horas você passou dormindo?",
+    "options": [
+      "Exatamente as 8 horas que a própria pergunta acabou de dizer!",
+      "Zero horas, porque quem dorme não vê o relógio andar",
+      "Dezesseis horas, contando o lado direito e o esquerdo do travesseiro",
+      "Apenas 4 horas, porque os sonhos descontam metade do tempo"
+    ],
+    "correct_index": 0,
+    "explanation": "Se você dormiu 8 horas seguidas, passou exatamente 8 horas dormindo!",
+    "category": "Perguntas absurdas",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_304",
+    "prompt": "Se uma pessoa engolir sem querer uma semente de laranja no lanche, nasce uma laranjeira dentro da barriga?",
+    "options": [
+      "Nasce apenas um galho pequeno se a pessoa tomar chuva",
+      "Sim, por isso os médicos usam tesoura de jardinagem",
+      "Sim, e no verão já dá para colher suco natural pela boca",
+      "Não, sementes precisam de solo, ar e luz solar, não germinam no estômago!"
+    ],
+    "correct_index": 3,
+    "explanation": "O ácido do sistema digestivo e a falta de luz e solo impedem qualquer planta de crescer lá!",
+    "category": "Perguntas absurdas",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_305",
+    "prompt": "Se você der uma volta correndo bem rápido ao redor de um poste, consegue ver as suas próprias costas sem espelho?",
+    "options": [
+      "Sim, basta correr mais rápido que a velocidade da sua camisa",
+      "Não, porque as suas costas giram junto com o seu corpo o tempo todo!",
+      "Consegue se você correr dando passos para os dois lados",
+      "Sim, nas terças-feiras em que faz bastante vento"
+    ],
+    "correct_index": 1,
+    "explanation": "Suas costas fazem parte do seu tronco e estão sempre viradas para trás de você!",
+    "category": "Perguntas absurdas",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_306",
+    "prompt": "Se você escrever a palavra 'FOGO' com canetinha vermelha num pedaço de papel, o papel pega fogo sozinho?",
+    "options": [
+      "Sim, se a letra for maiúscula e tiver três pontos de exclamação",
+      "Não, tinta de canetinha no papel não gera calor nem chama real!",
+      "Sim, por isso é proibido usar caneta vermelha no inverno",
+      "Pega fogo só na borda do caderno se você soprar"
+    ],
+    "correct_index": 1,
+    "explanation": "Palavras desenhadas com tinta não possuem temperatura alta para iniciar combustão!",
+    "category": "Perguntas absurdas",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_307",
+    "prompt": "Se você abrir um guarda-chuva seco dentro do quarto em um dia de sol, começa a chover dentro do quarto?",
+    "options": [
+      "Não, o guarda-chuva serve para aparar a chuva, não para fabricar nuvens!",
+      "Sim, caem exatamente cinco minutos de garoa no tapete",
+      "Só chove se o guarda-chuva for da cor azul-marinho",
+      "Chove de baixo para cima em direção ao ventilador"
+    ],
+    "correct_index": 0,
+    "explanation": "Guarda-chuvas não produzem chuva!",
+    "category": "Perguntas absurdas",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_308",
+    "prompt": "Se uma girafa usar um cachecol de lã no inverno, onde o cachecol fica enrolado?",
+    "options": [
+      "Enrolado na barriga porque girafa não tem pescoço",
+      "Flutuando meio metro acima das nuvens da savana",
+      "Nas quatro orelhas que ela guarda perto da cauda",
+      "No pescoço comprido dela, como qualquer cachecol!"
+    ],
+    "correct_index": 3,
+    "explanation": "A girafa tem um pescoço enorme — lugar perfeito para um cachecol bem comprido!",
+    "category": "Perguntas absurdas",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_309",
+    "prompt": "Se você tirar uma foto de um prato de sopa fervendo com o celular, a tela do celular fica quente de queimar o dedo?",
+    "options": [
+      "Fica quente e ainda solta cheirinho de tempero pelo alto-falante",
+      "Sim, precisa esperar a foto esfriar na galeria antes de tocar",
+      "Apenas se você tirar a foto com o flash ligado",
+      "Não, a câmera registra apenas a imagem da luz, não a temperatura da sopa!"
+    ],
+    "correct_index": 3,
+    "explanation": "Fotografias digitais capturam apenas pixels de luz, não transferem o calor da comida!",
+    "category": "Perguntas absurdas",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_310",
+    "prompt": "Se um peixe nadar de costas debaixo d'água durante cinco segundos, ele se afoga?",
+    "options": [
+      "Não, peixes respiram na água pelas brânquias em qualquer posição!",
+      "Sim, porque a água entra pelo lado contrário da escama",
+      "Ele sai espirrando poeira seca pelo fundo do mar",
+      "Ele precisa pedir uma boia de braço para o caranguejo"
+    ],
+    "correct_index": 0,
+    "explanation": "Peixes vivem e respiram submersos na água; nadar de costas não os afoga!",
+    "category": "Perguntas absurdas",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_311",
+    "prompt": "Se você diminuir o brilho da tela da televisão até o mínimo, o Sol lá fora na rua também fica mais fraco?",
+    "options": [
+      "Sim, por isso escurece quando todo mundo desliga a TV",
+      "Sim, o controle remoto da sala regula a luz do bairro inteiro",
+      "O Sol pisca duas vezes para confirmar o comando",
+      "Não, o controle da TV altera apenas os LEDs da tela do aparelho!"
+    ],
+    "correct_index": 3,
+    "explanation": "O brilho da televisão só controla a luz emitida pelo próprio monitor!",
+    "category": "Perguntas absurdas",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_312",
+    "prompt": "Se você colocar um livro de matemática debaixo do travesseiro à noite, você acorda sabendo a tabuada toda por osmose?",
+    "options": [
+      "Sim, as páginas passam pelo algodão da fronha direto para a memória",
+      "Não, para aprender o conteúdo do livro é preciso abrir, ler e estudar!",
+      "Funciona apenas se o livro estiver aberto na página da divisão",
+      "Você acorda falando apenas em números binários"
+    ],
+    "correct_index": 1,
+    "explanation": "Conhecimento se aprende lendo e praticando, não atravessa o travesseiro dormindo!",
+    "category": "Perguntas absurdas",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_313",
+    "prompt": "Se você soprar uma vela desenhada num cartão de aniversário impresso, a chama desenhada se apaga?",
+    "options": [
+      "Não, porque é apenas um desenho impresso no papel!",
+      "Apaga se você fizer um pedido bem difícil antes de soprar",
+      "Ela apaga, mas acende de novo quando você fecha o cartão",
+      "Sim, e ainda sai uma fumacinha de tinta do papel"
+    ],
+    "correct_index": 0,
+    "explanation": "Um desenho impresso de vela não tem chama real para ser apagada pelo sopro!",
+    "category": "Perguntas absurdas",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_314",
+    "prompt": "Se você colocar o relógio de parede adiantado em 3 horas, o seu almoço no fogão cozinha 3 horas mais rápido?",
+    "options": [
+      "Sim, mas só se a panela também estiver usando relógio",
+      "Sim, o arroz olha para o ponteiro e fica pronto no susto",
+      "Não, mudar o ponteiro do relógio não altera a passagem real do tempo físico!",
+      "Cozinha tão rápido que já sai frio da panela"
+    ],
+    "correct_index": 2,
+    "explanation": "Adiatar os ponteiros do relógio não acelera as reações químicas nem o tempo real!",
+    "category": "Perguntas absurdas",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_315",
+    "prompt": "Se você vestir uma camisa estampada com desenhos de abacaxi, as abelhas vão achar que você é uma salada de frutas?",
+    "options": [
+      "Sim, principalmente se você usar um chapéu de melancia",
+      "Você começa a soltar suco natural pelos botões da manga",
+      "Não, é apenas tecido estampado com tinta, sem néctar de flor!",
+      "Sim, e o liquidificador da cozinha vai correr atrás de você"
+    ],
+    "correct_index": 2,
+    "explanation": "Estampas de roupa são apenas desenhos tingidos no pano!",
+    "category": "Perguntas absurdas",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_316",
+    "prompt": "Se você der pause num filme de corrida de carros na TV, os carros da avenida lá fora também param no mesmo instante?",
+    "options": [
+      "Sim, o trânsito inteiro fica congelado esperando você dar play",
+      "Não, o botão pause só congela o vídeo que está passando na sua TV!",
+      "O semáforo da esquina entra em câmera lenta",
+      "Param apenas os carros que forem da mesma cor do filme"
+    ],
+    "correct_index": 1,
+    "explanation": "O botão pause controla somente a reprodução do vídeo na televisão!",
+    "category": "Perguntas absurdas",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_317",
+    "prompt": "Se um cachorro olhar para a Lua cheia e uivar, a Lua desce do céu para fazer carinho nele?",
+    "options": [
+      "Sim, ela pousa no quintal por cinco minutinhos e depois sobe",
+      "Não, a Lua é um astro gigante em órbita a 384 mil km da Terra!",
+      "Ela joga um biscoito espacial prateado pela chaminé",
+      "Ela abana as crateras e responde com um latido"
+    ],
+    "correct_index": 1,
+    "explanation": "A Lua permanece em sua órbita gravitacional ao redor da Terra!",
+    "category": "Perguntas absurdas",
+    "confusion_level": 1,
+    "time_limit": 15
+  },
+  {
+    "id": "q_318",
+    "prompt": "Se você recortar a foto de um ventilador de uma revista e abanar o rosto com o papel, faz um ventinho?",
+    "options": [
+      "Só faz vento se a foto for de um ar-condicionado",
+      "O papel gira as hélices impressas sozinho na sua mão",
+      "Sim, qualquer folha de papel abanada perto do rosto movimenta o ar como um leque!",
+      "Não, porque ventilador de papel só funciona ligado na tomada de papel"
+    ],
+    "correct_index": 2,
+    "explanation": "Pegadinha invertida! Abanar o papel como um leque empurra o ar e faz ventinho de verdade!",
+    "category": "Perguntas absurdas",
+    "confusion_level": 3,
+    "time_limit": 15
+  },
+  {
+    "id": "q_319",
+    "prompt": "Se você colocar açúcar no café e mexer com a colher para a esquerda, e depois mexer para a direita, o açúcar 'desmexe' e sai da xícara?",
+    "options": [
+      "Não, depois que o açúcar dissolve no café quente, mexer ao contrário só mistura mais!",
+      "A colher fica doce e o café fica salgado na hora",
+      "O café volta a ser água pura e pó separado no filtro",
+      "Sim, os cristais pulam de volta secos para dentro do açucareiro"
+    ],
+    "correct_index": 0,
+    "explanation": "A dissolução do açúcar no líquido quente não se desfaz girando a colher ao contrário!",
+    "category": "Perguntas absurdas",
+    "confusion_level": 2,
+    "time_limit": 15
+  },
+  {
+    "id": "q_320",
+    "prompt": "Se você pesar na balança segurando a sua própria mochila nos braços, o peso total diminui porque a mochila não está no chão?",
+    "options": [
+      "Sim, tudo que tiramos do chão perde metade do peso na hora",
+      "Só conta o peso da mochila se você fechar os olhos",
+      "A balança marca menos porque a mochila puxa você para cima",
+      "Não, a balança soma o seu peso com o peso da mochila que você está segurando!"
+    ],
+    "correct_index": 3,
+    "explanation": "Como seus pés apoiam tanto você quanto a mochila sobre a balança, os dois pesos são somados!",
+    "category": "Perguntas absurdas",
+    "confusion_level": 2,
+    "time_limit": 15
+  }
+]

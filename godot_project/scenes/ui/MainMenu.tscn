@@ -1,0 +1,355 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/MainMenu.gd" id="1_menu"]
+
+[node name="MainMenu" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_menu")
+
+[node name="Margin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 18
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 18
+
+[node name="RootVBox" type="VBoxContainer" parent="Margin"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="TopBar" type="HBoxContainer" parent="Margin/RootVBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="ProfileButton" type="Button" parent="Margin/RootVBox/TopBar"]
+custom_minimum_size = Vector2(210, 46)
+layout_mode = 2
+text = "Jogador (Nv. 1)"
+
+[node name="CoinsBadge" type="PanelContainer" parent="Margin/RootVBox/TopBar"]
+layout_mode = 2
+
+[node name="CoinsLabel" type="Label" parent="Margin/RootVBox/TopBar/CoinsBadge"]
+layout_mode = 2
+text = "250 Moedas"
+
+[node name="ConnBadge" type="PanelContainer" parent="Margin/RootVBox/TopBar"]
+layout_mode = 2
+
+[node name="ConnLabel" type="Label" parent="Margin/RootVBox/TopBar/ConnBadge"]
+layout_mode = 2
+text = "● Online"
+
+[node name="Spacer" type="Control" parent="Margin/RootVBox/TopBar"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="DailyButton" type="Button" parent="Margin/RootVBox/TopBar"]
+custom_minimum_size = Vector2(126, 46)
+layout_mode = 2
+text = "🎁 +100"
+
+[node name="HelpButton" type="Button" parent="Margin/RootVBox/TopBar"]
+custom_minimum_size = Vector2(138, 46)
+layout_mode = 2
+text = "❓ COMO JOGAR"
+
+[node name="HistoryButton" type="Button" parent="Margin/RootVBox/TopBar"]
+custom_minimum_size = Vector2(130, 46)
+layout_mode = 2
+text = "📜 HISTÓRICO"
+
+[node name="ShopButton" type="Button" parent="Margin/RootVBox/TopBar"]
+custom_minimum_size = Vector2(115, 46)
+layout_mode = 2
+text = "🛍️ LOJA"
+
+[node name="MainRow" type="HBoxContainer" parent="Margin/RootVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 20
+
+[node name="MenuPanel" type="PanelContainer" parent="Margin/RootVBox/MainRow"]
+custom_minimum_size = Vector2(360, 0)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="MenuScroll" type="ScrollContainer" parent="Margin/RootVBox/MainRow/MenuPanel"]
+layout_mode = 2
+size_flags_vertical = 3
+follow_focus = true
+horizontal_scroll_mode = 0
+
+[node name="MenuVBox" type="VBoxContainer" parent="Margin/RootVBox/MainRow/MenuPanel/MenuScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="PlayButton" type="Button" parent="Margin/RootVBox/MainRow/MenuPanel/MenuScroll/MenuVBox"]
+custom_minimum_size = Vector2(0, 52)
+layout_mode = 2
+text = "▶  JOGAR"
+
+[node name="CreateRoomButton" type="Button" parent="Margin/RootVBox/MainRow/MenuPanel/MenuScroll/MenuVBox"]
+custom_minimum_size = Vector2(0, 46)
+layout_mode = 2
+text = "➕  CRIAR SALA"
+
+[node name="JoinCodeButton" type="Button" parent="Margin/RootVBox/MainRow/MenuPanel/MenuScroll/MenuVBox"]
+custom_minimum_size = Vector2(0, 46)
+layout_mode = 2
+text = "🔑  ENTRAR COM CÓDIGO"
+
+[node name="PlayFriendsButton" type="Button" parent="Margin/RootVBox/MainRow/MenuPanel/MenuScroll/MenuVBox"]
+custom_minimum_size = Vector2(0, 46)
+layout_mode = 2
+text = "👥  JOGAR COM AMIGOS"
+
+[node name="TrainingButton" type="Button" parent="Margin/RootVBox/MainRow/MenuPanel/MenuScroll/MenuVBox"]
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+text = "🎯  TREINAMENTO"
+
+[node name="RankingButton" type="Button" parent="Margin/RootVBox/MainRow/MenuPanel/MenuScroll/MenuVBox"]
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+text = "🏆  RANKING"
+
+[node name="CustomizeButton" type="Button" parent="Margin/RootVBox/MainRow/MenuPanel/MenuScroll/MenuVBox"]
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+text = "🎨  PERSONALIZAR PERSONAGEM"
+
+[node name="SettingsButton" type="Button" parent="Margin/RootVBox/MainRow/MenuPanel/MenuScroll/MenuVBox"]
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+text = "⚙️  CONFIGURAÇÕES"
+
+[node name="HeroInteractionZone" type="Control" parent="Margin/RootVBox/MainRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_default_cursor_shape = 2
+
+[node name="ModalBackdrop" type="ColorRect" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.01, 0.025, 0.11, 0.84)
+
+[node name="ModeModal" type="PanelContainer" parent="."]
+visible = false
+custom_minimum_size = Vector2(680, 0)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -340.0
+offset_top = -148.0
+offset_right = 340.0
+offset_bottom = 148.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="ModeModal"]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="HeaderRow" type="HBoxContainer" parent="ModeModal/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="HeaderText" type="VBoxContainer" parent="ModeModal/VBox/HeaderRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 3
+
+[node name="Title" type="Label" parent="ModeModal/VBox/HeaderRow/HeaderText"]
+layout_mode = 2
+text = "TREINAMENTO SOLO"
+horizontal_alignment = 0
+theme_override_font_sizes/font_size = 22
+
+[node name="Subtitle" type="Label" parent="ModeModal/VBox/HeaderRow/HeaderText"]
+custom_minimum_size = Vector2(360, 0)
+layout_mode = 2
+text = "Pratique no palco contra 3 bots • Escolha o tema e o estilo"
+horizontal_alignment = 0
+autowrap_mode = 3
+theme_override_font_sizes/font_size = 13
+
+[node name="CloseButton" type="Button" parent="ModeModal/VBox/HeaderRow"]
+custom_minimum_size = Vector2(38, 38)
+layout_mode = 2
+size_flags_vertical = 0
+text = "✕"
+
+[node name="CategoryRow" type="HBoxContainer" parent="ModeModal/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="CatLbl" type="Label" parent="ModeModal/VBox/CategoryRow"]
+layout_mode = 2
+text = "Tema"
+vertical_alignment = 1
+theme_override_font_sizes/font_size = 14
+
+[node name="CategoryOption" type="OptionButton" parent="ModeModal/VBox/CategoryRow"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ModesRow" type="HBoxContainer" parent="ModeModal/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="ClassicButton" type="Button" parent="ModeModal/VBox/ModesRow"]
+custom_minimum_size = Vector2(180, 132)
+layout_mode = 2
+size_flags_horizontal = 3
+text = ""
+
+[node name="SurvivalButton" type="Button" parent="ModeModal/VBox/ModesRow"]
+custom_minimum_size = Vector2(180, 132)
+layout_mode = 2
+size_flags_horizontal = 3
+text = ""
+
+[node name="BlitzButton" type="Button" parent="ModeModal/VBox/ModesRow"]
+custom_minimum_size = Vector2(180, 132)
+layout_mode = 2
+size_flags_horizontal = 3
+text = ""
+
+[node name="StatusLabel" type="Label" parent="ModeModal/VBox"]
+visible = false
+custom_minimum_size = Vector2(360, 0)
+layout_mode = 2
+text = ""
+horizontal_alignment = 1
+autowrap_mode = 3
+theme_override_font_sizes/font_size = 13
+
+[node name="CodeModal" type="PanelContainer" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -280.0
+offset_top = -220.0
+offset_right = 280.0
+offset_bottom = 220.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="CodeModal"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Title" type="Label" parent="CodeModal/VBox"]
+layout_mode = 2
+text = "ENTRAR COM CÓDIGO"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 22
+
+[node name="CodeInput" type="LineEdit" parent="CodeModal/VBox"]
+custom_minimum_size = Vector2(0, 46)
+layout_mode = 2
+placeholder_text = "Digite o código da sala (ex: 4827)"
+alignment = 1
+max_length = 8
+
+[node name="JoinConfirmButton" type="Button" parent="CodeModal/VBox"]
+custom_minimum_size = Vector2(0, 48)
+layout_mode = 2
+text = "ENTRAR NA SALA"
+
+[node name="StatusLabel" type="Label" parent="CodeModal/VBox"]
+layout_mode = 2
+text = ""
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="PublicRoomsScroll" type="ScrollContainer" parent="CodeModal/VBox"]
+custom_minimum_size = Vector2(0, 150)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="PublicRoomsList" type="VBoxContainer" parent="CodeModal/VBox/PublicRoomsScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 6
+
+[node name="CloseButton" type="Button" parent="CodeModal/VBox"]
+custom_minimum_size = Vector2(140, 42)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "FECHAR"
+
+[node name="TutorialModal" type="PanelContainer" parent="."]
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -310.0
+offset_top = -195.0
+offset_right = 310.0
+offset_bottom = 195.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBox" type="VBoxContainer" parent="TutorialModal"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="Title" type="Label" parent="TutorialModal/VBox"]
+layout_mode = 2
+text = "COMO JOGAR SUPER QUIZ"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 24
+
+[node name="Rule1" type="Label" parent="TutorialModal/VBox"]
+layout_mode = 2
+text = "1. A pergunta no Telão é fácil, mas as alternativas são enroladas e cheias de pegadinhas — leia com atenção!"
+autowrap_mode = 3
+theme_override_font_sizes/font_size = 16
+
+[node name="Rule2" type="Label" parent="TutorialModal/VBox"]
+layout_mode = 2
+text = "2. Quanto mais rápido responder certo, maior o bônus! Use as ajudas 50:50, Público e Pular quando precisar."
+autowrap_mode = 3
+theme_override_font_sizes/font_size = 16
+
+[node name="Rule3" type="Label" parent="TutorialModal/VBox"]
+layout_mode = 2
+text = "3. No Treino você enfrenta 3 Bots no palco e ganha Moedas + XP para desbloquear roupas, chapéus e óculos na Loja!"
+autowrap_mode = 3
+theme_override_font_sizes/font_size = 16
+
+[node name="OkButton" type="Button" parent="TutorialModal/VBox"]
+custom_minimum_size = Vector2(240, 50)
+layout_mode = 2
+size_flags_horizontal = 4
+text = "ENTENDI! VAMOS JOGAR"

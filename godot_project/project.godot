@@ -1,0 +1,48 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="SUPER QUIZ"
+config/description="As perguntas mais fáceis do mundo, mas as respostas são enroladas e confusas!"
+run/main_scene="res://scenes/main/AppShell.tscn"
+config/features=PackedStringArray("4.7", "Mobile")
+config/icon="res://assets/textures/app_icon.png"
+
+[audio]
+
+general/text_to_speech=true
+
+[autoload]
+
+SettingsManager="*res://scripts/autoload/SettingsManager.gd"
+AudioManager="*res://scripts/autoload/AudioManager.gd"
+GameState="*res://scripts/autoload/GameState.gd"
+NetworkManager="*res://scripts/autoload/NetworkManager.gd"
+SceneRouter="*res://scripts/autoload/SceneRouter.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=4
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=false
+
+[rendering]
+
+renderer/rendering_method="forward_plus"
+renderer/rendering_method.mobile="mobile"
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.03, 0.04, 0.14, 1)

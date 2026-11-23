@@ -1,0 +1,137 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/MultiplayerLobby.gd" id="1_lobby"]
+
+[node name="MultiplayerLobby" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_lobby")
+
+[node name="NameplatesOverlay" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Margin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 18
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 20
+
+[node name="RootVBox" type="VBoxContainer" parent="Margin"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="TopBar" type="HBoxContainer" parent="Margin/RootVBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="BackButton" type="Button" parent="Margin/RootVBox/TopBar"]
+custom_minimum_size = Vector2(120, 48)
+layout_mode = 2
+text = "← SAIR"
+
+[node name="CodePanel" type="PanelContainer" parent="Margin/RootVBox/TopBar"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CodeLabel" type="Label" parent="Margin/RootVBox/TopBar/CodePanel"]
+layout_mode = 2
+text = "Código da Sala: 4827"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 24
+
+[node name="CopyCodeButton" type="Button" parent="Margin/RootVBox/TopBar"]
+custom_minimum_size = Vector2(160, 48)
+layout_mode = 2
+text = "COPIAR CÓDIGO"
+
+[node name="CountPanel" type="PanelContainer" parent="Margin/RootVBox/TopBar"]
+layout_mode = 2
+
+[node name="CountLabel" type="Label" parent="Margin/RootVBox/TopBar/CountPanel"]
+layout_mode = 2
+text = "1/8 Jogadores"
+
+[node name="SubBar" type="HBoxContainer" parent="Margin/RootVBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="ModePanel" type="PanelContainer" parent="Margin/RootVBox/SubBar"]
+layout_mode = 2
+
+[node name="ModeLabel" type="Label" parent="Margin/RootVBox/SubBar/ModePanel"]
+layout_mode = 2
+text = "🎭 Modalidade: Clássico"
+
+[node name="CategoryPanel" type="PanelContainer" parent="Margin/RootVBox/SubBar"]
+layout_mode = 2
+
+[node name="CategoryLabel" type="Label" parent="Margin/RootVBox/SubBar/CategoryPanel"]
+layout_mode = 2
+text = "📚 Tema: Todas"
+
+[node name="Spacer" type="Control" parent="Margin/RootVBox/SubBar"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HostPanel" type="PanelContainer" parent="Margin/RootVBox/SubBar"]
+layout_mode = 2
+
+[node name="HostLabel" type="Label" parent="Margin/RootVBox/SubBar/HostPanel"]
+layout_mode = 2
+text = "👑 Anfitrião: Você"
+
+[node name="StageSpacer" type="Control" parent="Margin/RootVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+
+[node name="BottomPanel" type="PanelContainer" parent="Margin/RootVBox"]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="VBox" type="VBoxContainer" parent="Margin/RootVBox/BottomPanel"]
+custom_minimum_size = Vector2(540, 0)
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="StatusLabel" type="Label" parent="Margin/RootVBox/BottomPanel/VBox"]
+layout_mode = 2
+text = "Aguardando mais jogadores..."
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="ReactionRow" type="HBoxContainer" parent="Margin/RootVBox/BottomPanel/VBox"]
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 8
+
+[node name="ActionsRow" type="HBoxContainer" parent="Margin/RootVBox/BottomPanel/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="FillBotsButton" type="Button" parent="Margin/RootVBox/BottomPanel/VBox/ActionsRow"]
+custom_minimum_size = Vector2(210, 52)
+layout_mode = 2
+text = "🤖 COMPLETAR COM BOTS"
+
+[node name="StartButton" type="Button" parent="Margin/RootVBox/BottomPanel/VBox/ActionsRow"]
+custom_minimum_size = Vector2(0, 52)
+layout_mode = 2
+size_flags_horizontal = 3
+text = "INICIAR PARTIDA"

@@ -1,0 +1,61 @@
+{
+  "characters": [
+    { "id": "char_leo", "name": "Léo", "description": "O apresentador carismático de cabelo cacheado.", "price": 0, "model": "res://assets/models/char_leo.glb", "color": "#2B6EFF" },
+    { "id": "char_luna", "name": "Luna", "description": "Estilosa, confiante e pronta pra virar o placar.", "price": 0, "model": "res://assets/models/char_luna.glb", "color": "#E048B8" },
+    { "id": "char_rafa", "name": "Rafa7", "description": "Sempre de óculos escuros, nunca perde a pose.", "price": 0, "model": "res://assets/models/char_rafa.glb", "color": "#FFB81C" },
+    { "id": "char_mika", "name": "Mika", "description": "Concentração máxima com seus fones brancos.", "price": 0, "model": "res://assets/models/char_mika.glb", "color": "#26D07C" }
+  ],
+  "outfits": [
+    { "id": "outfit_default", "name": "Visual Original", "price": 0, "tint": "#FFFFFF" },
+    { "id": "outfit_royal_blue", "name": "Terno Azul Real", "price": 120, "tint": "#1B4DFF" },
+    { "id": "outfit_neon_purple", "name": "Jaqueta Roxa Neon", "price": 180, "tint": "#9B30FF" },
+    { "id": "outfit_gold_vip", "name": "Edição Ouro VIP", "price": 350, "tint": "#FFC422" },
+    { "id": "outfit_emerald", "name": "Estilo Esmeralda", "price": 160, "tint": "#1BC96D" }
+  ],
+  "hairs": [
+    { "id": "hair_default", "name": "Cabelo Natural", "price": 0, "tint": "#140D0A" },
+    { "id": "hair_gold", "name": "Loiro Estrela", "price": 140, "tint": "#F5C442" },
+    { "id": "hair_cyan", "name": "Azul Elétrico", "price": 200, "tint": "#22C7FF" },
+    { "id": "hair_pink", "name": "Rosa Pop", "price": 200, "tint": "#FF4FA3" }
+  ],
+  "skins": [
+    { "id": "skin_default", "name": "Pele Original", "price": 0, "tint": "#FFFFFF" },
+    { "id": "skin_fair", "name": "Clara Suave", "price": 0, "tint": "#FCE0CE" },
+    { "id": "skin_peach", "name": "Pêssego Quente", "price": 0, "tint": "#F0B896" },
+    { "id": "skin_golden", "name": "Dourada Solar", "price": 0, "tint": "#D99868" },
+    { "id": "skin_tan", "name": "Morena Canela", "price": 0, "tint": "#AD6E46" },
+    { "id": "skin_deep", "name": "Retinta Cacau", "price": 0, "tint": "#6B3E26" }
+  ],
+  "eyes": [
+    { "id": "eye_default", "name": "Olhos Originais", "price": 0, "tint": "#FFFFFF" },
+    { "id": "eye_brown", "name": "Castanho Mel", "price": 0, "tint": "#7C451C" },
+    { "id": "eye_blue", "name": "Azul Oceano", "price": 0, "tint": "#1E88F5" },
+    { "id": "eye_green", "name": "Verde Esmeralda", "price": 0, "tint": "#1BBF6A" },
+    { "id": "eye_amber", "name": "Âmbar Dourado", "price": 0, "tint": "#E69B18" },
+    { "id": "eye_violet", "name": "Violeta Neon", "price": 0, "tint": "#9A4DFF" },
+    { "id": "eye_silver", "name": "Cinza Prata", "price": 0, "tint": "#8EA8C3" }
+  ],
+  "glasses": [
+    { "id": "none", "name": "Sem Óculos", "price": 0, "model": "" },
+    { "id": "glasses_shades", "name": "Óculos VIP Escuros", "price": 150, "model": "res://assets/models/glasses_shades.glb" },
+    { "id": "glasses_star", "name": "Óculos Estrela", "price": 240, "model": "res://assets/models/glasses_star.glb" },
+    { "id": "glasses_nerd", "name": "Óculos Gênio", "price": 130, "model": "res://assets/models/glasses_nerd.glb" }
+  ],
+  "hats": [
+    { "id": "none", "name": "Sem Chapéu", "price": 0, "model": "" },
+    { "id": "hat_crown", "name": "Coroa do Campeão", "price": 300, "model": "res://assets/models/hat_crown.glb" },
+    { "id": "hat_tophat", "name": "Cartola de Gala", "price": 220, "model": "res://assets/models/hat_tophat.glb" },
+    { "id": "hat_cap", "name": "Boné Neon", "price": 120, "model": "res://assets/models/hat_cap.glb" },
+    { "id": "hat_halo", "name": "Auréola Dourada", "price": 400, "model": "res://assets/models/hat_halo.glb" }
+  ],
+  "animations": [
+    { "id": "Celebrate", "name": "Comemoração Clássica", "price": 0 },
+    { "id": "WinPodium", "name": "Dança do Pódio", "price": 250 },
+    { "id": "Surprise", "name": "Reação Espanto", "price": 150 }
+  ],
+  "effects": [
+    { "id": "fx_confetti_gold", "name": "Confete Dourado", "price": 0, "color": "#FFD12A" },
+    { "id": "fx_neon_burst", "name": "Explosão Neon", "price": 220, "color": "#26C8FF" },
+    { "id": "fx_royal_stars", "name": "Chuva de Estrelas", "price": 320, "color": "#B84DFF" }
+  ]
+}

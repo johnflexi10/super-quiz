@@ -1,0 +1,29 @@
+# Godot cache & imports
+godot_project/.godot/
+*.import.tmp
+
+# Build artifacts & keystores (never commit release keystores or huge APKs)
+builds/
+*.apk
+*.aab
+*.exe
+*.pck
+*.keystore
+*.jks
+
+# Secrets
+.env
+backend/nakama/.env
+
+# Heavy Blender source & reference folders
+blender/source/*.blend
+blender/source/*.blend1
+super_quiz_female_character.glb
+imagens base/
+design_concepts/
+
+# Python / OS / Temp
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

@@ -1,0 +1,107 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/FinalPodiumScreen.gd" id="1_pod"]
+
+[node name="FinalPodiumScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_pod")
+
+[node name="Margin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 24
+theme_override_constants/margin_top = 18
+theme_override_constants/margin_right = 24
+theme_override_constants/margin_bottom = 18
+
+[node name="RootVBox" type="VBoxContainer" parent="Margin"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="BodyRow" type="HBoxContainer" parent="Margin/RootVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 18
+
+[node name="PodiumSpacer" type="Control" parent="Margin/RootVBox/BodyRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+
+[node name="BoardPanel" type="PanelContainer" parent="Margin/RootVBox/BodyRow"]
+visible = false
+custom_minimum_size = Vector2(460, 0)
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="VBox" type="VBoxContainer" parent="Margin/RootVBox/BodyRow/BoardPanel"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="Header" type="Label" parent="Margin/RootVBox/BodyRow/BoardPanel/VBox"]
+layout_mode = 2
+text = "Placar Final!"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 22
+
+[node name="Scroll" type="ScrollContainer" parent="Margin/RootVBox/BodyRow/BoardPanel/VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="RowsBox" type="VBoxContainer" parent="Margin/RootVBox/BodyRow/BoardPanel/VBox/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 8
+
+[node name="RewardsLabel" type="Label" parent="Margin/RootVBox/BodyRow/BoardPanel/VBox"]
+layout_mode = 2
+text = ""
+horizontal_alignment = 1
+autowrap_mode = 3
+
+[node name="ButtonsRow" type="VBoxContainer" parent="Margin/RootVBox/BodyRow/BoardPanel/VBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="PlayAgainButton" type="Button" parent="Margin/RootVBox/BodyRow/BoardPanel/VBox/ButtonsRow"]
+custom_minimum_size = Vector2(0, 46)
+layout_mode = 2
+text = "JOGAR NOVAMENTE"
+
+[node name="ShareButton" type="Button" parent="Margin/RootVBox/BodyRow/BoardPanel/VBox/ButtonsRow"]
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+text = "COMPARTILHAR RESULTADO"
+
+[node name="MenuButton" type="Button" parent="Margin/RootVBox/BodyRow/BoardPanel/VBox/ButtonsRow"]
+custom_minimum_size = Vector2(0, 44)
+layout_mode = 2
+text = "VOLTAR AO MENU"
+
+[node name="BottomBar" type="HBoxContainer" parent="Margin/RootVBox"]
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 16
+
+[node name="TitlePanel" type="PanelContainer" parent="Margin/RootVBox/BottomBar"]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="Margin/RootVBox/BottomBar/TitlePanel"]
+layout_mode = 2
+text = "Campeões no Pódio!"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 22
+
+[node name="SkipCelebrationButton" type="Button" parent="Margin/RootVBox/BottomBar"]
+custom_minimum_size = Vector2(240, 46)
+layout_mode = 2
+text = "VER PLACAR FINAL →"

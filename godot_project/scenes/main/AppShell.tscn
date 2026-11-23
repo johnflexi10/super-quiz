@@ -1,0 +1,57 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/AppShell.gd" id="1_shell"]
+[ext_resource type="PackedScene" path="res://scenes/stage/Stage3D.tscn" id="2_stage"]
+
+[node name="AppShell" type="Node"]
+script = ExtResource("1_shell")
+
+[node name="Stage3D" parent="." instance=ExtResource("2_stage")]
+
+[node name="UILayer" type="CanvasLayer" parent="."]
+layer = 10
+
+[node name="ScreenContainer" type="Control" parent="UILayer"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="HostBubble" type="PanelContainer" parent="UILayer"]
+visible = false
+offset_left = 18.0
+offset_top = 84.0
+offset_right = 268.0
+offset_bottom = 176.0
+mouse_filter = 2
+
+[node name="VBox" type="VBoxContainer" parent="UILayer/HostBubble"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 4
+
+[node name="SpeakerLabel" type="Label" parent="UILayer/HostBubble/VBox"]
+layout_mode = 2
+mouse_filter = 2
+text = "🎤 LÉO • APRESENTADOR"
+theme_override_font_sizes/font_size = 12
+
+[node name="SpeechLabel" type="Label" parent="UILayer/HostBubble/VBox"]
+layout_mode = 2
+mouse_filter = 2
+text = ""
+autowrap_mode = 3
+max_lines_visible = 4
+theme_override_font_sizes/font_size = 15
+
+[node name="TransitionOverlay" type="ColorRect" parent="UILayer"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.02, 0.04, 0.16, 1)

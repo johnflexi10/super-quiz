@@ -1,0 +1,63 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: superquiz_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: nakama
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-troque_essa_senha_forte_123}
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+      - ./sql/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d nakama"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  nakama:
+    image: heroiclabs/nakama:3.22.0
+    container_name: superquiz_nakama
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    entrypoint:
+      - "/bin/sh"
+      - "-ecx"
+      - >
+        /nakama/nakama migrate up --database.address postgres:${POSTGRES_PASSWORD:-troque_essa_senha_forte_123}@postgres:5432/nakama &&
+        exec /nakama/nakama
+          --config /nakama/data/local.yml
+          --database.address postgres:${POSTGRES_PASSWORD:-troque_essa_senha_forte_123}@postgres:5432/nakama
+          --socket.server_key ${NAKAMA_SERVER_KEY:-superquiz_client_key}
+          --console.password ${NAKAMA_ADMIN_PASSWORD:-troque_admin_prod_123}
+    ports:
+      - "7350:7350"
+    volumes:
+      - ./local.yml:/nakama/data/local.yml:ro
+      - ./modules:/nakama/data/modules:ro
+
+  # Proxy reverso com HTTPS/WSS automático (Let's Encrypt) quando DOMAIN estiver definido no .env
+  caddy:
+    image: caddy:2-alpine
+    container_name: superquiz_caddy
+    restart: unless-stopped
+    profiles: ["ssl"]
+    depends_on:
+      - nakama
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      DOMAIN: ${DOMAIN:-quiz.seudominio.com}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+
+volumes:
+  pg_data:
+  caddy_data:
+  caddy_config:

@@ -1,0 +1,30 @@
+name: superquiz-nakama
+data_dir: "/nakama/data"
+
+logger:
+  level: "INFO"
+  format: "json"
+
+session:
+  token_expiry_sec: 86400
+  refresh_token_expiry_sec: 604800
+  encryption_key: "sq_server_only_jwt_encryption_key_change_prod"
+  refresh_encryption_key: "sq_server_only_refresh_key_change_prod"
+
+socket:
+  server_key: "superquiz_client_key"
+  port: 7350
+  max_message_size_bytes: 32768
+  ping_period_ms: 15000
+  pong_wait_ms: 45000
+
+console:
+  port: 7351
+  username: "admin"
+  password: "superquiz_console_admin_change_prod"
+  signing_key: "sq_console_signing_key_change_prod"
+
+runtime:
+  path: "/nakama/data/modules"
+  js_entrypoint: "index.js"
+  http_key: "sq_server_only_http_key_change_prod"

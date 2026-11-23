@@ -1,0 +1,254 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/QuestionScreen.gd" id="1_q"]
+[ext_resource type="Script" path="res://scripts/ui/CircularTimer.gd" id="2_timer"]
+
+[node name="QuestionScreen" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_q")
+
+[node name="NameplatesOverlay" type="Control" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Margin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_bottom = 12
+
+[node name="RootVBox" type="VBoxContainer" parent="Margin"]
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="TopBar" type="HBoxContainer" parent="Margin/RootVBox"]
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="ScorePanel" type="PanelContainer" parent="Margin/RootVBox/TopBar"]
+layout_mode = 2
+size_flags_vertical = 4
+
+[node name="HBox" type="HBoxContainer" parent="Margin/RootVBox/TopBar/ScorePanel"]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="ScoreLabel" type="Label" parent="Margin/RootVBox/TopBar/ScorePanel/HBox"]
+layout_mode = 2
+text = "Pontos: 0 • Seq: 0x"
+theme_override_font_sizes/font_size = 16
+
+[node name="StreakLabel" type="Label" parent="Margin/RootVBox/TopBar/ScorePanel/HBox"]
+visible = false
+layout_mode = 2
+text = "Seq: 0x"
+theme_override_font_sizes/font_size = 15
+
+[node name="LivesLabel" type="Label" parent="Margin/RootVBox/TopBar/ScorePanel/HBox"]
+visible = false
+layout_mode = 2
+text = "Vidas: 3 ♥"
+theme_override_font_sizes/font_size = 15
+
+[node name="ReactBox" type="HBoxContainer" parent="Margin/RootVBox/TopBar"]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 4
+
+[node name="BtnReactCelebrate" type="Button" parent="Margin/RootVBox/TopBar/ReactBox"]
+custom_minimum_size = Vector2(42, 46)
+layout_mode = 2
+text = "👏"
+
+[node name="BtnReactSurprise" type="Button" parent="Margin/RootVBox/TopBar/ReactBox"]
+custom_minimum_size = Vector2(42, 46)
+layout_mode = 2
+text = "😱"
+
+[node name="BtnReactConfused" type="Button" parent="Margin/RootVBox/TopBar/ReactBox"]
+custom_minimum_size = Vector2(42, 46)
+layout_mode = 2
+text = "🤔"
+
+[node name="SpacerL" type="Control" parent="Margin/RootVBox/TopBar"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TimerBox" type="CenterContainer" parent="Margin/RootVBox/TopBar"]
+layout_mode = 2
+
+[node name="CircularTimer" type="Control" parent="Margin/RootVBox/TopBar/TimerBox"]
+custom_minimum_size = Vector2(64, 64)
+layout_mode = 2
+script = ExtResource("2_timer")
+
+[node name="TimeLabel" type="Label" parent="Margin/RootVBox/TopBar/TimerBox/CircularTimer"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "15"
+horizontal_alignment = 1
+vertical_alignment = 1
+theme_override_font_sizes/font_size = 24
+
+[node name="SpacerR" type="Control" parent="Margin/RootVBox/TopBar"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="LifelinesBox" type="HBoxContainer" parent="Margin/RootVBox/TopBar"]
+layout_mode = 2
+size_flags_vertical = 4
+theme_override_constants/separation = 6
+
+[node name="Btn5050" type="Button" parent="Margin/RootVBox/TopBar/LifelinesBox"]
+custom_minimum_size = Vector2(104, 46)
+layout_mode = 2
+text = "50:50 (1)"
+
+[node name="BtnAudience" type="Button" parent="Margin/RootVBox/TopBar/LifelinesBox"]
+custom_minimum_size = Vector2(114, 46)
+layout_mode = 2
+text = "Público (1)"
+
+[node name="BtnSkip" type="Button" parent="Margin/RootVBox/TopBar/LifelinesBox"]
+custom_minimum_size = Vector2(102, 46)
+layout_mode = 2
+text = "Pular (1)"
+
+[node name="PauseButton" type="Button" parent="Margin/RootVBox/TopBar"]
+custom_minimum_size = Vector2(46, 46)
+layout_mode = 2
+size_flags_vertical = 4
+text = "❚❚"
+
+[node name="QuestionPanel" type="PanelContainer" parent="Margin/RootVBox"]
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="VBox" type="VBoxContainer" parent="Margin/RootVBox/QuestionPanel"]
+custom_minimum_size = Vector2(640, 0)
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="MetaRow" type="HBoxContainer" parent="Margin/RootVBox/QuestionPanel/VBox"]
+layout_mode = 2
+
+[node name="CategoryLabel" type="Label" parent="Margin/RootVBox/QuestionPanel/VBox/MetaRow"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "★ ANIMAIS"
+theme_override_font_sizes/font_size = 13
+
+[node name="ProgressLabel" type="Label" parent="Margin/RootVBox/QuestionPanel/VBox/MetaRow"]
+layout_mode = 2
+text = "Pergunta 1/10"
+theme_override_font_sizes/font_size = 13
+
+[node name="RoundProgressBar" type="ProgressBar" parent="Margin/RootVBox/QuestionPanel/VBox"]
+custom_minimum_size = Vector2(0, 8)
+layout_mode = 2
+max_value = 100.0
+value = 10.0
+show_percentage = false
+
+[node name="QuestionLabel" type="Label" parent="Margin/RootVBox/QuestionPanel/VBox"]
+custom_minimum_size = Vector2(320, 0)
+layout_mode = 2
+text = "Qual é o animal que mia?"
+horizontal_alignment = 1
+autowrap_mode = 3
+theme_override_font_sizes/font_size = 22
+
+[node name="FeedbackLabel" type="Label" parent="Margin/RootVBox/QuestionPanel/VBox"]
+visible = false
+custom_minimum_size = Vector2(320, 0)
+layout_mode = 2
+text = ""
+horizontal_alignment = 1
+autowrap_mode = 3
+theme_override_font_sizes/font_size = 13
+
+[node name="PlayersStrip" type="HBoxContainer" parent="Margin/RootVBox"]
+visible = false
+layout_mode = 2
+alignment = 1
+theme_override_constants/separation = 8
+
+[node name="AudiencePanel" type="PanelContainer" parent="Margin/RootVBox"]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 4
+
+[node name="AudienceVBox" type="VBoxContainer" parent="Margin/RootVBox/AudiencePanel"]
+custom_minimum_size = Vector2(540, 0)
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="AudienceLabel" type="Label" parent="Margin/RootVBox/AudiencePanel/AudienceVBox"]
+layout_mode = 2
+text = "📊 VOTAÇÃO DA PLATEIA"
+horizontal_alignment = 1
+theme_override_font_sizes/font_size = 14
+
+[node name="AudienceBars" type="HBoxContainer" parent="Margin/RootVBox/AudiencePanel/AudienceVBox"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="SpacerMid" type="Control" parent="Margin/RootVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+
+[node name="OptionsPad" type="MarginContainer" parent="Margin/RootVBox"]
+layout_mode = 2
+theme_override_constants/margin_left = 68
+theme_override_constants/margin_right = 68
+
+[node name="OptionsGrid" type="GridContainer" parent="Margin/RootVBox/OptionsPad"]
+layout_mode = 2
+columns = 2
+theme_override_constants/h_separation = 16
+theme_override_constants/v_separation = 10
+
+[node name="OptA" type="Button" parent="Margin/RootVBox/OptionsPad/OptionsGrid"]
+custom_minimum_size = Vector2(300, 60)
+layout_mode = 2
+size_flags_horizontal = 3
+text = ""
+
+[node name="OptB" type="Button" parent="Margin/RootVBox/OptionsPad/OptionsGrid"]
+custom_minimum_size = Vector2(300, 60)
+layout_mode = 2
+size_flags_horizontal = 3
+text = ""
+
+[node name="OptC" type="Button" parent="Margin/RootVBox/OptionsPad/OptionsGrid"]
+custom_minimum_size = Vector2(300, 60)
+layout_mode = 2
+size_flags_horizontal = 3
+text = ""
+
+[node name="OptD" type="Button" parent="Margin/RootVBox/OptionsPad/OptionsGrid"]
+custom_minimum_size = Vector2(300, 60)
+layout_mode = 2
+size_flags_horizontal = 3
+text = ""

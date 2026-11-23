@@ -493,7 +493,7 @@ func _finish_training_question() -> void:
 	GameState.last_reveal = reveal_data
 	_on_reveal_received(reveal_data)
 
-	await _wait_min_and_speech(4.2, 3.8)
+	await _wait_min_and_speech(3.2, 13.0)
 	if not is_inside_tree():
 		return
 
@@ -506,7 +506,7 @@ func _finish_training_question() -> void:
 	GameState.last_scoreboard = sb_data
 	_on_scoreboard_received(sb_data)
 
-	await _wait_min_and_speech(2.6, 2.5)
+	await _wait_min_and_speech(2.2, 5.5)
 	if not is_inside_tree():
 		return
 	_train_idx += 1

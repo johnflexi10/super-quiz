@@ -4,6 +4,7 @@ signal host_spoke(speaker: String, text: String, anim: String, duration: float)
 signal host_speech_cleared()
 
 const HOST_DISPLAY_NAME := "Léo • Apresentador"
+const HOST_TTS_RATE := 1.12
 
 const BGM_PATHS := {
 	"menu": "res://assets/audio/bgm/bgm_menu.wav",
@@ -34,6 +35,14 @@ var _bgm_delay_token: int = 0
 var _sfx_cache: Dictionary = {}
 var _tts_voice_id: String = ""
 var _tts_checked: bool = false
+var _tts_utterance_seq: int = 0
+var _tts_active_id: int = 0
+var _tts_callbacks_registered: bool = false
+var _tts_started_callback_seen: bool = false
+var _tts_utterance_finished: bool = true
+var _tts_est_end_ms: int = 0
+var _tts_hard_end_ms: int = 0
+var _tts_grace_until_ms: int = 0
 
 func _ready() -> void:
 	_bgm_player = AudioStreamPlayer.new()
@@ -43,6 +52,7 @@ func _ready() -> void:
 		add_child(p)
 		_sfx_players.append(p)
 	_preload_sfx()
+	_ensure_tts_callbacks()
 	SettingsManager.audio_changed.connect(_apply_volumes)
 	_apply_volumes()
 
@@ -127,6 +137,40 @@ func play_sfx(sfx_key: String) -> void:
 	_apply_volumes()
 	_sfx_players[0].play()
 
+func _ensure_tts_callbacks() -> void:
+	if _tts_callbacks_registered or DisplayServer.get_name() == "headless":
+		return
+	_tts_callbacks_registered = true
+	DisplayServer.tts_set_utterance_callback(DisplayServer.TTS_UTTERANCE_STARTED, _on_tts_started)
+	DisplayServer.tts_set_utterance_callback(DisplayServer.TTS_UTTERANCE_ENDED, _on_tts_ended)
+	DisplayServer.tts_set_utterance_callback(DisplayServer.TTS_UTTERANCE_CANCELED, _on_tts_canceled)
+
+func _on_tts_started(utterance_id: int) -> void:
+	if utterance_id == _tts_active_id:
+		_tts_started_callback_seen = true
+		_tts_utterance_finished = false
+
+func _on_tts_ended(utterance_id: int) -> void:
+	if utterance_id == _tts_active_id:
+		_tts_active_id = 0
+		_tts_utterance_finished = true
+		_tts_grace_until_ms = Time.get_ticks_msec() + 550
+
+func _on_tts_canceled(utterance_id: int) -> void:
+	if utterance_id == _tts_active_id:
+		_tts_active_id = 0
+		_tts_utterance_finished = true
+		_tts_grace_until_ms = 0
+
+func estimate_tts_duration_sec(text: String, rate: float = HOST_TTS_RATE) -> float:
+	var punct_count := 0
+	for i in range(text.length()):
+		var ch := text[i]
+		if ch in ["!", ".", "?", ",", ";", ":", "—"]:
+			punct_count += 1
+	var speed_scale := 1.12 / maxf(rate, 0.5)
+	return (0.75 + float(text.length()) * 0.085 + float(punct_count) * 0.26) * speed_scale
+
 func speak_host(bubble_text: String, tts_text: String = "", anim: String = "Celebrate", duration: float = 4.2, interrupt: bool = true) -> void:
 	var clean_bubble := bubble_text.strip_edges()
 	var clean_tts := (tts_text if not tts_text.strip_edges().is_empty() else clean_bubble).strip_edges()
@@ -140,15 +184,34 @@ func speak_host(bubble_text: String, tts_text: String = "", anim: String = "Cele
 	if DisplayServer.get_name() == "headless":
 		return
 
+	_ensure_tts_callbacks()
 	var vid := _resolve_tts_voice()
 	if vid.is_empty():
 		return
+
+	_tts_utterance_seq += 1
+	var uid := _tts_utterance_seq
+	var est_sec := estimate_tts_duration_sec(clean_tts, HOST_TTS_RATE)
+	var now := Time.get_ticks_msec()
+	_tts_active_id = uid
+	_tts_started_callback_seen = false
+	_tts_utterance_finished = false
+	_tts_grace_until_ms = 0
+	_tts_est_end_ms = now + int(est_sec * 1000.0)
+	_tts_hard_end_ms = now + int((est_sec + 4.5) * 1000.0)
+
 	if interrupt:
 		DisplayServer.tts_stop()
 	var vol := int(clampf(SettingsManager.sfx_volume * 100.0, 25.0, 100.0))
-	DisplayServer.tts_speak(clean_tts, vid, vol, 1.05, 1.12, 0, interrupt)
+	DisplayServer.tts_speak(clean_tts, vid, vol, 1.05, HOST_TTS_RATE, uid, interrupt)
 
 func stop_host_speech() -> void:
+	_tts_active_id = 0
+	_tts_started_callback_seen = false
+	_tts_utterance_finished = true
+	_tts_est_end_ms = 0
+	_tts_hard_end_ms = 0
+	_tts_grace_until_ms = 0
 	if DisplayServer.get_name() != "headless":
 		DisplayServer.tts_stop()
 	emit_signal("host_speech_cleared")
@@ -158,7 +221,20 @@ func is_host_speaking() -> bool:
 		return false
 	if DisplayServer.get_name() == "headless":
 		return false
-	return DisplayServer.tts_is_speaking()
+	var now := Time.get_ticks_msec()
+	if _tts_utterance_finished:
+		return (now < _tts_grace_until_ms) or DisplayServer.tts_is_speaking()
+	if now >= _tts_hard_end_ms:
+		_tts_active_id = 0
+		_tts_utterance_finished = true
+		return false
+	if now < _tts_est_end_ms:
+		return true
+	if DisplayServer.tts_is_speaking():
+		return true
+	if _tts_active_id != 0 and _tts_started_callback_seen:
+		return true
+	return false
 
 func _resolve_tts_voice() -> String:
 	if _tts_checked:

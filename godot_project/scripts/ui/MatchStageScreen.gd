@@ -414,6 +414,13 @@ func _apply_training_lifeline(ltype: String) -> void:
 			_q_view.update_players_bar(GameState.lobby_players)
 		_check_training_all_answered()
 
+func _wait_min_and_speech(min_sec: float, max_extra_sec: float) -> void:
+	await get_tree().create_timer(min_sec).timeout
+	var elapsed := 0.0
+	while is_inside_tree() and AudioManager.is_host_speaking() and elapsed < max_extra_sec:
+		await get_tree().create_timer(0.15).timeout
+		elapsed += 0.15
+
 func _finish_training_question() -> void:
 	_train_active = false
 	var q: Dictionary = _train_questions[_train_idx]
@@ -486,7 +493,7 @@ func _finish_training_question() -> void:
 	GameState.last_reveal = reveal_data
 	_on_reveal_received(reveal_data)
 
-	await get_tree().create_timer(2.9).timeout
+	await _wait_min_and_speech(4.2, 3.8)
 	if not is_inside_tree():
 		return
 
@@ -499,7 +506,7 @@ func _finish_training_question() -> void:
 	GameState.last_scoreboard = sb_data
 	_on_scoreboard_received(sb_data)
 
-	await get_tree().create_timer(1.8).timeout
+	await _wait_min_and_speech(2.6, 2.5)
 	if not is_inside_tree():
 		return
 	_train_idx += 1

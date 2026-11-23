@@ -168,10 +168,10 @@ func show_reveal(data: Dictionary) -> void:
 		if my_correct:
 			stage.trigger_confetti(true)
 
-	var rev_pick := HostLines.reveal_line(my_correct, my_skipped, c_text, my_streak, my_lives, GameState.current_mode)
+	var rev_pick := HostLines.reveal_line(my_correct, my_skipped, c_text, my_streak, my_lives, GameState.current_mode, explanation_lbl.text)
 	var host_line := String(rev_pick[0])
 	var host_anim := String(rev_pick[1])
-	AudioManager.speak_host(host_line, host_line, host_anim, 3.6)
+	AudioManager.speak_host(host_line, host_line, host_anim, 5.2, true)
 
 func _layout_nameplates() -> void:
 	if nameplates_overlay == null or not is_inside_tree():

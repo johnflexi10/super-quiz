@@ -39,7 +39,7 @@ func _style_host_bubble() -> void:
 	host_speech_lbl.add_theme_color_override("font_color", Color(0.96, 0.98, 1.0, 1.0))
 
 func _on_screen_changed(screen_id: String) -> void:
-	if screen_id in ["splash", "character_select", "shop", "settings", "profile", "history", "ranking", "round_scoreboard"]:
+	if screen_id in ["splash", "character_select", "shop", "settings", "profile", "history", "ranking"]:
 		AudioManager.stop_host_speech()
 	else:
 		_position_host_bubble(screen_id)

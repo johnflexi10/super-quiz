@@ -65,5 +65,5 @@ func show_scoreboard(data: Dictionary) -> void:
 	UIThemeHelper.animate_pop_in(panel, 0.0, 0.22)
 	UIThemeHelper.animate_stagger_children(rows_box, 0.06, 0.05)
 	var sb_line := HostLines.scoreboard_line(standings, q_num, q_total)
-	if not sb_line.is_empty():
-		AudioManager.speak_host(sb_line, sb_line, "Present", 3.6)
+	if not sb_line.is_empty() and not AudioManager.is_host_speaking():
+		AudioManager.speak_host(sb_line, sb_line, "Present", 3.0, false)

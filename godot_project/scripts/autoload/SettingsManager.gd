@@ -13,9 +13,9 @@ var muted: bool = false
 var host_voice_enabled: bool = true
 var graphics_quality: int = GraphicsQuality.HIGH
 var target_fps: int = 60
-var server_host: String = "127.0.0.1"
-var server_port: int = 7350
-var server_use_ssl: bool = false
+var server_host: String = "super-quiz-58gk.onrender.com"
+var server_port: int = 443
+var server_use_ssl: bool = true
 var server_key: String = "superquiz_client_key"
 
 func _ready() -> void:
@@ -38,6 +38,11 @@ func load_settings() -> void:
 	server_host = String(cfg.get_value("network", "server_host", server_host))
 	server_port = int(cfg.get_value("network", "server_port", server_port))
 	server_use_ssl = bool(cfg.get_value("network", "server_use_ssl", server_use_ssl))
+	# Auto-migrate old local dev defaults to the live cloud server
+	if server_host == "127.0.0.1" or server_host == "localhost" or server_host.is_empty():
+		server_host = "super-quiz-58gk.onrender.com"
+		server_port = 443
+		server_use_ssl = true
 
 func save_settings() -> void:
 	var cfg := ConfigFile.new()
@@ -72,8 +77,12 @@ func apply_settings() -> void:
 
 func get_http_base_url() -> String:
 	var scheme := "https" if server_use_ssl else "http"
+	if (server_use_ssl and server_port == 443) or (not server_use_ssl and server_port == 80):
+		return "%s://%s" % [scheme, server_host]
 	return "%s://%s:%d" % [scheme, server_host, server_port]
 
 func get_ws_base_url() -> String:
 	var scheme := "wss" if server_use_ssl else "ws"
+	if (server_use_ssl and server_port == 443) or (not server_use_ssl and server_port == 80):
+		return "%s://%s" % [scheme, server_host]
 	return "%s://%s:%d" % [scheme, server_host, server_port]

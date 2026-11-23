@@ -560,7 +560,7 @@ function startNextQuestion(dispatcher, state, tick) {
 
 function finalizeQuestion(dispatcher, state, tick) {
     state.phase = "reveal";
-    state.phaseEndTick = tick + 30; // 3.0s reveal
+    state.phaseEndTick = tick + 56; // 5.6s reveal
     var q = state.questions[state.currentQuestionIdx];
     var correctIdx = q.correct_index;
     var results = [];
@@ -1137,7 +1137,7 @@ var matchLoop = function (ctx, logger, nk, dispatcher, tick, state, messages) {
         }
     } else if (state.phase === "reveal" && tick >= state.phaseEndTick) {
         state.phase = "scoreboard";
-        state.phaseEndTick = tick + 22; // 2.2s scoreboard
+        state.phaseEndTick = tick + 32; // 3.2s scoreboard
         dispatcher.broadcastMessage(OP_ROUND_SCOREBOARD, JSON.stringify({
             question_index: state.currentQuestionIdx,
             total_questions: state.mode === "survival" ? 0 : state.questions.length,

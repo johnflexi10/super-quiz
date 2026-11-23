@@ -146,12 +146,19 @@ func speak_host(bubble_text: String, tts_text: String = "", anim: String = "Cele
 	if interrupt:
 		DisplayServer.tts_stop()
 	var vol := int(clampf(SettingsManager.sfx_volume * 100.0, 25.0, 100.0))
-	DisplayServer.tts_speak(clean_tts, vid, vol, 1.05, 1.08, 0, interrupt)
+	DisplayServer.tts_speak(clean_tts, vid, vol, 1.05, 1.12, 0, interrupt)
 
 func stop_host_speech() -> void:
 	if DisplayServer.get_name() != "headless":
 		DisplayServer.tts_stop()
 	emit_signal("host_speech_cleared")
+
+func is_host_speaking() -> bool:
+	if SettingsManager.muted or not SettingsManager.host_voice_enabled:
+		return false
+	if DisplayServer.get_name() == "headless":
+		return false
+	return DisplayServer.tts_is_speaking()
 
 func _resolve_tts_voice() -> String:
 	if _tts_checked:

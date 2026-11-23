@@ -161,62 +161,63 @@ static func lifeline_skip() -> Array:
 	]
 	return _pick("lskip", pool) as Array
 
-static func reveal_line(correct: bool, skipped: bool, c_text: String, streak: int, lives: int, mode: String) -> Array:
+static func reveal_line(correct: bool, skipped: bool, c_text: String, streak: int, lives: int, mode: String, explanation: String = "") -> Array:
 	# [texto, animação]
+	var detail := explanation.strip_edges() if not explanation.strip_edges().is_empty() else c_text.strip_edges()
 	if correct:
 		if streak >= 3:
 			var hot_pool := [
-				["PEGANDO FOGO! %dx seguidas! Era %s — alguém chama os bombeiros pro palco!" % [streak, c_text], "Excited"],
-				["IMPARÁVEL! %d acertos seguidos! Tá lendo a mente do apresentador?! Era %s!" % [streak, c_text], "Celebrate"],
-				["SEQUÊNCIA ABSURDA de %dx! Acertou %s com classe total!" % [streak, c_text], "Excited"],
-				["NINGUÉM SEGURA! %dx seguidas! %s na conta e a plateia vai à loucura!" % [streak, c_text], "Celebrate"],
+				["FOGO NO PALCO! %dx seguidas! %s" % [streak, detail], "Excited"],
+				["IMPARÁVEL! %d em sequência! %s" % [streak, detail], "Celebrate"],
+				["SEQUÊNCIA DE %dx! %s" % [streak, detail], "Excited"],
+				["NINGUÉM SEGURA! %dx seguidas! %s" % [streak, detail], "Celebrate"],
 			]
 			return _pick("rev_hot", hot_pool) as Array
 		var win_pool := [
-			["NA MOSCA! %s! Mandou muito bem!" % c_text, "Celebrate"],
-			["Show de bola! Era %s — nem piscou pra pegadinha!" % c_text, "Present"],
-			["GÊNIO DO PALCO! Acertou %s em cheio!" % c_text, "Excited"],
-			["Boa demais! %s! Assim você deixa os rivais suando frio!" % c_text, "Celebrate"],
-			["Acertou bonito! A resposta certa é %s!" % c_text, "Present"],
-			["CRAVOU! %s! Esse reflexo tá afiado demais!" % c_text, "Excited"],
-			["Mandou bem! %s — zero chance pras pegadinhas hoje!" % c_text, "Present"],
+			["NA MOSCA! %s" % detail, "Celebrate"],
+			["Show de bola! %s" % detail, "Present"],
+			["ACERTOU EM CHEIO! %s" % detail, "Excited"],
+			["Boa demais! %s" % detail, "Celebrate"],
+			["Acertou bonito! %s" % detail, "Present"],
+			["CRAVOU! %s" % detail, "Excited"],
+			["Mandou muito bem! %s" % detail, "Present"],
 		]
 		return _pick("rev_win", win_pool) as Array
 
 	if skipped:
 		var skip_pool := [
-			["Pulou de fininho! A resposta certa era %s — teria acertado, vai!" % c_text, "Surprise"],
-			["Fugiu da raia! Era %s — guardou a sorte pra próxima!" % c_text, "Confused"],
-			["Saiu pela tangente! A certa era %s!" % c_text, "Present"],
-			["Deu aquele migué estratégico! A resposta era %s." % c_text, "Surprise"],
+			["Pulou essa! %s" % detail, "Surprise"],
+			["Fugiu da raia! %s" % detail, "Confused"],
+			["Passou a vez! %s" % detail, "Present"],
+			["Migué estratégico! %s" % detail, "Surprise"],
 		]
 		return _pick("rev_skip", skip_pool) as Array
 
 	if mode == "survival" and lives <= 0:
 		var elim_pool := [
-			["FIM DA LINHA na Sobrevivência! A certa era %s — caiu lutando!" % c_text, "Defeat"],
-			["ZEROU AS VIDAS! Era %s — a arena não perdoou dessa vez!" % c_text, "Sad"],
-			["ELIMINADO com drama! A resposta era %s — volta mais forte na próxima!" % c_text, "Sad"],
+			["FIM DA LINHA! %s" % detail, "Defeat"],
+			["ZEROU AS VIDAS! %s" % detail, "Sad"],
+			["ELIMINADO! %s" % detail, "Sad"],
 		]
 		return _pick("rev_elim", elim_pool) as Array
 
 	if mode == "survival" and lives == 1:
 		var danger_pool := [
-			["CUIDADO! Só sobrou UMA vida! A certa era %s — agora é tensão máxima!" % c_text, "Surprise"],
-			["POR UM FIO! Última vida na Sobrevivência! A resposta era %s!" % c_text, "Surprise"],
-			["PERIGO TOTAL! Só resta 1 coração — era %s, não pode mais piscar!" % c_text, "Confused"],
+			["ÚLTIMA VIDA! %s" % detail, "Surprise"],
+			["POR UM FIO! %s" % detail, "Surprise"],
+			["PERIGO TOTAL! %s" % detail, "Confused"],
 		]
 		return _pick("rev_danger", danger_pool) as Array
 
 	var miss_pool := [
-		["Caiu direitinho na pegadinha! A certa era %s!" % c_text, "Surprise"],
-		["Ih, deu tela azul no cérebro! A resposta era %s!" % c_text, "Confused"],
-		["Enrolou bonito nessa, hein?! Era %s!" % c_text, "Sad"],
-		["AI, DOEU ATÉ EM MIM! A resposta correta era %s!" % c_text, "Surprise"],
-		["Essa tinha cara de fácil e passou a rasteira! Era %s!" % c_text, "Confused"],
-		["Quase lá... só que não! A certa era %s!" % c_text, "Present"],
-		["A plateia fez 'ahhh'! A resposta certa era %s — bora virar na próxima!" % c_text, "Sad"],
-		["O dedo escorregou ou a pegadinha venceu?! Era %s!" % c_text, "Confused"],
+		["Caiu na pegadinha! %s" % detail, "Surprise"],
+		["Deu tela azul! %s" % detail, "Confused"],
+		["Essa escorregou! %s" % detail, "Sad"],
+		["Quase, mas não foi! %s" % detail, "Surprise"],
+		["Passou a rasteira! %s" % detail, "Confused"],
+		["Errou por pouco! %s" % detail, "Present"],
+		["Na trave! %s" % detail, "Sad"],
+		["Pegadinha venceu! %s" % detail, "Confused"],
 	]
 	return _pick("rev_miss", miss_pool) as Array
 
@@ -231,30 +232,30 @@ static func scoreboard_line(standings: Array, q_done: int, total_q: int) -> Stri
 
 	if total_q > 0 and q_done >= total_q - 1:
 		var pre_final := [
-			"Segura o coração! %s lidera, mas a próxima rodada decide tudo!" % leader_name,
-			"Clima de final de campeonato! %s tá na ponta, mas ninguém tá salvo!" % leader_name,
+			"Última chance! %s lidera a disputa!" % leader_name,
+			"Clima de final! %s está na ponta!" % leader_name,
 		]
 		return String(_pick("sb_final", pre_final))
 
 	if standings.size() >= 2 and gap <= 25 and leader_pts > 0:
 		var tight := [
-			"DISPUTA COLADA! Só %d pontos separando a liderança! Qualquer erro vira o jogo!" % gap,
-			"Pescoço com pescoço no placar! %s tá na frente por um triz!" % leader_name,
-			"Ninguém larga o osso! Placar apertadíssimo — emoção pura no palco!",
+			"Disputa colada! Só %d pontos de vantagem!" % gap,
+			"Pescoço com pescoço! %s lidera por pouco!" % leader_name,
+			"Placar apertadíssimo no palco!",
 		]
 		return String(_pick("sb_tight", tight))
 
 	if gap >= 120 and leader_pts > 0:
 		var runaway := [
-			"%s disparou na liderança com %d pontos! Alguém vai reagir ou vão deixar?!" % [leader_name, leader_pts],
-			"Olha o %s passeando no placar! Bora acordar, galera!" % leader_name,
+			"%s disparou na frente com %d pontos!" % [leader_name, leader_pts],
+			"%s abriu boa vantagem no placar!" % leader_name,
 		]
 		return String(_pick("sb_run", runaway))
 
 	var mid := [
-		"Placar atualizado! %s tá comandando o show com %d pontos!" % [leader_name, leader_pts],
-		"Dá uma olhada nessa tabela! Ainda tem muita lenha pra queimar!",
-		"Jogo aberto! Quem tá atrás ainda pode dar aquela virada histórica!",
+		"%s lidera o placar com %d pontos!" % [leader_name, leader_pts],
+		"Placar atualizado! Jogo ainda aberto!",
+		"Muita coisa pode mudar na próxima!",
 	]
 	return String(_pick("sb_mid", mid))
 

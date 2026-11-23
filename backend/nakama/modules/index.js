@@ -174,7 +174,101 @@ function modeSettings(mode) {
     return { mode: "classic", minPlayers: 4, maxPlayers: 8, questionCount: 10, timeLimitSec: 15 };
 }
 
-function pickMatchQuestions(nk, count, mode, category) {
+function shuffleJsArray(arr) {
+    for (var i = arr.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1));
+        var tmp = arr[i];
+        arr[i] = arr[j];
+        arr[j] = tmp;
+    }
+    return arr;
+}
+
+function cloneQuestionWithShuffledOptions(q) {
+    var copy = {};
+    for (var key in q) {
+        if (Object.prototype.hasOwnProperty.call(q, key)) {
+            copy[key] = q[key];
+        }
+    }
+    if (Object.prototype.toString.call(q.options) === "[object Array]" && q.options.length === 4) {
+        var cIdx = typeof q.correct_index === "number" ? q.correct_index : 0;
+        if (cIdx < 0 || cIdx > 3) cIdx = 0;
+        var correctText = q.options[cIdx];
+        var optsCopy = q.options.slice();
+        shuffleJsArray(optsCopy);
+        copy.options = optsCopy;
+        var newIdx = optsCopy.indexOf(correctText);
+        copy.correct_index = newIdx >= 0 ? newIdx : 0;
+    }
+    return copy;
+}
+
+function readRecentQuestionIds(nk, userId) {
+    if (!userId) return [];
+    try {
+        var objs = nk.storageRead([{ collection: "question_history", key: "recent_ids", userId: userId }]);
+        if (objs && objs.length > 0 && objs[0].value && Object.prototype.toString.call(objs[0].value.ids) === "[object Array]") {
+            return objs[0].value.ids.slice();
+        }
+    } catch (e) {}
+    return [];
+}
+
+function saveRecentQuestionIds(nk, userId, ids) {
+    if (!userId) return;
+    try {
+        var trimmed = ids.length > 560 ? ids.slice(ids.length - 560) : ids;
+        nk.storageWrite([{
+            collection: "question_history",
+            key: "recent_ids",
+            userId: userId,
+            value: { ids: trimmed },
+            permissionRead: 0,
+            permissionWrite: 0
+        }]);
+    } catch (e) {}
+}
+
+function pickSurvivalJsBucket(bucket, target1, target2, target3, maxTotal, pickedMap) {
+    var lv1 = [];
+    var lv2 = [];
+    var lv3 = [];
+    for (var i = 0; i < bucket.length; i++) {
+        var q = bucket[i];
+        if (pickedMap[q.id]) continue;
+        var lvl = q.confusion_level || 1;
+        if (lvl >= 3) lv3.push(q);
+        else if (lvl === 2) lv2.push(q);
+        else lv1.push(q);
+    }
+    shuffleJsArray(lv1);
+    shuffleJsArray(lv2);
+    shuffleJsArray(lv3);
+
+    var out = [];
+    var take1 = Math.min(target1, Math.min(lv1.length, maxTotal - out.length));
+    for (var i1 = 0; i1 < take1; i1++) { out.push(lv1[i1]); pickedMap[lv1[i1].id] = true; }
+    var take2 = Math.min(target2, Math.min(lv2.length, maxTotal - out.length));
+    for (var i2 = 0; i2 < take2; i2++) { out.push(lv2[i2]); pickedMap[lv2[i2].id] = true; }
+    var take3 = Math.min(target3, Math.min(lv3.length, maxTotal - out.length));
+    for (var i3 = 0; i3 < take3; i3++) { out.push(lv3[i3]); pickedMap[lv3[i3].id] = true; }
+
+    if (out.length < maxTotal) {
+        var leftovers = lv1.slice(take1).concat(lv2.slice(take2), lv3.slice(take3));
+        shuffleJsArray(leftovers);
+        for (var j = 0; j < leftovers.length && out.length < maxTotal; j++) {
+            var lq = leftovers[j];
+            if (!pickedMap[lq.id]) {
+                out.push(lq);
+                pickedMap[lq.id] = true;
+            }
+        }
+    }
+    return out;
+}
+
+function pickMatchQuestions(nk, count, mode, category, hostUserId) {
     var allPool = getQuestions(nk);
     var pool = allPool;
     if (category && category !== "Todas") {
@@ -183,25 +277,94 @@ function pickMatchQuestions(nk, count, mode, category) {
             pool = filtered;
         }
     }
-    pool = pool.slice();
-    for (var i = pool.length - 1; i > 0; i--) {
-        var j = Math.floor(Math.random() * (i + 1));
-        var tmp = pool[i];
-        pool[i] = pool[j];
-        pool[j] = tmp;
+
+    var recentIds = readRecentQuestionIds(nk, hostUserId);
+    var seenMap = {};
+    for (var r = 0; r < recentIds.length; r++) {
+        seenMap[recentIds[r]] = true;
     }
+
+    var unseen = [];
+    var seen = [];
+    for (var p = 0; p < pool.length; p++) {
+        var item = pool[p];
+        if (seenMap[item.id]) seen.push(item);
+        else unseen.push(item);
+    }
+
+    var picked = [];
+    var pickedMap = {};
+
     if (mode === "survival") {
-        pool.sort(function (a, b) {
+        var n1 = Math.round(count * 0.50);
+        var n3 = count >= 3 ? Math.max(1, Math.round(count * 0.15)) : 0;
+        var n2 = Math.max(0, count - n1 - n3);
+
+        picked = picked.concat(pickSurvivalJsBucket(unseen, n1, n2, n3, count, pickedMap));
+        if (picked.length < count) {
+            for (var rp = 0; rp < pool.length; rp++) {
+                delete seenMap[pool[rp].id];
+            }
+            var got1 = 0, got2 = 0, got3 = 0;
+            for (var gp = 0; gp < picked.length; gp++) {
+                var gl = picked[gp].confusion_level || 1;
+                if (gl >= 3) got3++;
+                else if (gl === 2) got2++;
+                else got1++;
+            }
+            picked = picked.concat(pickSurvivalJsBucket(
+                seen,
+                Math.max(0, n1 - got1),
+                Math.max(0, n2 - got2),
+                Math.max(0, n3 - got3),
+                count - picked.length,
+                pickedMap
+            ));
+        }
+        picked.sort(function (a, b) {
             return (a.confusion_level || 1) - (b.confusion_level || 1);
         });
-        var selected = [];
-        var step = Math.max(1, Math.floor(pool.length / Math.max(count, 1)));
-        for (var k = 0; k < count && k * step < pool.length; k++) {
-            selected.push(pool[k * step]);
+    } else {
+        shuffleJsArray(unseen);
+        var takeU = Math.min(count, unseen.length);
+        for (var u = 0; u < takeU; u++) {
+            picked.push(unseen[u]);
+            pickedMap[unseen[u].id] = true;
         }
-        return selected;
+        if (picked.length < count) {
+            for (var rp2 = 0; rp2 < pool.length; rp2++) {
+                delete seenMap[pool[rp2].id];
+            }
+            shuffleJsArray(seen);
+            for (var s = 0; s < seen.length && picked.length < count; s++) {
+                if (!pickedMap[seen[s].id]) {
+                    picked.push(seen[s]);
+                    pickedMap[seen[s].id] = true;
+                }
+            }
+        }
     }
-    return pool.slice(0, Math.min(count, pool.length));
+
+    var nextRecent = [];
+    var nextSet = {};
+    for (var k = 0; k < recentIds.length; k++) {
+        var rid = recentIds[k];
+        if (seenMap[rid] && !nextSet[rid]) {
+            nextRecent.push(rid);
+            nextSet[rid] = true;
+        }
+    }
+    var result = [];
+    for (var m = 0; m < picked.length; m++) {
+        var pq = picked[m];
+        if (!nextSet[pq.id]) {
+            nextRecent.push(pq.id);
+            nextSet[pq.id] = true;
+        }
+        result.push(cloneQuestionWithShuffledOptions(pq));
+    }
+    saveRecentQuestionIds(nk, hostUserId, nextRecent);
+    return result;
 }
 
 // ---------------- RPCs ----------------
@@ -992,7 +1155,7 @@ var matchLoop = function (ctx, logger, nk, dispatcher, tick, state, messages) {
                 }), [m.sender]);
                 continue;
             }
-            state.questions = pickMatchQuestions(nk, state.questionCount, state.mode, state.category);
+            state.questions = pickMatchQuestions(nk, state.questionCount, state.mode, state.category, state.hostId);
             state.currentQuestionIdx = 0;
             state.phase = "starting";
             updateRoomDirectory(nk, state);

@@ -2,7 +2,9 @@
 import json
 import os
 import random
+import re
 import sys
+import unicodedata
 
 TOOLS_DIR = os.path.dirname(os.path.abspath(__file__))
 if TOOLS_DIR not in sys.path:
@@ -10,6 +12,8 @@ if TOOLS_DIR not in sys.path:
 
 from q_part1 import QUESTIONS_PART1
 from q_part2 import QUESTIONS_PART2
+from q_part3 import QUESTIONS_PART3
+from q_part4 import QUESTIONS_PART4
 
 VALID_CATEGORIES = {
     "Conhecimentos básicos",
@@ -24,25 +28,34 @@ VALID_CATEGORIES = {
     "Perguntas absurdas",
 }
 
+def _norm_prompt(text: str) -> str:
+    nfkd = unicodedata.normalize("NFKD", text)
+    ascii_ish = "".join(ch for ch in nfkd if not unicodedata.combining(ch))
+    cleaned = re.sub(r"[^a-z0-9\s]", "", ascii_ish.lower())
+    return re.sub(r"\s+", " ", cleaned).strip()
+
 def main():
-    raw_all = QUESTIONS_PART1 + QUESTIONS_PART2
+    raw_all = QUESTIONS_PART1 + QUESTIONS_PART2 + QUESTIONS_PART3 + QUESTIONS_PART4
     rng = random.Random(20261118)
 
     seen_prompts = set()
     output = []
     cat_counts = {c: 0 for c in VALID_CATEGORIES}
     choice_counts = {0: 0, 1: 0, 2: 0, 3: 0}
+    level_counts = {1: 0, 2: 0, 3: 0}
 
     for idx, item in enumerate(raw_all, start=1):
         prompt, options, correct_idx, explanation, category, confusion_level = item
         assert category in VALID_CATEGORIES, f"Categoria inválida: {category}"
-        assert prompt not in seen_prompts, f"Prompt duplicado: {prompt}"
-        seen_prompts.add(prompt)
+        norm_p = _norm_prompt(prompt)
+        assert norm_p not in seen_prompts, f"Prompt duplicado ({idx}): {prompt}"
+        seen_prompts.add(norm_p)
         assert len(options) == 4, f"Pergunta {idx} não tem 4 alternativas"
         assert len(set(options)) == 4, f"Pergunta {idx} tem alternativas repetidas"
         assert 0 <= correct_idx < 4, f"correct_index inválido em {idx}"
         assert confusion_level in (1, 2, 3), f"confusion_level inválido em {idx}"
-        assert len(explanation.strip()) >= 5, f"Explicação vazia em {idx}"
+        exp_clean = explanation.strip()
+        assert 5 <= len(exp_clean) <= 115, f"Explicação fora do tamanho (5..115) em {idx} ({len(exp_clean)}): {exp_clean}"
 
         # Deterministically permute options so correct_index is evenly distributed across A/B/C/D
         correct_text = options[correct_idx]
@@ -55,7 +68,7 @@ def main():
             "prompt": prompt,
             "options": shuffled,
             "correct_index": new_correct_idx,
-            "explanation": explanation,
+            "explanation": exp_clean,
             "category": category,
             "confusion_level": confusion_level,
             "time_limit": 15,
@@ -63,8 +76,10 @@ def main():
         output.append(q_obj)
         cat_counts[category] += 1
         choice_counts[new_correct_idx] += 1
+        level_counts[confusion_level] += 1
 
-    assert len(output) >= 300, f"Total de perguntas insuficiente: {len(output)}"
+    assert len(output) >= 640, f"Total de perguntas insuficiente: {len(output)}"
+    assert all(v == 64 for v in cat_counts.values()), f"Distribuição por categoria desigual: {cat_counts}"
 
     root = os.path.abspath(os.path.join(TOOLS_DIR, "..", ".."))
     godot_path = os.path.join(root, "godot_project", "data", "questions_ptbr.json")
@@ -79,6 +94,7 @@ def main():
     print(f"[OK] Geradas e validadas {len(output)} perguntas originais.")
     print("Categorias:", cat_counts)
     print("Distribuição A/B/C/D:", choice_counts)
+    print("Confusion levels:", level_counts)
 
 if __name__ == "__main__":
     main()

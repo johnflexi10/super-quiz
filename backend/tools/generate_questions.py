@@ -43,6 +43,7 @@ def main():
     cat_counts = {c: 0 for c in VALID_CATEGORIES}
     choice_counts = {0: 0, 1: 0, 2: 0, 3: 0}
     level_counts = {1: 0, 2: 0, 3: 0}
+    opt_lengths = []
 
     for idx, item in enumerate(raw_all, start=1):
         prompt, options, correct_idx, explanation, category, confusion_level = item
@@ -51,15 +52,18 @@ def main():
         assert norm_p not in seen_prompts, f"Prompt duplicado ({idx}): {prompt}"
         seen_prompts.add(norm_p)
         assert len(options) == 4, f"Pergunta {idx} não tem 4 alternativas"
-        assert len(set(options)) == 4, f"Pergunta {idx} tem alternativas repetidas"
+        clean_opts = [o.strip() for o in options]
+        assert len({o.lower() for o in clean_opts}) == 4, f"Pergunta {idx} tem alternativas repetidas: {clean_opts}"
+        assert all(1 <= len(o) <= 32 for o in clean_opts), f"Alternativa fora do limite (1..32) em {idx}: {clean_opts}"
+        opt_lengths.extend(len(o) for o in clean_opts)
         assert 0 <= correct_idx < 4, f"correct_index inválido em {idx}"
         assert confusion_level in (1, 2, 3), f"confusion_level inválido em {idx}"
         exp_clean = explanation.strip()
         assert 5 <= len(exp_clean) <= 115, f"Explicação fora do tamanho (5..115) em {idx} ({len(exp_clean)}): {exp_clean}"
 
         # Deterministically permute options so correct_index is evenly distributed across A/B/C/D
-        correct_text = options[correct_idx]
-        shuffled = list(options)
+        correct_text = clean_opts[correct_idx]
+        shuffled = list(clean_opts)
         rng.shuffle(shuffled)
         new_correct_idx = shuffled.index(correct_text)
 
@@ -80,6 +84,9 @@ def main():
 
     assert len(output) >= 640, f"Total de perguntas insuficiente: {len(output)}"
     assert all(v == 64 for v in cat_counts.values()), f"Distribuição por categoria desigual: {cat_counts}"
+    avg_opt_len = sum(opt_lengths) / len(opt_lengths)
+    max_opt_len = max(opt_lengths)
+    assert avg_opt_len <= 16.0, f"Média das alternativas acima de 16.0 chars: {avg_opt_len:.2f}"
 
     root = os.path.abspath(os.path.join(TOOLS_DIR, "..", ".."))
     godot_path = os.path.join(root, "godot_project", "data", "questions_ptbr.json")
@@ -95,6 +102,7 @@ def main():
     print("Categorias:", cat_counts)
     print("Distribuição A/B/C/D:", choice_counts)
     print("Confusion levels:", level_counts)
+    print(f"Tamanho das opções: média={avg_opt_len:.2f} chars, máximo={max_opt_len} chars")
 
 if __name__ == "__main__":
     main()

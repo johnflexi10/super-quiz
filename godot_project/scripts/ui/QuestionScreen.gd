@@ -210,7 +210,7 @@ func _setup_arcade_option_buttons() -> void:
 		txt_lbl.clip_text = true
 		txt_lbl.max_lines_visible = 2
 		txt_lbl.mouse_filter = Control.MOUSE_FILTER_IGNORE
-		txt_lbl.add_theme_font_size_override("font_size", 18)
+		txt_lbl.add_theme_font_size_override("font_size", 20)
 		txt_lbl.add_theme_constant_override("line_spacing", -2)
 		txt_lbl.add_theme_color_override("font_color", Color.WHITE)
 		txt_lbl.add_theme_color_override("font_outline_color", Color(0.03, 0.05, 0.18, 1.0))
